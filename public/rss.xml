@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 09:41:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:46:13 GMT</lastBuildDate>
+    <item>
+      <title>Websicherheit: An Silvester verlieren viele Wordpress-Sites PHP-Support</title>
+      <link>https://www.golem.de/news/websicherheit-an-silvester-verlieren-viele-wordpress-sites-php-support-2611-215784.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/websicherheit-an-silvester-verlieren-viele-wordpress-sites-php-support-2611-215784.html</guid>
+      <description>Knapp ein Drittel der Wordpress-Sites nutzt PHP ohne regulären Support. Zum Jahreswechsel könnten es noch viel mehr werden. (PHP, Wordpress)</description>
+      <pubDate>Sun, 29 Nov 2026 09:43:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Bifaziales Balkonkraftwerk während der Black Week für Golem-Leser nur 289 Euro bei Kleines Kraftwerk</title>
       <link>https://www.golem.de/news/anzeige-bifaziales-balkonkraftwerk-waehrend-der-black-week-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2611-215729.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/oledtextfix-tool-soll-schrift-auf-oled-monitoren-schaerfer-darstellen-2611-215572.html</guid>
       <description>OLEDTextFix verschiebt Subpixel auf OLED-Panels so, dass möglichst keine störenden Farbränder auftreten. (OLED, Display)</description>
       <pubDate>Tue, 24 Nov 2026 10:35:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI in der Cloud: Neue US-Exportregeln erzeugen Chaos in Asien</title>
-      <link>https://www.golem.de/news/ki-in-der-cloud-neue-us-exportregeln-erzeugen-chaos-in-asien-2611-215571.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-in-der-cloud-neue-us-exportregeln-erzeugen-chaos-in-asien-2611-215571.html</guid>
-      <description>Die neuen US-Regeln sollen chinesische Firmen daran hindern, exportbeschränkte Hardware in der Cloud zu nutzen. Vorerst stiftet sie viel Verwirrung. (China, Nvidia)</description>
-      <pubDate>Tue, 24 Nov 2026 10:23:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
