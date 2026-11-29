@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 13:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:26:15 GMT</lastBuildDate>
+    <item>
+      <title>Datenschutz: Smart Glasses sollen in Österreichs Schulen verboten werden</title>
+      <link>https://www.golem.de/news/datenschutz-smart-glasses-sollen-in-oesterreichs-schulen-verboten-werden-2611-215789.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/datenschutz-smart-glasses-sollen-in-oesterreichs-schulen-verboten-werden-2611-215789.html</guid>
+      <description>Heimliche Aufnahmen im Klassenzimmer könnten bald der Vergangenheit angehören. Bildungsminister Wiederkehr plant ein Österreich-weites Smart-Glasses-Verbot ab 2027. (Smart Glasses, Datenschutz)</description>
+      <pubDate>Sun, 29 Nov 2026 13:21:10 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: KI im Unternehmen einsetzen und die Kontrolle behalten</title>
       <link>https://www.golem.de/news/anzeige-ki-im-unternehmen-einsetzen-und-die-kontrolle-behalten-2611-215774.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/zocken-auf-dem-pc-hacker-locken-gta-6-fans-in-die-malware-falle-2611-215581.html</guid>
       <description>Viele würden GTA 6 am liebsten schon jetzt auf dem PC zocken. Angreifer nutzen das aus und ködern mit angeblichem Cloudgaming. (Malware, API)</description>
       <pubDate>Tue, 24 Nov 2026 11:54:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Konkurrenz zu Chrome, Firefox und Safari: Neuer Browser Ladybird nutzt eine eigene Browser-Engine</title>
-      <link>https://www.golem.de/news/konkurrenz-zu-chrome-firefox-und-safari-neuer-browser-ladybird-nutzt-eine-eigene-browser-engine-2611-215579.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/konkurrenz-zu-chrome-firefox-und-safari-neuer-browser-ladybird-nutzt-eine-eigene-browser-engine-2611-215579.html</guid>
-      <description>Ladybird ist ein neuartiger Browser. Er soll sich grundlegend von den bekannten Browsern wie Chrome, Firefox, Safari, Vivaldi oder Opera unterscheiden. (Browser, Webkit)</description>
-      <pubDate>Tue, 24 Nov 2026 11:40:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
