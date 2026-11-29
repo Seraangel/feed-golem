@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 09:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:01:18 GMT</lastBuildDate>
+    <item>
+      <title>Satelliteninternet: Iran hat offenbar Musks Starlink gegen US-Truppen genutzt</title>
+      <link>https://www.golem.de/news/satelliteninternet-iran-hat-offenbar-musks-starlink-gegen-us-truppen-genutzt-2611-215785.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/satelliteninternet-iran-hat-offenbar-musks-starlink-gegen-us-truppen-genutzt-2611-215785.html</guid>
+      <description>Irans Militär soll über Starlink Truppen geführt und Drohnen überwacht haben. Elon Musk hat Berichten zufolge wütend reagiert. (Starlink, Politik)</description>
+      <pubDate>Sun, 29 Nov 2026 09:59:06 GMT</pubDate>
+    </item>
     <item>
       <title>Websicherheit: An Silvester verlieren viele Wordpress-Sites PHP-Support</title>
       <link>https://www.golem.de/news/websicherheit-an-silvester-verlieren-viele-wordpress-sites-php-support-2611-215784.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-sony-wh-1000xm6-referenz-kopfhoerer-am-black-friday-zum-amazon-bestpreis-2611-215578.html</guid>
       <description>Der Sony WH-1000XM6 verwendet zwölf Mikrofone und den QN3-Chip, um Lärm herauszufiltern, und ist zum Black Friday wieder auf seinen Tiefstpreis gefallen. (Technik/Hardware, Sony)</description>
       <pubDate>Tue, 24 Nov 2026 10:40:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>OLEDTextFix: Tool soll Schrift auf OLED-Monitoren schärfer darstellen</title>
-      <link>https://www.golem.de/news/oledtextfix-tool-soll-schrift-auf-oled-monitoren-schaerfer-darstellen-2611-215572.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/oledtextfix-tool-soll-schrift-auf-oled-monitoren-schaerfer-darstellen-2611-215572.html</guid>
-      <description>OLEDTextFix verschiebt Subpixel auf OLED-Panels so, dass möglichst keine störenden Farbränder auftreten. (OLED, Display)</description>
-      <pubDate>Tue, 24 Nov 2026 10:35:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
