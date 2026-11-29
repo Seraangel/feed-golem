@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 12:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:01:11 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: KI im Unternehmen einsetzen und die Kontrolle behalten</title>
+      <link>https://www.golem.de/news/anzeige-ki-im-unternehmen-einsetzen-und-die-kontrolle-behalten-2611-215774.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-im-unternehmen-einsetzen-und-die-kontrolle-behalten-2611-215774.html</guid>
+      <description>KI kann Apps entwerfen und Büroarbeit erleichtern. Fünf Workshops zeigen, wie Teams Ergebnisse prüfen und Regeln festlegen. In der Black Week gibt es 20 Prozent Rabatt. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Sun, 29 Nov 2026 13:00:06 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Black Friday bei Teufel - Rabatte auf Lautsprecher, Soundbar, Kopfhörer und mehr sichern</title>
       <link>https://www.golem.de/news/anzeige-black-friday-bei-teufel-rabatte-auf-lautsprecher-soundbar-kopfhoerer-und-mehr-sichern-2611-215771.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/konkurrenz-zu-chrome-firefox-und-safari-neuer-browser-ladybird-nutzt-eine-eigene-browser-engine-2611-215579.html</guid>
       <description>Ladybird ist ein neuartiger Browser. Er soll sich grundlegend von den bekannten Browsern wie Chrome, Firefox, Safari, Vivaldi oder Opera unterscheiden. (Browser, Webkit)</description>
       <pubDate>Tue, 24 Nov 2026 11:40:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google-Alternative: Kagi bringt E-Mail-Dienst mit Privacy-Funktionen</title>
-      <link>https://www.golem.de/news/google-alternative-kagi-bringt-e-mail-dienst-mit-privacy-funktionen-2611-215577.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/google-alternative-kagi-bringt-e-mail-dienst-mit-privacy-funktionen-2611-215577.html</guid>
-      <description>Kagi Mail soll bei der Organisation von E-Mails helfen und einen verbesserten Datenschutz bieten. Umsonst ist der Dienst aber nicht. (E-Mail, CalDAV)</description>
-      <pubDate>Tue, 24 Nov 2026 11:27:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
