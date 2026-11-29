@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 06:31:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:01:12 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Schwachstellenmanagement: Drei Wochen Zeit zum Patchen, dann kam die Angriffswelle</title>
+      <link>https://www.golem.de/news/schwachstellenmanagement-drei-wochen-zeit-zum-patchen-dann-kam-die-angriffswelle-2611-215754.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/schwachstellenmanagement-drei-wochen-zeit-zum-patchen-dann-kam-die-angriffswelle-2611-215754.html</guid>
+      <description>Eine Sicherheitslücke in Ciscos Telefonanlagensoftware zeigt, warum Admins weder auf Herstellerwarnungen noch auf reguläre Service-Updates warten sollten. Ein Ratgebertext von Steffen Zahn (Security, Server)</description>
+      <pubDate>Sun, 29 Nov 2026 09:00:06 GMT</pubDate>
+    </item>
     <item>
       <title>Das Blade-Runner-Universum: Was Philip K. Dick schon 1968 über unsere Zukunft schrieb</title>
       <link>https://www.golem.de/news/das-blade-runner-universum-was-philip-k-dick-schon-1968-ueber-unsere-zukunft-schrieb-2611-188064.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-fahrradcomputer-von-garmin-zum-black-friday-reduziert-bei-amazon-2611-215574.html</guid>
       <description>Einen Fahrradcomputer von Garmin mit GPS, ANT+ und individuellem Training gibt es zum Black Friday Aktionspreis bei Amazon. (Technik/Hardware, GPS)</description>
       <pubDate>Tue, 24 Nov 2026 10:06:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bulgarien: Cyberspione wüteten fünf Jahre lang im Regierungsnetz</title>
-      <link>https://www.golem.de/news/bulgarien-cyberspione-wueteten-fuenf-jahre-lang-im-regierungsnetz-2611-215570.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/bulgarien-cyberspione-wueteten-fuenf-jahre-lang-im-regierungsnetz-2611-215570.html</guid>
-      <description>Angreifer haben seit 2021 Bulgariens Regierungsnetz ausspioniert. Fünf Jahre lang konnten sie Daten abgreifen, ohne dass es jemandem auffiel. (Spionage, Cyberwar)</description>
-      <pubDate>Tue, 24 Nov 2026 10:04:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
