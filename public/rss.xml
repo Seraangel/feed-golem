@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 11:15:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:30:54 GMT</lastBuildDate>
+    <item>
+      <title>Linux-Kernel 7.4: Wegen KI werden 9.000 Codezeilen aus Linux-Kernel entfernt</title>
+      <link>https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html</guid>
+      <description>Ein Treiber aus der Anfangszeit von Linux wird nicht mehr genutzt. Viele LLMs sehen das als Sicherheitsrisiko an. (Linux, KI)</description>
+      <pubDate>Mon, 30 Nov 2026 11:26:07 GMT</pubDate>
+    </item>
     <item>
       <title>Cyberangriff auf Dienstleister: DM informiert Kundschaft über Datenpanne</title>
       <link>https://www.golem.de/news/cyberangriff-auf-dienstleister-dm-informiert-kundschaft-ueber-datenpanne-2611-215805.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nvidia-openai-und-co-spione-nehmen-die-techkonzerne-ins-visier-2611-215596.html</guid>
       <description>Die Financial Times zeigt anhand aktueller Spionagefälle und Gesprächen mit ehemaligen Geheimdienstmitarbeitern, wie verwundbar die Techkonzerne sind. Von Patrick McGee (Jensen Huang, Mark Zuckerberg)</description>
       <pubDate>Tue, 24 Nov 2026 17:00:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kilow La Bagnole: Elektrischer Mini-Jeep aus Frankreich kostet ab 10.800 Euro</title>
-      <link>https://www.golem.de/news/kilow-la-bagnole-elektrischer-mini-jeep-aus-frankreich-kostet-ab-10-800-euro-2611-215603.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kilow-la-bagnole-elektrischer-mini-jeep-aus-frankreich-kostet-ab-10-800-euro-2611-215603.html</guid>
-      <description>Der La Bagnole von Kilow ist ein vielseitiger kleiner Elektro-Jeep, der als Pritschen- oder als Kastenwagen genutzt werden kann. (Elektroauto, Auto)</description>
-      <pubDate>Tue, 24 Nov 2026 16:55:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
