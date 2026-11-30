@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 17:15:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:36:14 GMT</lastBuildDate>
+    <item>
+      <title>Einigung auf Energiepaket: Solarausbau wird doch nicht ausgebremst</title>
+      <link>https://www.golem.de/news/einigung-auf-energiepaket-solarausbau-wird-doch-nicht-ausgebremst-2611-215834.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/einigung-auf-energiepaket-solarausbau-wird-doch-nicht-ausgebremst-2611-215834.html</guid>
+      <description>Union und SPD haben sich im Streit um die Energiepolitik geeinigt. Das betrifft die Solarförderung kleiner und den Netzanschluss großer Anlagen. (Energiewende, Solarenergie)</description>
+      <pubDate>Mon, 30 Nov 2026 17:33:05 GMT</pubDate>
+    </item>
     <item>
       <title>Ericsson Mobility Report: Generative KI sorgt für deutlichen Anstieg beim Mobilfunk-Uplink</title>
       <link>https://www.golem.de/news/ericsson-mobility-report-generative-ki-sorgt-fuer-deutlichen-anstieg-beim-mobilfunk-uplink-2611-215833.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/quantum-act-eu-will-hunderte-milliarden-euro-fuer-quantentechnologie-mobilisieren-2611-215630.html</guid>
       <description>Die EU-Kommission sieht Quantencomputer als das nächste große Ding nach KI. Durch ein neues Programm soll Europa hier führend werden. (EU-Kommission, Technologie)</description>
       <pubDate>Wed, 25 Nov 2026 09:00:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nvidia: Jensen Huang lehnt Nachfolgeregelung ab</title>
-      <link>https://www.golem.de/news/nvidia-jensen-huang-lehnt-nachfolgeregelung-ab-2611-215628.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nvidia-jensen-huang-lehnt-nachfolgeregelung-ab-2611-215628.html</guid>
-      <description>In seinem ersten Mitarbeiter-Meeting entschuldigt sich Jensen Huang bei den Nvidia-Mitarbeitern - und findet, dass es keine Nachfolgeregelung braucht. (Nvidia, KI)</description>
-      <pubDate>Wed, 25 Nov 2026 08:49:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
