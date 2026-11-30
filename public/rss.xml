@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 16:30:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:10:58 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Security: Kann KI Verschlüsselung knacken?</title>
+      <link>https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</guid>
+      <description>Nicht nur Quantencomputer bedrohen gängige Verschlüsselungsverfahren. Die Financial Times zeigt, warum auch KI zur Gefahr wird und Banken kaum vorbereitet sind. Von Michael Peel (Security, KI)</description>
+      <pubDate>Mon, 30 Nov 2026 17:00:09 GMT</pubDate>
+    </item>
     <item>
       <title>Opensignal-Report: Vodafone dominiert im Festnetz, FWA ist keine echte Lösung</title>
       <link>https://www.golem.de/news/opensignal-report-vodafone-dominiert-im-festnetz-fwa-ist-keine-echte-loesung-2611-215831.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/energiewende-deutschland-erzeugt-mit-solarenergie-erstmals-100-terawattstunden-2611-215627.html</guid>
       <description>Noch nie ist mehr Solarstrom in Deutschland erzeugt worden als in diesem Jahr. Eine andere erneuerbare Energiequelle liegt jedoch weiterhin in Führung. (Solarenergie, Erneuerbare Energien)</description>
       <pubDate>Wed, 25 Nov 2026 08:38:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Raumfahrt: Perseverance und Odyssey stellen die Forschung vorerst ein</title>
-      <link>https://www.golem.de/news/raumfahrt-perseverance-und-odyssey-stellen-die-forschung-vorerst-ein-2611-215626.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/raumfahrt-perseverance-und-odyssey-stellen-die-forschung-vorerst-ein-2611-215626.html</guid>
-      <description>Perseverance hat Funkprobleme und bei Odyssey fällt ein Reaktionsrad aus. Die Nasa pausiert beide Missionen, hofft aber auf eine Rückkehr. (Mars, Nasa)</description>
-      <pubDate>Wed, 25 Nov 2026 08:15:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
