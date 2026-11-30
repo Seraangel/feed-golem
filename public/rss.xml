@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 09:36:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:45:53 GMT</lastBuildDate>
+    <item>
+      <title>Arbeitsrechtler zu Entlassungswellen: Wer Mitarbeiter entlässt, darf sich nicht verstecken</title>
+      <link>https://www.golem.de/news/arbeitsrechtler-zu-entlassungswellen-wer-mitarbeiter-entlaesst-darf-sich-nicht-verstecken-2611-215655.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/arbeitsrechtler-zu-entlassungswellen-wer-mitarbeiter-entlaesst-darf-sich-nicht-verstecken-2611-215655.html</guid>
+      <description>Wie fair Firmen beim Stellenabbau vorgehen, kann über ihr Image entscheiden. Ein Freshfields-Arbeitsrechtler erklärt, was Führungskräfte ihren Mitarbeitern schuldig sind. Ein Interview von Torsten Landsberg (Arbeit, KI)</description>
+      <pubDate>Mon, 30 Nov 2026 09:40:07 GMT</pubDate>
+    </item>
     <item>
       <title>AI Lab Report: Jetzt lernt KI auch im Schlaf</title>
       <link>https://www.golem.de/news/ai-lab-report-jetzt-lernt-ki-auch-im-schlaf-2611-215757.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/europaeische-raumfahrt-ariane-6-fliegt-36-satelliten-in-den-orbit-2611-215597.html</guid>
       <description>Die europäische Trägerrakete stellt derzeit die einzige echte Alternative zu SpaceX dar, kann einen systemischen Fehler aber nicht überwinden. (Rakete, Amazon)</description>
       <pubDate>Tue, 24 Nov 2026 15:32:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Frostbite: Von KI entworfene CPU verspricht deutlich höhere Effizienz</title>
-      <link>https://www.golem.de/news/frostbite-von-ki-entworfene-cpu-verspricht-deutlich-hoehere-effizienz-2611-215594.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/frostbite-von-ki-entworfene-cpu-verspricht-deutlich-hoehere-effizienz-2611-215594.html</guid>
-      <description>Parallelismus ohne Threads, CPUs fast ohne Caches und Koordinationsaufwand: Das Konzept hinter Frostbite klingt fast zu gut, um wahr zu sein. (Prozessor, KI)</description>
-      <pubDate>Tue, 24 Nov 2026 15:14:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
