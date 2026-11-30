@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 17:40:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:50:53 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Linux-Systeme und Container im Cloud-Betrieb automatisieren</title>
+      <link>https://www.golem.de/news/anzeige-linux-systeme-und-container-im-cloud-betrieb-automatisieren-2611-215820.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-linux-systeme-und-container-im-cloud-betrieb-automatisieren-2611-215820.html</guid>
+      <description>Ansible hilft, Linux-Systeme einheitlich einzurichten. Kubernetes organisiert den Betrieb von Containern. Beide Workshops kosten bis heute um Mitternacht 20 Prozent weniger. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Mon, 30 Nov 2026 17:45:02 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Wera Drehomentschlüssel fällt auf Amazons 365-Tage-Tiefstpreis</title>
       <link>https://www.golem.de/news/anzeige-wera-drehomentschluessel-faellt-auf-amazons-365-tage-tiefstpreis-2611-215832.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/letzter-durchschlag-bohrungen-fuer-brennerbasistunnel-komplettiert-2611-215629.html</guid>
       <description>Insgesamt 230 km mussten in das Gestein unter den Alpen gebohrt werden. Ein Bereich von nur 100 m war entscheidend. (Infrastruktur, Wirtschaft)</description>
       <pubDate>Wed, 25 Nov 2026 09:07:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Black Week bei Tepto - Balkonkraftwerke und Solarspeicher mit bis zu 550 Euro Rabatt sichern</title>
-      <link>https://www.golem.de/news/anzeige-black-week-bei-tepto-balkonkraftwerke-und-solarspeicher-mit-bis-zu-550-euro-rabatt-sichern-2611-215604.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-black-week-bei-tepto-balkonkraftwerke-und-solarspeicher-mit-bis-zu-550-euro-rabatt-sichern-2611-215604.html</guid>
-      <description>Auch Tepto startet die Black Week. Mit bis zu 550 Euro Rabatt auf Balkonkraftwerke können Nutzer ihren eigenen Strom zum Sparpreis erzeugen. (Balkonkraftwerk, Solarenergie)</description>
-      <pubDate>Wed, 25 Nov 2026 09:04:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
