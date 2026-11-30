@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 17:10:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:15:56 GMT</lastBuildDate>
+    <item>
+      <title>Ericsson Mobility Report: Generative KI sorgt für deutlichen Anstieg beim Mobilfunk-Uplink</title>
+      <link>https://www.golem.de/news/ericsson-mobility-report-generative-ki-sorgt-fuer-deutlichen-anstieg-beim-mobilfunk-uplink-2611-215833.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ericsson-mobility-report-generative-ki-sorgt-fuer-deutlichen-anstieg-beim-mobilfunk-uplink-2611-215833.html</guid>
+      <description>Der Datenverkehr durch generative KI-Anwendungen in Mobilfunknetzen hat sich laut Ericsson verfünffacht. Das Gesamtvolumen ist noch gering, außer im Upload. (Ericsson, Mobilfunk)</description>
+      <pubDate>Mon, 30 Nov 2026 17:10:05 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Security: Kann KI Verschlüsselung knacken?</title>
       <link>https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nvidia-jensen-huang-lehnt-nachfolgeregelung-ab-2611-215628.html</guid>
       <description>In seinem ersten Mitarbeiter-Meeting entschuldigt sich Jensen Huang bei den Nvidia-Mitarbeitern - und findet, dass es keine Nachfolgeregelung braucht. (Nvidia, KI)</description>
       <pubDate>Wed, 25 Nov 2026 08:49:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Energiewende: Deutschland erzeugt mit Solarenergie erstmals 100 Terawattstunden</title>
-      <link>https://www.golem.de/news/energiewende-deutschland-erzeugt-mit-solarenergie-erstmals-100-terawattstunden-2611-215627.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/energiewende-deutschland-erzeugt-mit-solarenergie-erstmals-100-terawattstunden-2611-215627.html</guid>
-      <description>Noch nie ist mehr Solarstrom in Deutschland erzeugt worden als in diesem Jahr. Eine andere erneuerbare Energiequelle liegt jedoch weiterhin in Führung. (Solarenergie, Erneuerbare Energien)</description>
-      <pubDate>Wed, 25 Nov 2026 08:38:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
