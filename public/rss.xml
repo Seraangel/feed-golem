@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 15:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:55:54 GMT</lastBuildDate>
+    <item>
+      <title>MCP-Server wird Pflicht: Google führt neue Regeln für KI-Agenten ein</title>
+      <link>https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html</guid>
+      <description>Ab Februar 2027 gelten neue Regeln für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste. (KI, Google)</description>
+      <pubDate>Mon, 30 Nov 2026 15:53:10 GMT</pubDate>
+    </item>
     <item>
       <title>AWS Quick: Amazon stellt eigene Bürosoftware mit KI-Agenten vor</title>
       <link>https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-dji-smartphone-gimbal-zum-neuen-black-friday-bestpreis-unter-100-euro-bei-amazon-2611-215625.html</guid>
       <description>Stabile Videos, smartes Tracking und integriertes Licht: Der DJI Osmo Mobile 8 ist bei Amazon zum neuen Bestpreis zu haben. (Technik/Hardware, Kameras)</description>
       <pubDate>Wed, 25 Nov 2026 07:56:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriff auf Schuhhändler: Hacker erbeuten Kundendaten von Deichmann</title>
-      <link>https://www.golem.de/news/cyberangriff-auf-schuhhaendler-hacker-erbeuten-kundendaten-von-deichmann-2611-215623.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-auf-schuhhaendler-hacker-erbeuten-kundendaten-von-deichmann-2611-215623.html</guid>
-      <description>Deichmann informiert seine Kundschaft über einen IT-Sicherheitsvorfall im eigenen Onlineshop. Die Angreifer sind an persönliche Daten gelangt. (Datenleck, Cyberwar)</description>
-      <pubDate>Wed, 25 Nov 2026 07:49:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
