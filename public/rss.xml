@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 15:20:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:35:56 GMT</lastBuildDate>
+    <item>
+      <title>AWS Quick: Amazon stellt eigene Bürosoftware mit KI-Agenten vor</title>
+      <link>https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html</guid>
+      <description>Mit Quick Docs, Quick Sheets und Quick Slides geht Amazon in Konkurrenz zu Microsofts Office-Produkten. KI-Agenten sollen die Arbeit erleichtern. (AWS, Office-Suite)</description>
+      <pubDate>Mon, 30 Nov 2026 15:34:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Ladegerät mit 65 W und drei Ports für nur 18,99 Euro bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-ladegeraet-mit-65-w-und-drei-ports-fuer-nur-18-99-euro-bei-amazon-2611-215826.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ladegeraet-mit-65-w-und-drei-ports-fuer-nur-18-99-euro-bei-amazon-2611-215826.html</guid>
+      <description>Ein kompaktes Ladegerät von Ugreen mit 65 W, drei Ports und GaN-II-Technologie ist am Cyber Monday bei Amazon zum Tiefpreis erhältlich. (Technik/Hardware, Black Friday)</description>
+      <pubDate>Mon, 30 Nov 2026 15:30:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: DJI 1000-Watt-Mini-Powerstation nur heute erstmals 359 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-dji-1000-watt-mini-powerstation-nur-heute-erstmals-359-euro-bei-amazon-2611-215824.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-auf-schuhhaendler-hacker-erbeuten-kundendaten-von-deichmann-2611-215623.html</guid>
       <description>Deichmann informiert seine Kundschaft über einen IT-Sicherheitsvorfall im eigenen Onlineshop. Die Angreifer sind an persönliche Daten gelangt. (Datenleck, Cyberwar)</description>
       <pubDate>Wed, 25 Nov 2026 07:49:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vehicle-to-Grid: VW zahlt bis zu 720 Euro fürs Einstecken des E-Autos</title>
-      <link>https://www.golem.de/news/vehicle-to-grid-vw-zahlt-bis-zu-720-euro-fuers-einstecken-des-e-autos-2611-215622.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/vehicle-to-grid-vw-zahlt-bis-zu-720-euro-fuers-einstecken-des-e-autos-2611-215622.html</guid>
-      <description>Elli startet im Dezember V2G für VW, Cupra und Skoda. Der Bonus beträgt bis zu 720 Euro, die Wallbox kostet 1.995 Euro. (Wallbox, Elektroauto)</description>
-      <pubDate>Wed, 25 Nov 2026 07:43:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Käuferschutz und One-Click-Bestellungen: Diese neuen Wero-Funktionen gibt es für Sparkassenkunden</title>
-      <link>https://www.golem.de/news/kaeuferschutz-und-one-click-bestellungen-diese-neuen-wero-funktionen-gibt-es-fuer-sparkassenkunden-2611-215621.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kaeuferschutz-und-one-click-bestellungen-diese-neuen-wero-funktionen-gibt-es-fuer-sparkassenkunden-2611-215621.html</guid>
-      <description>Mit neuen Wero-Funktionen will die Sparkasse den Einkauf in Onlineshops bequemer und sicherer machen. (Wero, Paypal)</description>
-      <pubDate>Wed, 25 Nov 2026 07:28:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
