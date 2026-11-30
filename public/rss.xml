@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 09:30:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:36:13 GMT</lastBuildDate>
+    <item>
+      <title>AI Lab Report: Jetzt lernt KI auch im Schlaf</title>
+      <link>https://www.golem.de/news/ai-lab-report-jetzt-lernt-ki-auch-im-schlaf-2611-215757.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ai-lab-report-jetzt-lernt-ki-auch-im-schlaf-2611-215757.html</guid>
+      <description>KI-Agenten arbeiten ihre Erinnerungen auf, Forscher machen Modelle effizienter. Mehr dazu lest ihr in der aktuellen Ausgabe unseres KI-Newsletters. (KI, Rechenzentrum)</description>
+      <pubDate>Mon, 30 Nov 2026 09:30:12 GMT</pubDate>
+    </item>
     <item>
       <title>Google Deepmind: Bei Gemini hilft die KI jetzt selbst nach</title>
       <link>https://www.golem.de/news/google-deepmind-bei-gemini-hilft-die-ki-jetzt-selbst-nach-2611-215798.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/frostbite-von-ki-entworfene-cpu-verspricht-deutlich-hoehere-effizienz-2611-215594.html</guid>
       <description>Parallelismus ohne Threads, CPUs fast ohne Caches und Koordinationsaufwand: Das Konzept hinter Frostbite klingt fast zu gut, um wahr zu sein. (Prozessor, KI)</description>
       <pubDate>Tue, 24 Nov 2026 15:14:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Statt Palantir: NRW setzt künftig deutsche Polizei-Software ein</title>
-      <link>https://www.golem.de/news/statt-palantir-nrw-setzt-kuenftig-deutsche-polizei-software-ein-2611-215593.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/statt-palantir-nrw-setzt-kuenftig-deutsche-polizei-software-ein-2611-215593.html</guid>
-      <description>Zwischenzeitlich sah es so aus, als wollte NRW keine Alternative zu Palantir finden. Doch nun hat ein deutscher Anbieter den Zuschlag erhalten. (Polizei, Security)</description>
-      <pubDate>Tue, 24 Nov 2026 14:53:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
