@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 10:10:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:20:53 GMT</lastBuildDate>
+    <item>
+      <title>Erneuerbare Energien: Alter Staudamm bekommt 90.000 Solarmodule</title>
+      <link>https://www.golem.de/news/erneuerbare-energien-alter-staudamm-bekommt-90-000-solarmodule-2611-215802.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/erneuerbare-energien-alter-staudamm-bekommt-90-000-solarmodule-2611-215802.html</guid>
+      <description>EDP kombiniert in Portugal Wasserkraft und Photovoltaik. Beide Techniken teilen sich dabei denselben Netzanschlusspunkt. (GreenIT, Solarenergie)</description>
+      <pubDate>Mon, 30 Nov 2026 10:17:06 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Bluetooth-Lautsprecher Bose SoundLink Flex am Cyber Monday erstmals unter 90 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-bluetooth-lautsprecher-bose-soundlink-flex-am-cyber-monday-erstmals-unter-90-euro-bei-amazon-2611-215799.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/einfuhrkontrolle-eu-legt-importzahlen-fuer-chinesische-hybride-fest-2611-215599.html</guid>
       <description>Hybridfahrzeuge aus chinesischer Produktion überschwemmen den europäischen Markt. Das soll im kommenden Jahr anders werden. (Plugin-Hybrid, Elektroauto)</description>
       <pubDate>Tue, 24 Nov 2026 16:05:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-gestützter Angriff: EU-Kommission bestätigt Datendiebstahl</title>
-      <link>https://www.golem.de/news/ki-gestuetzter-angriff-eu-kommission-bestaetigt-datendiebstahl-2611-215598.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-gestuetzter-angriff-eu-kommission-bestaetigt-datendiebstahl-2611-215598.html</guid>
-      <description>Beim KI-gestützten Cyberangriff auf die EU-Kommission sind personenbezogene Daten von Nutzern der Bildungsplattform EU Academy entwendet worden. (KI, Datenschutz)</description>
-      <pubDate>Tue, 24 Nov 2026 15:50:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
