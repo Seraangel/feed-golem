@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 07:50:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:05:56 GMT</lastBuildDate>
+    <item>
+      <title>Toast: Insta360 bringt farbiges E-Ink für Kühlschrank &amp; Co</title>
+      <link>https://www.golem.de/news/toast-insta360-bringt-farbiges-e-ink-fuer-kuehlschrank-co-2612-215837.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/toast-insta360-bringt-farbiges-e-ink-fuer-kuehlschrank-co-2612-215837.html</guid>
+      <description>Der kleine Bilderrahmen mit Farb-E-Ink zeigt das letzte Foto auch bei leerem Akku, die Bildqualität ist erstaunlich gut. (E-Ink, Kameras)</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: GoEdit - Office-Anhänge direkt in Confluence bearbeiten</title>
+      <link>https://www.golem.de/news/anzeige-goedit-office-anhaenge-direkt-in-confluence-bearbeiten-2612-215763.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-goedit-office-anhaenge-direkt-in-confluence-bearbeiten-2612-215763.html</guid>
+      <description>Mit GoEdit lassen sich Office-Dokumente in Confluence und Jira direkt im Browser gemeinsam bearbeiten - inklusive Schutz vor gegenseitigem Überschreiben. (Software)</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>Glownet: Netflix-KI macht aus 8-Bit-Material 4K-HDR</title>
       <link>https://www.golem.de/news/glownet-netflix-ki-macht-aus-8-bit-material-4k-hdr-2612-215841.html</link>
@@ -34,7 +48,7 @@
       <pubDate>Tue, 01 Dec 2026 06:42:10 GMT</pubDate>
     </item>
     <item>
-      <title>Entwicklungspause angekündigt: Anthropic knackt Verschlüsselung für das Quantenzeitalter</title>
+      <title>Entwicklungspause angekündigt: Anthropic will Verschlüsselung für das Quantenzeitalter geknackt haben</title>
       <link>https://www.golem.de/news/entwicklungspause-angekuendigt-anthropic-knackt-verschluesselung-fuer-das-quantenzeitalter-2612-215838.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/entwicklungspause-angekuendigt-anthropic-knackt-verschluesselung-fuer-das-quantenzeitalter-2612-215838.html</guid>
       <description>Anthropic hat einen Weg gefunden, Verschlüsselungsstandards zu brechen, die selbst Quantencomputern standhalten sollten. (Quantencomputer, KI)</description>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/microsoft-aenderungen-in-windows-11-sollen-bis-zu-900-mbyte-ram-sparen-2611-215638.html</guid>
       <description>Vor allem Microsoft 365 und diverse Hintergrunddienste wie Onedrive und Defender werden künftig weniger Arbeitsspeicher belegen. (Windows 11, Microsoft)</description>
       <pubDate>Wed, 25 Nov 2026 10:48:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Smarte WLAN-Steckdosen mit Alexa im 4er-Pack bei Amazon jetzt nur 6,73 Euro pro Stück</title>
-      <link>https://www.golem.de/news/anzeige-smarte-wlan-steckdosen-mit-alexa-im-4er-pack-bei-amazon-jetzt-nur-6-73-euro-pro-stueck-2611-215639.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-smarte-wlan-steckdosen-mit-alexa-im-4er-pack-bei-amazon-jetzt-nur-6-73-euro-pro-stueck-2611-215639.html</guid>
-      <description>Die smarten Steckdosen mit Sprachsteuerung und App von TP-Link sind im 4er-Pack wieder unter 27 Euro bei Amazon verfügbar. (Smart Home, Amazon Alexa)</description>
-      <pubDate>Wed, 25 Nov 2026 10:38:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Millionenfach genutzt: 57 illegale IPTV-Dienste zerschlagen</title>
-      <link>https://www.golem.de/news/millionenfach-genutzt-ueber-300-illegale-streamingportale-zerschlagen-2611-215636.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/millionenfach-genutzt-ueber-300-illegale-streamingportale-zerschlagen-2611-215636.html</guid>
-      <description>Anbieter illegaler IPTV-Dienste lassen sich oft in Kryptowährungen bezahlen. Ermittler konnten einige Zahlungen verfolgen und Dienste vom Netz nehmen. (IPTV, Streaming)</description>
-      <pubDate>Wed, 25 Nov 2026 10:35:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
