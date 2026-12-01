@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 10:05:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:25:54 GMT</lastBuildDate>
+    <item>
+      <title>USB2Shell: Über Kernel-Lücke lassen sich Linux-Systeme per USB-Stick kapern</title>
+      <link>https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</guid>
+      <description>Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)</description>
+      <pubDate>Tue, 01 Dec 2026 10:22:03 GMT</pubDate>
+    </item>
     <item>
       <title>Größter Einbruch seit 2022: Bitcoin verliert 350 Milliarden Dollar an Marktwert</title>
       <link>https://www.golem.de/news/groesster-einbruch-seit-2022-bitcoin-verliert-350-milliarden-dollar-an-marktwert-2612-215850.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/outlook-onedrive-und-co-nach-ausfall-herrscht-bei-microsoft-alarmstufe-rot-2611-215650.html</guid>
       <description>Im Zuge des Code Red will Microsoft Prozesse verbessern, damit der nächste Ausfall nicht wieder einen Tag lang anhält. (Wirtschaft, Microsoft)</description>
       <pubDate>Wed, 25 Nov 2026 14:21:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Elgato Stream Deck Scissor Keys für unter 104 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-elgato-stream-deck-scissor-keys-fuer-unter-104-euro-bei-amazon-2611-215649.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-elgato-stream-deck-scissor-keys-fuer-unter-104-euro-bei-amazon-2611-215649.html</guid>
-      <description>In der Black Friday Woche verkauft Amazon das Elgato Stream Deck Scissor Keys so günstig wie selten. (Black Friday, Amazon)</description>
-      <pubDate>Wed, 25 Nov 2026 14:11:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
