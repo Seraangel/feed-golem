@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 08:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:05:50 GMT</lastBuildDate>
+    <item>
+      <title>Zwei-Faktor-Authentisierung: Googles 2FA-App stürzt auf iPhones ab</title>
+      <link>https://www.golem.de/news/zwei-faktor-authentisierung-googles-2fa-app-stuerzt-auf-iphones-ab-2612-215847.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/zwei-faktor-authentisierung-googles-2fa-app-stuerzt-auf-iphones-ab-2612-215847.html</guid>
+      <description>Unter iOS 27 stürzt bei zahlreichen Nutzern der Google Authenticator ab. Ohne 2FA lassen sich zahlreiche Apps nicht nutzen. (iPhone, Google)</description>
+      <pubDate>Tue, 01 Dec 2026 09:03:09 GMT</pubDate>
+    </item>
     <item>
       <title>Entwickler ausgesperrt: Google will SMS-Freigabe für gesperrte Konten ausweiten</title>
       <link>https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-powerbank-mit-3-ports-und-27-000-mah-fuer-prime-mitglieder-nur-rund-21-euro-bei-amazon-2611-215644.html</guid>
       <description>Die Lkouy Powerbank speichert 27.000 mAh, bringt ein 3-in-1-Kabel mit und darf ins Handgepäck, für Prime-Mitglieder sogar zum Sparpreis. (Technik/Hardware, Smartphone)</description>
       <pubDate>Wed, 25 Nov 2026 12:41:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Microsoft 365: Wie Admins typische Sicherheitslücken verhindern</title>
-      <link>https://www.golem.de/news/microsoft-365-wie-admins-typische-sicherheitsluecken-verhindern-2611-215590.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/microsoft-365-wie-admins-typische-sicherheitsluecken-verhindern-2611-215590.html</guid>
-      <description>Ausgehebelte MFA, verwaiste Gastkonten und alte Freigabelinks: Wir zeigen, wo bei Microsoft 365 Risiken bestehen und wie diese sich vermindern lassen. Ein Ratgebertext von Aaron Siller (Microsoft 365, API)</description>
-      <pubDate>Wed, 25 Nov 2026 12:30:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
