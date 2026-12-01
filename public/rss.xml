@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 14:15:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:25:43 GMT</lastBuildDate>
+    <item>
+      <title>Studie zum Solarausbau: Photovoltaik benötigt 80 TWh Speicherkapazität</title>
+      <link>https://www.golem.de/news/studie-zum-solarausbau-photovoltaik-benoetigt-80-twh-speicherkapazitaet-2612-215866.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/studie-zum-solarausbau-photovoltaik-benoetigt-80-twh-speicherkapazitaet-2612-215866.html</guid>
+      <description>Soll Solarenergie wie geplant ausgebaut werden, ergibt sich ein enormer Speicherbedarf. Gleichzeitig sinken die Netzausbaukosten im selben Maß. (Solarenergie, Akku)</description>
+      <pubDate>Tue, 01 Dec 2026 14:19:08 GMT</pubDate>
+    </item>
     <item>
       <title>Datenschutz: Google entkoppelt Suchverlauf und KI-Training</title>
       <link>https://www.golem.de/news/google-suchhistorie-laesst-sich-behalten-daten-werden-nicht-an-ki-training-weitergegeben-2612-215867.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kleinstwagen-suzuki-zeigt-den-elektrischen-ignis-2611-215671.html</guid>
       <description>Mit dem neuen Ignis bringt Suzuki den ersten vollelektrischen Kleinstwagen der Marke an den Start. Die Markteinführung in Europa ist für Sommer 2027 geplant. (Elektroauto, Auto)</description>
       <pubDate>Thu, 26 Nov 2026 06:46:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Eine Million Satelliten: SpaceX darf Rechenzentren ins All bringen</title>
-      <link>https://www.golem.de/news/eine-million-satelliten-spacex-darf-rechenzentren-ins-all-bringen-2611-215669.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/eine-million-satelliten-spacex-darf-rechenzentren-ins-all-bringen-2611-215669.html</guid>
-      <description>Die US-Behörde FCC hat den Plan von SpaceX genehmigt, bis zu einer Million Satelliten für künstliche Intelligenz in die Umlaufbahn zu schicken. (SpaceX, KI)</description>
-      <pubDate>Thu, 26 Nov 2026 06:26:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
