@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 17:05:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:50:40 GMT</lastBuildDate>
+    <item>
+      <title>EU-Telekommunikationsministerrat: EU-Staaten begrenzen Frequenzanteil für SpaceX und AST Spacemobile</title>
+      <link>https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html</guid>
+      <description>Bei ihrer Tagung in Brüssel haben die EU-Telco-Minister ihre Position zur Neuvergabe der 2-GHz-Satellitenfrequenzen festgelegt: Trotz massivem Druck aus den USA wegen SpaceX. (Satelliten, Rechenzentrum)</description>
+      <pubDate>Tue, 01 Dec 2026 17:46:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Vibe Coding: Eigene Apps mit KI statt Programmiercode</title>
+      <link>https://www.golem.de/news/anzeige-vibe-coding-eigene-apps-mit-ki-statt-programmiercode-2612-215877.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-vibe-coding-eigene-apps-mit-ki-statt-programmiercode-2612-215877.html</guid>
+      <description>Mit Vibe Coding lassen sich Anwendungen ohne Programmierkenntnisse entwickeln. Ein Online-Workshop vermittelt den praktischen Einsatz von ChatGPT zur Softwareentwicklung. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Tue, 01 Dec 2026 17:45:09 GMT</pubDate>
+    </item>
     <item>
       <title>HPE Discover Barcelona: HPE erweitert Private Cloud AI mit Nvidia-B300-GPUs</title>
       <link>https://www.golem.de/news/hpe-discover-barcelona-hpe-erweitert-private-cloud-ai-mit-nvidia-b300-gpus-2612-215876.html</link>
@@ -104,7 +118,7 @@
       <pubDate>Tue, 01 Dec 2026 13:02:05 GMT</pubDate>
     </item>
     <item>
-      <title>Support-Domain gekapert: QR-Codes auf Druckern verweisen plötzlich auf Pornoseite</title>
+      <title>Support-Domain übernommen: QR-Codes auf Druckern verweisen plötzlich auf Pornoseite</title>
       <link>https://www.golem.de/news/support-domain-gekapert-qr-codes-auf-druckern-verweisen-ploetzlich-auf-pornoseite-2612-215861.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/support-domain-gekapert-qr-codes-auf-druckern-verweisen-ploetzlich-auf-pornoseite-2612-215861.html</guid>
       <description>Auf zahlreichen Xerox-Druckern im Vereinigten Königreich sind Service-Etiketten mit QR-Codes angebracht. Statt Support gibt es darüber nun Pornos. (Drucker, Xerox)</description>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-tragbarer-monitor-mit-4k-am-black-friday-zum-tiefpreis-bei-amazon-2611-215680.html</guid>
       <description>Ein tragbarer Monitor mit 16''-IPS-Display, 4K-Auflösung, 1.200 Nits und Lautsprechern ist am Black Friday bei Amazon stark reduziert. (TV &amp; Monitore, Display)</description>
       <pubDate>Thu, 26 Nov 2026 09:34:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Android-App: Whatsapp könnte bald eSIMs in der App verkaufen</title>
-      <link>https://www.golem.de/news/android-app-whatsapp-koennte-esims-auf-reisen-leicht-nutzbar-machen-2611-215679.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/android-app-whatsapp-koennte-esims-auf-reisen-leicht-nutzbar-machen-2611-215679.html</guid>
-      <description>In der neuen Whatsapp-App finden sich Hinweise auf einen eSIM-Dienst. Nutzer sollen passende Tarife direkt nach Zielland suchen können. (eSIM, Instant Messenger)</description>
-      <pubDate>Thu, 26 Nov 2026 09:16:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Beteiligung erzwungen: US-Regierung soll Intel stark unter Druck gesetzt haben</title>
-      <link>https://www.golem.de/news/beteiligung-erzwungen-us-regierung-soll-intel-stark-unter-druck-gesetzt-haben-2611-215678.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/beteiligung-erzwungen-us-regierung-soll-intel-stark-unter-druck-gesetzt-haben-2611-215678.html</guid>
-      <description>Eine Klage von Intel-Aktionären gegen den Verwaltungsrat zeigt, dass die US-Regierung dem Konzern keine Wahl gelassen hat. (Intel, Politik)</description>
-      <pubDate>Thu, 26 Nov 2026 09:04:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
