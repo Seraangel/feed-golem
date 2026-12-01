@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 06:20:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:30:52 GMT</lastBuildDate>
+    <item>
+      <title>Entwicklungspause angekündigt: Anthropic knackt Verschlüsselung für das Quantenzeitalter</title>
+      <link>https://www.golem.de/news/entwicklungspause-angekuendigt-anthropic-knackt-verschluesselung-fuer-das-quantenzeitalter-2612-215838.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/entwicklungspause-angekuendigt-anthropic-knackt-verschluesselung-fuer-das-quantenzeitalter-2612-215838.html</guid>
+      <description>Anthropic hat einen Weg gefunden, Verschlüsselungsstandards zu brechen, die selbst Quantencomputern standhalten sollten. (Quantencomputer, KI)</description>
+      <pubDate>Tue, 01 Dec 2026 06:27:10 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Plattformunabhängige Desktop-Apps mit Python und Qt entwickeln</title>
       <link>https://www.golem.de/news/anzeige-plattformunabhaengige-desktop-apps-mit-python-und-qt-entwickeln-2612-215835.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-samsung-galaxy-tablet-mit-s-pen-zum-guenstigen-black-friday-preis-2611-215632.html</guid>
       <description>Das Tablet Samsung Galaxy S10 FE mit 10,9''-Display, 90 Hz und 8 GByte RAM ist inklusive S-Pen zum Black Friday reduziert bei Amazon. (Samsung Galaxy, Samsung)</description>
       <pubDate>Wed, 25 Nov 2026 10:05:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Spielebranche: CD Projekt Red und Sony tun sich für The Witcher 4 zusammen</title>
-      <link>https://www.golem.de/news/spielebranche-cd-projekt-red-und-sony-tun-sich-fuer-the-witcher-4-zusammen-2611-215634.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/spielebranche-cd-projekt-red-und-sony-tun-sich-fuer-the-witcher-4-zusammen-2611-215634.html</guid>
-      <description>Sony unterstützt das polnische Studio bei der Werbung für das Rollenspiel. Eine ähnliche Zusammenarbeit gab es bereits bei GTA 6. (The Witcher 4, Rollenspiel)</description>
-      <pubDate>Wed, 25 Nov 2026 09:48:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
