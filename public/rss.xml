@@ -11,12 +11,19 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 10:25:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:35:53 GMT</lastBuildDate>
+    <item>
+      <title>Upgrade: Fairphone liefert Android 17 aus</title>
+      <link>https://www.golem.de/news/upgrade-fairphone-liefert-android-17-aus-2612-215854.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/upgrade-fairphone-liefert-android-17-aus-2612-215854.html</guid>
+      <description>So schnell wie zuvor noch nie erhalten Besitzer des Fairphone 6 und 6+ die aktuelle Android-Version 17. Das Fairphone 5 soll 2027 folgen. (Fairphone, Smartphone)</description>
+      <pubDate>Tue, 01 Dec 2026 10:34:06 GMT</pubDate>
+    </item>
     <item>
       <title>USB2Shell: Über Kernel-Lücke lassen sich Linux-Systeme per USB-Stick kapern</title>
       <link>https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</guid>
-      <description>Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)</description>
+      <description>Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme zu erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)</description>
       <pubDate>Tue, 01 Dec 2026 10:22:03 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/moritz-schularick-oekonom-schlaegt-verkauf-von-vw-an-china-vor-2611-215651.html</guid>
       <description>VW sollte an China verkauft werden, "solange wir noch was für die kriegen", schlägt der Präsident des Kiel-Instituts für Weltwirtschaft vor. (VW, Wirtschaft)</description>
       <pubDate>Wed, 25 Nov 2026 14:40:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Outlook, Onedrive und Co.: Nach Ausfall herrscht bei Microsoft Alarmstufe Rot</title>
-      <link>https://www.golem.de/news/outlook-onedrive-und-co-nach-ausfall-herrscht-bei-microsoft-alarmstufe-rot-2611-215650.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/outlook-onedrive-und-co-nach-ausfall-herrscht-bei-microsoft-alarmstufe-rot-2611-215650.html</guid>
-      <description>Im Zuge des Code Red will Microsoft Prozesse verbessern, damit der nächste Ausfall nicht wieder einen Tag lang anhält. (Wirtschaft, Microsoft)</description>
-      <pubDate>Wed, 25 Nov 2026 14:21:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
