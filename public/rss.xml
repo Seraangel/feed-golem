@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 15:10:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:35:51 GMT</lastBuildDate>
+    <item>
+      <title>Kongress-Anhörung: Huang will Geliebter keine Geheimnisse verraten haben</title>
+      <link>https://www.golem.de/news/kongress-anhoerung-huang-will-geliebter-keine-geheimnisse-verraten-haben-2612-215873.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kongress-anhoerung-huang-will-geliebter-keine-geheimnisse-verraten-haben-2612-215873.html</guid>
+      <description>Nvidia-Chef Jensen Huang muss vor dem US-Kongress Rede und Antwort stehen. Zuvor hat er ein Statement zu seiner Affäre verbreitet. (Jensen Huang, Nvidia)</description>
+      <pubDate>Tue, 01 Dec 2026 15:31:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Vielseitige Kabeltasche für Reise und Büro günstig bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-vielseitige-kabeltasche-fuer-reise-und-buero-guenstig-bei-amazon-2612-215869.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/messenger-whatsapp-verschickt-nachrichten-bald-zur-wunschzeit-2611-215674.html</guid>
       <description>Whatsapp lässt Nachrichten bald vorplanen. Sie gehen sogar bei leerem Akku zum gewünschten Zeitpunkt raus. (Whatsapp, Instant Messenger)</description>
       <pubDate>Thu, 26 Nov 2026 07:50:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Palo Alto Networks: Firewall-Hersteller patcht Root-Lücke erst nach Monaten</title>
-      <link>https://www.golem.de/news/palo-alto-networks-firewall-hersteller-patcht-root-luecke-erst-nach-monaten-2611-215673.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/palo-alto-networks-firewall-hersteller-patcht-root-luecke-erst-nach-monaten-2611-215673.html</guid>
-      <description>Die Linux-Lücke Fragnesia ist seit Mai bekannt. Jetzt liefert Palo Alto Networks einen Patch für seine Firewalls - nachdem die Lücke bereits ausgenutzt wurde. (Sicherheitslücke, Server)</description>
-      <pubDate>Thu, 26 Nov 2026 07:40:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
