@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 09:30:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:35:55 GMT</lastBuildDate>
+    <item>
+      <title>Mathematik &amp; KI: Ist P ! = NP bald geklärt - und wäre das gut?</title>
+      <link>https://www.golem.de/news/mathematik-ki-ist-p-np-bald-geklaert-und-waere-das-gut-2612-215766.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mathematik-ki-ist-p-np-bald-geklaert-und-waere-das-gut-2612-215766.html</guid>
+      <description>KI-Modelle von OpenAI und Anthropic klären mit beeindruckendem Tempo mathematische Probleme. Forscher sind darüber geteilter Meinung und teilweise in Sorge. Von Johannes Hiltscher (KI, Bruce Schneier)</description>
+      <pubDate>Tue, 01 Dec 2026 09:30:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>KI in der Softwareentwicklung: "Mitarbeiter werden nicht durch KI ersetzt, sondern durch Mitarbeiter, die KI verwenden"</title>
+      <link>https://www.golem.de/news/ki-in-der-softwareentwicklung-mitarbeiter-werden-nicht-durch-ki-ersetzt-sondern-durch-mitarbeiter-die-ki-verwenden-2612-215811.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-in-der-softwareentwicklung-mitarbeiter-werden-nicht-durch-ki-ersetzt-sondern-durch-mitarbeiter-die-ki-verwenden-2612-215811.html</guid>
+      <description>Wie können CTOs ihren Entwicklern die Angst vor dem Jobverlust nehmen und sie auf die Arbeit mit KI-Agenten vorbereiten? Tomas Stiller gibt konkrete Empfehlungen. (KI, Softwareentwicklung)</description>
+      <pubDate>Tue, 01 Dec 2026 09:30:06 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Govee LED-Strip mit 20 Metern jetzt nur ein Euro pro Meter bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-govee-led-strip-mit-20-metern-jetzt-nur-ein-euro-pro-meter-bei-amazon-2612-215848.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/actionspiel-take-two-bestaetigt-xbox-leak-von-gta-6-2611-215647.html</guid>
       <description>Mehr als 3.000 Repositorys eines inoffiziellen PC-Ports von GTA 6 hat Github auf Betreiben von Take-Two gesperrt. (GTA 6, Take-Two)</description>
       <pubDate>Wed, 25 Nov 2026 13:39:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Küchengeräte von Ninja im günstigen Black Friday Deal bei Back Market</title>
-      <link>https://www.golem.de/news/anzeige-kuechengeraete-von-ninja-im-guenstigen-black-friday-deal-bei-back-market-2611-215642.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-kuechengeraete-von-ninja-im-guenstigen-black-friday-deal-bei-back-market-2611-215642.html</guid>
-      <description>Beliebte Küchengeräte von Ninja wie Heißluftfritteuse, Eismaschine und Mixer sind im Black Friday Deal bei Back Market besonders günstig. (Haushaltsgeräte, Black Friday)</description>
-      <pubDate>Wed, 25 Nov 2026 13:02:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Atomwaffen im All: Putins perfekte atomare Erpressung</title>
-      <link>https://www.golem.de/news/atomwaffen-im-all-putins-perfekte-atomare-erpressung-2611-215641.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/atomwaffen-im-all-putins-perfekte-atomare-erpressung-2611-215641.html</guid>
-      <description>Atomwaffen im Orbit zu stationieren, ist keine neue Idee. Ein Einsatz im All ist jedoch ein Szenario, in dem die Welt tatsächlich erpressbar wäre. Ein IMHO von Mario Petzold (Militär, Politik)</description>
-      <pubDate>Wed, 25 Nov 2026 12:56:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
