@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 12:15:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:35:46 GMT</lastBuildDate>
+    <item>
+      <title>(g+) App-Entwicklung mit React Native: Vom Design zur App - was generierter Code wirklich taugt</title>
+      <link>https://www.golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html</guid>
+      <description>Nicht jeder generierte App-Code ist funktional und wartbar. Wir zeigen mit einer React-Native-App, wie Entwickler die Qualität systematisch prüfen. Eine Anleitung von Fabian Deitelhoff (Softwareentwicklung, Barrierefreiheit)</description>
+      <pubDate>Tue, 01 Dec 2026 12:30:04 GMT</pubDate>
+    </item>
     <item>
       <title>Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität</title>
       <link>https://www.golem.de/news/studie-zu-verbrenner-aus-neue-fahrzeugklasse-daempft-hochlauf-der-e-mobilitaet-2612-215859.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-akku-handstaubsauger-von-einhell-zum-black-friday-nur-rund-55-euro-bei-amazon-2611-215658.html</guid>
       <description>Power-X-Change-System, drei Düsen und zwei Saugrohre: Der Einhell Akku-Handstaubsauger zum Bestpreis bei Amazon. (Technik/Hardware, Haushaltsgeräte)</description>
       <pubDate>Wed, 25 Nov 2026 17:30:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>US-Strafprozess gegen Huawei: Zehn Schuldsprüche und die Frage nach politischer Einflussnahme</title>
-      <link>https://www.golem.de/news/wirtschaftskrieg-us-gericht-muss-huawei-in-wichtigsten-anklagepunkten-freisprechen-2611-215662.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/wirtschaftskrieg-us-gericht-muss-huawei-in-wichtigsten-anklagepunkten-freisprechen-2611-215662.html</guid>
-      <description>Die US-Justiz wollte Huawei als kriminelle Vereinigung überführen - und scheiterte. Der Prozess zeigt, wie eng Strafverfolgung und geopolitische Interessen verflochten sind. Eine Analyse von Achim Sawall (Huawei, Wirtschaft)</description>
-      <pubDate>Wed, 25 Nov 2026 17:22:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
