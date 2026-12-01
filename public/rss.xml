@@ -11,7 +11,7 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 10:35:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:45:59 GMT</lastBuildDate>
     <item>
       <title>Upgrade: Fairphone liefert Android 17 aus</title>
       <link>https://www.golem.de/news/upgrade-fairphone-liefert-android-17-aus-2612-215854.html</link>
@@ -20,7 +20,7 @@
       <pubDate>Tue, 01 Dec 2026 10:34:06 GMT</pubDate>
     </item>
     <item>
-      <title>USB2Shell: Über Kernel-Lücke lassen sich Linux-Systeme per USB-Stick kapern</title>
+      <title>Kernel-Lücke USB2Shell: Linux-Systeme per USB-Stick kompromittierbar</title>
       <link>https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</guid>
       <description>Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme zu erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)</description>
