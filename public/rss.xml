@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 06:15:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:20:52 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Plattformunabhängige Desktop-Apps mit Python und Qt entwickeln</title>
+      <link>https://www.golem.de/news/anzeige-plattformunabhaengige-desktop-apps-mit-python-und-qt-entwickeln-2612-215835.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-plattformunabhaengige-desktop-apps-mit-python-und-qt-entwickeln-2612-215835.html</guid>
+      <description>Python und Qt ermöglichen plattformunabhängige Desktop-Anwendungen. Ein zweitägiger Online-Workshop vermittelt die Entwicklung vom ersten Fenster bis zum ausführbaren Programm. (Golem Karrierewelt, Python)</description>
+      <pubDate>Tue, 01 Dec 2026 06:15:07 GMT</pubDate>
+    </item>
     <item>
       <title>Update: Rockstar behebt Grafik- und Gameplayfehler in GTA 6</title>
       <link>https://www.golem.de/news/update-rockstar-behebt-grafik-und-gameplayfehler-in-gta-6-2612-215836.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spielebranche-cd-projekt-red-und-sony-tun-sich-fuer-the-witcher-4-zusammen-2611-215634.html</guid>
       <description>Sony unterstützt das polnische Studio bei der Werbung für das Rollenspiel. Eine ähnliche Zusammenarbeit gab es bereits bei GTA 6. (The Witcher 4, Rollenspiel)</description>
       <pubDate>Wed, 25 Nov 2026 09:48:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CIA-System gehackt: Cyberangriff könnte Prioritäten der US-Geheimdienste offenlegen</title>
-      <link>https://www.golem.de/news/us-geheimdienst-cyberangriff-trifft-analysesystem-der-cia-2611-215631.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/us-geheimdienst-cyberangriff-trifft-analysesystem-der-cia-2611-215631.html</guid>
-      <description>Angreifer haben wohl Zugriff auf ein Analysesystem der CIA erlangt. Die Daten sind zwar nicht geheim, bergen aber dennoch Risiken für US-Geheimdienste. (Geheimdienste, KI)</description>
-      <pubDate>Wed, 25 Nov 2026 09:27:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
