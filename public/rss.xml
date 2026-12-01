@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 08:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:56:14 GMT</lastBuildDate>
+    <item>
+      <title>Entwickler ausgesperrt: Google will SMS-Freigabe für gesperrte Konten ausweiten</title>
+      <link>https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html</guid>
+      <description>Nach der öffentlichen Kritik an der Sperre des Google-Accounts eines Entwicklers, verspricht Google Besserung. (Google, Gmail)</description>
+      <pubDate>Tue, 01 Dec 2026 08:54:08 GMT</pubDate>
+    </item>
     <item>
       <title>KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg</title>
       <link>https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/microsoft-365-wie-admins-typische-sicherheitsluecken-verhindern-2611-215590.html</guid>
       <description>Ausgehebelte MFA, verwaiste Gastkonten und alte Freigabelinks: Wir zeigen, wo bei Microsoft 365 Risiken bestehen und wie diese sich vermindern lassen. Ein Ratgebertext von Aaron Siller (Microsoft 365, API)</description>
       <pubDate>Wed, 25 Nov 2026 12:30:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vertriebskooperation: Bahn verkauft Flixtrain-Tickets via DB-Navigator</title>
-      <link>https://www.golem.de/news/vertriebskooperation-bahn-verkauft-flixtrain-tickets-via-db-navigator-2611-215643.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/vertriebskooperation-bahn-verkauft-flixtrain-tickets-via-db-navigator-2611-215643.html</guid>
-      <description>Erstmals können Tickets für den Bahnkonkurrenten in der DB-App und auf bahn.de gebucht werden. Auch kombinierte Fahrten sind möglich. (Deutsche Bahn, Mobilität)</description>
-      <pubDate>Wed, 25 Nov 2026 12:22:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
