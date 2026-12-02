@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 08:40:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:45:45 GMT</lastBuildDate>
+    <item>
+      <title>KI: Amazons Ergo kann auf eigener Infrastruktur betrieben werden</title>
+      <link>https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html</guid>
+      <description>Amazon stellt sein erstes eigenes Open-Weights-Modell vor. Ergo soll vor allem Programmier- und Agentenaufgaben schnell und günstig erledigen. (Amazon, KI)</description>
+      <pubDate>Wed, 02 Dec 2026 08:44:06 GMT</pubDate>
+    </item>
     <item>
       <title>Umbau: Google will Suche zum persönlichen Wissensagenten umbauen</title>
       <link>https://www.golem.de/news/umbau-google-will-suche-zum-persoenlichen-wissensagenten-umbauen-2612-215891.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nach-jensen-huangs-rueckkehr-nvidia-droht-schlechteres-kreditrating-2611-215689.html</guid>
       <description>Zweifel an der Unabhängigkeit des Nvidia-Managements führen dazu, dass S&amp;P den Konzern auf eine Negativliste setzt. (Nvidia, Wirtschaft)</description>
       <pubDate>Thu, 26 Nov 2026 11:17:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Offiziell bestätigt: Sparkassen unterstützen Google Pay nach Jahren der Wartezeit</title>
-      <link>https://www.golem.de/news/offiziell-bestaetigt-sparkassen-unterstuetzen-google-pay-auf-android-smartphones-2611-215688.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/offiziell-bestaetigt-sparkassen-unterstuetzen-google-pay-auf-android-smartphones-2611-215688.html</guid>
-      <description>Darauf hat die Sparkassenkundschaft seit vielen Jahren gewartet: Unterstützung von Google Pay auf Android-Smartphones und passenden Smartwatches. (Sparkasse, Smartphone)</description>
-      <pubDate>Thu, 26 Nov 2026 11:03:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
