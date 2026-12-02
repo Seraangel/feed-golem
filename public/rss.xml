@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 15:20:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:35:46 GMT</lastBuildDate>
+    <item>
+      <title>Nach Ford-Aus in Köln: Welche deutsche Autofabrik trifft es als Nächstes?</title>
+      <link>https://www.golem.de/news/nach-ford-aus-in-koeln-welche-deutsche-autofabrik-trifft-es-als-naechstes-2612-215925.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nach-ford-aus-in-koeln-welche-deutsche-autofabrik-trifft-es-als-naechstes-2612-215925.html</guid>
+      <description>Nach fast 100 Jahren will Ford die Autoproduktion in Köln beenden. Das liegt an Ford selbst, ist aber eine Warnung für den Standort Deutschland. Eine Analyse von Friedhelm Greis (Auto, Elektroauto)</description>
+      <pubDate>Wed, 02 Dec 2026 15:33:06 GMT</pubDate>
+    </item>
     <item>
       <title>Ab 1. Januar: Bundesregierung beschließt Spritpreisdeckel</title>
       <link>https://www.golem.de/news/ab-1-januar-bundesregierung-beschliesst-spritpreisdeckel-2612-215930.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-ps5-controller-dualsense-am-black-friday-unter-60-euro-bei-amazon-2611-215723.html</guid>
       <description>Der Dualsense-Controller bringt haptisches Feedback und adaptive Trigger für GTA VI mit und ist jetzt deutlich günstiger zu haben. (Technik/Hardware, Spiele)</description>
       <pubDate>Fri, 27 Nov 2026 07:47:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sicherheit: Hardwarelücken schwächen den PIN-Schutz von Windows</title>
-      <link>https://www.golem.de/news/sicherheit-hardwareluecken-schwaechen-den-pin-schutz-von-windows-2611-215720.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sicherheit-hardwareluecken-schwaechen-den-pin-schutz-von-windows-2611-215720.html</guid>
-      <description>Die TU Berlin hat zwei Schwachstellen entdeckt, die das Erraten von PINs für die Windows-Anmeldung und Laufwerksverschlüsselung erleichtern. (Windows Hello, Microsoft)</description>
-      <pubDate>Fri, 27 Nov 2026 07:40:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
