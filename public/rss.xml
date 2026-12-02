@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 07:05:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:15:41 GMT</lastBuildDate>
+    <item>
+      <title>Smart Glasses im Auto: Das Navi in der Brille</title>
+      <link>https://www.golem.de/news/smart-glasses-im-auto-das-navi-in-der-brille-2612-215870.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/smart-glasses-im-auto-das-navi-in-der-brille-2612-215870.html</guid>
+      <description>Mercedes integriert Metas smarte Brillen ins Infotainmentsystem. Fahrer können künftig Navi-Ansagen und Nachrichten hören, ohne Mitfahrer zu stören. Ein Bericht von Fabian Hoberg (Datenbrille, Navigationssystem)</description>
+      <pubDate>Wed, 02 Dec 2026 07:12:01 GMT</pubDate>
+    </item>
     <item>
       <title>Mediathek: James-Bond-Filme zwei Monate lang kostenlos und werbefrei beim ZDF verfügbar</title>
       <link>https://www.golem.de/news/mediathek-james-bond-filme-zwei-monate-lang-kostenlos-und-werbefrei-beim-zdf-verfuegbar-2612-215889.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/n-hoch-9-4-openai-will-untergrenze-fuer-matrixmultiplikation-gefunden-haben-2611-215683.html</guid>
       <description>Wie viele Multiplikationen braucht eine Matrixmultiplikation? OpenAIs KI soll die runde, praktisch nur für Mathematiker relevante Antwort gefunden haben. (Innovation &amp; Forschung, KI)</description>
       <pubDate>Thu, 26 Nov 2026 10:27:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Auch in Deutschland: 22 Organisationen über Check-Point-Server gehackt</title>
-      <link>https://www.golem.de/news/auch-in-deutschland-22-organisationen-ueber-check-point-server-gehackt-2611-215682.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/auch-in-deutschland-22-organisationen-ueber-check-point-server-gehackt-2611-215682.html</guid>
-      <description>Angreifer haben es auf Check-Point-Server abgesehen. Durch teils seit Monaten bekannte Sicherheitslücken konnten sie in mehrere IT-Umgebungen eindringen. (Sicherheitslücke, KI)</description>
-      <pubDate>Thu, 26 Nov 2026 10:14:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
