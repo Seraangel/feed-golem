@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 11:20:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:35:41 GMT</lastBuildDate>
+    <item>
+      <title>Schadsoftware: Fake-2FA-Apps im Microsoft Store schleusen Backdoors ein</title>
+      <link>https://www.golem.de/news/schadsoftware-fake-2fa-apps-im-microsoft-store-schleusen-backdoors-ein-2612-215914.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/schadsoftware-fake-2fa-apps-im-microsoft-store-schleusen-backdoors-ein-2612-215914.html</guid>
+      <description>Vier Apps im Microsoft Store gaben sich als 2FA- und KI-Tool aus. Dahinter steckten allerdings Backdoors. (Datensicherheit, Virus)</description>
+      <pubDate>Wed, 02 Dec 2026 11:33:06 GMT</pubDate>
+    </item>
     <item>
       <title>Cellforce-Werk: SPC Energy investiert 130 Millionen in Natrium-Ionen-Zellen</title>
       <link>https://www.golem.de/news/cellforce-werk-spc-energy-investiert-130-millionen-in-natrium-ionen-zellen-2612-215911.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/batterien-mit-dem-falschen-heimspeicher-kann-es-teuer-werden-2611-215709.html</guid>
       <description>Eine Studie zeigt gravierende Unterschiede bei Batteriespeichern für zu Hause. Mancher Gesamtwirkungsgrad liegt bei 60 Prozent. (Akku, Smart Meter)</description>
       <pubDate>Thu, 26 Nov 2026 16:15:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Beliebter Plattenspieler mit Bluetooth von Sony und Vinyl im Amazon-Preisfall</title>
-      <link>https://www.golem.de/news/anzeige-beliebter-plattenspieler-mit-bluetooth-von-sony-und-vinyl-im-amazon-preisfall-2611-215706.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebter-plattenspieler-mit-bluetooth-von-sony-und-vinyl-im-amazon-preisfall-2611-215706.html</guid>
-      <description>Günstiger als im Schnitt der vergangenen Wochen gibt es einen Plattenspieler von Sony mit Bluetooth bei Amazon. Auch Schallplatten sind reduziert. (Bluetooth, USB-Plattenspieler)</description>
-      <pubDate>Thu, 26 Nov 2026 16:05:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
