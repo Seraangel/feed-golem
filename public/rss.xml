@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 11:35:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:50:42 GMT</lastBuildDate>
+    <item>
+      <title>Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt</title>
+      <link>https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html</guid>
+      <description>Fritz hat KI auf die Router-Firmware der Fritzbox angesetzt. Dabei sollen 5.000 mögliche Lücken gefunden worden sein. Die Bearbeitung dauert Monate. (Sicherheitslücke, Netzwerk)</description>
+      <pubDate>Wed, 02 Dec 2026 11:46:03 GMT</pubDate>
+    </item>
     <item>
       <title>Schadsoftware: Fake-2FA-Apps im Microsoft Store schleusen Backdoors ein</title>
       <link>https://www.golem.de/news/schadsoftware-fake-2fa-apps-im-microsoft-store-schleusen-backdoors-ein-2612-215914.html</link>
@@ -163,7 +170,7 @@
       <title>Mediathek: James-Bond-Filme zwei Monate lang kostenlos und werbefrei beim ZDF verfügbar</title>
       <link>https://www.golem.de/news/mediathek-james-bond-filme-zwei-monate-lang-kostenlos-und-werbefrei-beim-zdf-verfuegbar-2612-215889.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/mediathek-james-bond-filme-zwei-monate-lang-kostenlos-und-werbefrei-beim-zdf-verfuegbar-2612-215889.html</guid>
-      <description>Das ZDF zeigt die komplette James-Bond-Filmreihe kostenlos und ohne Werbung. Mit dabei ist ein inoffizieller Bond-Film. (James Bond, Streaming)</description>
+      <description>Das ZDF zeigt fast die komplette James-Bond-Filmreihe kostenlos und ohne Werbung. Mit dabei ist ein inoffizieller Bond-Film. (James Bond, Streaming)</description>
       <pubDate>Wed, 02 Dec 2026 07:01:11 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-festplatten-dockingstation-mit-zwei-slots-fuer-unter-26-euro-2611-215711.html</guid>
       <description>Alte Festplatten auslesen oder leicht klonen: Die Icy Box IB-1232CL-U3 kostet während der Black Week so wenig wie selten. (Black Friday, Amazon)</description>
       <pubDate>Thu, 26 Nov 2026 16:19:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Batterien: Mit dem falschen Heimspeicher kann es teuer werden</title>
-      <link>https://www.golem.de/news/batterien-mit-dem-falschen-heimspeicher-kann-es-teuer-werden-2611-215709.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/batterien-mit-dem-falschen-heimspeicher-kann-es-teuer-werden-2611-215709.html</guid>
-      <description>Eine Studie zeigt gravierende Unterschiede bei Batteriespeichern für zu Hause. Mancher Gesamtwirkungsgrad liegt bei 60 Prozent. (Akku, Smart Meter)</description>
-      <pubDate>Thu, 26 Nov 2026 16:15:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
