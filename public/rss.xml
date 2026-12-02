@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 08:45:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:40 GMT</lastBuildDate>
+    <item>
+      <title>KI gewinnt: OpenAI knackt britischen Cyber-Härtetest in fünf Stunden</title>
+      <link>https://www.golem.de/news/ki-gewinnt-openai-knackt-britischen-cyber-haertetest-in-fuenf-stunden-2612-215892.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-gewinnt-openai-knackt-britischen-cyber-haertetest-in-fuenf-stunden-2612-215892.html</guid>
+      <description>Ein OpenAI-Modell löste eine besonders schwere Cyber-Aufgabe überraschend schnell und erhöht den Druck auf die britische IT-Sicherheit. (Security, KI)</description>
+      <pubDate>Wed, 02 Dec 2026 08:55:04 GMT</pubDate>
+    </item>
     <item>
       <title>KI: Amazons Ergo kann auf eigener Infrastruktur betrieben werden</title>
       <link>https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/vom-fbi-ueberlistet-wie-ein-datenretter-ransomware-opfer-abgezockt-haben-soll-2611-215691.html</guid>
       <description>Der Mann bot Ransomware-Opfern eine nahezu sichere Datenrettung anhand spezieller Tools an. Im Hintergrund lief aber wohl alles anders als beworben. (Ransomware, Verschlüsselung)</description>
       <pubDate>Thu, 26 Nov 2026 11:36:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nach Jensen Huangs Rückkehr: Nvidia droht schlechteres Kreditrating</title>
-      <link>https://www.golem.de/news/nach-jensen-huangs-rueckkehr-nvidia-droht-schlechteres-kreditrating-2611-215689.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nach-jensen-huangs-rueckkehr-nvidia-droht-schlechteres-kreditrating-2611-215689.html</guid>
-      <description>Zweifel an der Unabhängigkeit des Nvidia-Managements führen dazu, dass S&amp;P den Konzern auf eine Negativliste setzt. (Nvidia, Wirtschaft)</description>
-      <pubDate>Thu, 26 Nov 2026 11:17:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
