@@ -11,12 +11,19 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 14:55:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:05:49 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Haribo-USB-Ladegerät mit 65 W und drei Anschlüssen für unter 15 Euro</title>
+      <link>https://www.golem.de/news/anzeige-haribo-usb-ladegeraet-mit-65-w-und-drei-anschluessen-fuer-unter-15-euro-2612-215926.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-haribo-usb-ladegeraet-mit-65-w-und-drei-anschluessen-fuer-unter-15-euro-2612-215926.html</guid>
+      <description>Ein Netzteil für Smartphone, Tablet und Notebook: Das Haribo-Ladegerät bietet 65 W Spitzenleistung und ist bei Amazon wieder günstiger verfügbar. (Technik/Hardware, Amazon)</description>
+      <pubDate>Wed, 02 Dec 2026 15:02:08 GMT</pubDate>
+    </item>
     <item>
       <title>Orbitale Rechenzentren: Cisco und Thales Alenia Space planen KI-Infrastruktur im All</title>
       <link>https://www.golem.de/news/orbitale-rechenzentren-cisco-und-thales-alenia-space-planen-ki-infrastruktur-im-all-2612-215927.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/orbitale-rechenzentren-cisco-und-thales-alenia-space-planen-ki-infrastruktur-im-all-2612-215927.html</guid>
-      <description>Cisco und der Raumfahrtkonzern Thales Alenia Space wollen Europas erste Recheninfrastruktur im Orbit entwickeln. Das Vorhaben wirft Fragen zur Souveränität auf. (Souveränität, Cisco)</description>
+      <description>Cisco und der Raumfahrt-Konzern Thales Alenia Space wollen Europas erste Recheninfrastruktur im Orbit entwickeln. Das Vorhaben wirft Fragen zur Souveränität auf. (Souveränität, Cisco)</description>
       <pubDate>Wed, 02 Dec 2026 14:54:08 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nova-lake-intels-topmodell-kommt-offenbar-mit-144-mbyte-cache-2611-215721.html</guid>
       <description>Ein Leak beschreibt sieben neue Nova-Lake-CPUs. Das Spitzenmodell soll 28 Kerne bieten und mit bis zu 5,5 GHz takten. (Intel, Prozessor)</description>
       <pubDate>Fri, 27 Nov 2026 07:30:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Onlineshopping: EU zwingt Temu zu eindeutigen Preisen und echten Bewertungen</title>
-      <link>https://www.golem.de/news/onlineshopping-eu-zwingt-temu-zu-eindeutigen-preisen-und-echten-bewertungen-2611-215719.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/onlineshopping-eu-zwingt-temu-zu-eindeutigen-preisen-und-echten-bewertungen-2611-215719.html</guid>
-      <description>Temu will den eigenen Onlineshop verbraucherfreundlicher machen. Dazu gehören eindeutige Preise und Verhinderungen von Fake-Bewertungen. (Temu, Onlineshop)</description>
-      <pubDate>Fri, 27 Nov 2026 07:24:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
