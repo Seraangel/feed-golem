@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 10:05:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:15:51 GMT</lastBuildDate>
+    <item>
+      <title>Warren Buffett ist tot: Der Multimilliardär, der bürgerlich lebte</title>
+      <link>https://www.golem.de/news/warren-buffett-ist-tot-der-multimilliardaer-der-buergerlich-lebte-2612-215902.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/warren-buffett-ist-tot-der-multimilliardaer-der-buergerlich-lebte-2612-215902.html</guid>
+      <description>Cola zum Frühstück und Fast Food zum Mittag: Warren Buffett lebte so bescheiden, dass seine Kinder lange nichts von seinem Reichtum wussten. (Bill Gates, Wirtschaft)</description>
+      <pubDate>Wed, 02 Dec 2026 10:12:03 GMT</pubDate>
+    </item>
     <item>
       <title>Laufzeitumgebung: Wine bringt native Arm64-Unterstützung für Apple Silicon</title>
       <link>https://www.golem.de/news/laufzeitumgebung-wine-bringt-native-arm64-unterstuetzung-fuer-apple-silicon-2612-215900.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/bis-zu-45-prozent-serverhersteller-erhoehen-nachtraeglich-preise-2611-215698.html</guid>
       <description>Auch die Hersteller von Servern sind angeblich von den Preissteigerungen für Speicher kalt erwischt worden - und versuchen, Mehrkosten weiterzugeben. (Server, Dell)</description>
       <pubDate>Thu, 26 Nov 2026 14:00:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Leak: GTA 6 wird zum Grand Theft an Rockstar Games</title>
-      <link>https://www.golem.de/news/leak-gta-6-wird-zum-grand-theft-an-rockstar-games-2611-215697.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/leak-gta-6-wird-zum-grand-theft-an-rockstar-games-2611-215697.html</guid>
-      <description>Der Leak der Xbox-Version von GTA 6 wird weitreichende Folgen haben. Für Rockstar Games steht die Veröffentlichungsstrategie der kommenden Jahre auf dem Spiel. (GTA 6, IMHO)</description>
-      <pubDate>Thu, 26 Nov 2026 13:37:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
