@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 09:50:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:05:43 GMT</lastBuildDate>
+    <item>
+      <title>Laufzeitumgebung: Wine bringt native Arm64-Unterstützung für Apple Silicon</title>
+      <link>https://www.golem.de/news/laufzeitumgebung-wine-bringt-native-arm64-unterstuetzung-fuer-apple-silicon-2612-215900.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/laufzeitumgebung-wine-bringt-native-arm64-unterstuetzung-fuer-apple-silicon-2612-215900.html</guid>
+      <description>Mit dem Update auf Version 11.23 wird Wine auf Arm64 MacOS-kompatibel und aktualisiert die Grafikschnittstelle. (Linux, Apple)</description>
+      <pubDate>Wed, 02 Dec 2026 10:03:02 GMT</pubDate>
+    </item>
     <item>
       <title>Rockstar Games: Spieler beendet die Story von GTA 6 mit null Kills</title>
       <link>https://www.golem.de/news/rockstar-games-spieler-beendet-die-story-von-gta-6-mit-null-kills-2612-215899.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/leak-gta-6-wird-zum-grand-theft-an-rockstar-games-2611-215697.html</guid>
       <description>Der Leak der Xbox-Version von GTA 6 wird weitreichende Folgen haben. Für Rockstar Games steht die Veröffentlichungsstrategie der kommenden Jahre auf dem Spiel. (GTA 6, IMHO)</description>
       <pubDate>Thu, 26 Nov 2026 13:37:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mobiler Canon-Fotodrucker fürs Smartphone zum Sensationspreis von 69 Euro</title>
-      <link>https://www.golem.de/news/anzeige-mobiler-canon-fotodrucker-fuers-smartphone-zum-sensationspreis-von-69-euro-2611-215696.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mobiler-canon-fotodrucker-fuers-smartphone-zum-sensationspreis-von-69-euro-2611-215696.html</guid>
-      <description>Den mobilen Drucker Canon Zoemini 2 für Ausdrucke direkt vom Smartphone gibt es am Black Friday bei Amazon zum Tiefstpreis von 69 Euro. (Black Friday, Drucker)</description>
-      <pubDate>Thu, 26 Nov 2026 13:04:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
