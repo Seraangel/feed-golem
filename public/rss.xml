@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 18:15:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:20:49 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Security Incidents: Im Ernstfall richtig reagieren</title>
+      <link>https://www.golem.de/news/anzeige-security-incidents-im-ernstfall-richtig-reagieren-2612-215881.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-security-incidents-im-ernstfall-richtig-reagieren-2612-215881.html</guid>
+      <description>Bei Cyberangriffen gilt es, Schäden zu begrenzen und Beweise zu sichern. Ein Online-Workshop vermittelt die technischen und organisatorischen Grundlagen der Incident Response. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Wed, 02 Dec 2026 06:15:02 GMT</pubDate>
+    </item>
     <item>
       <title>Verteidigung: Industrie will selbst Drohnenabwehr übernehmen</title>
       <link>https://www.golem.de/news/verteidigung-industrie-will-selbst-drohnenabwehr-uebernehmen-2612-215882.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/bug-in-office-365-word-zeigt-nach-start-nur-leeres-pop-up-an-2611-215685.html</guid>
       <description>Die Office-Community ist verwirrt über das merkwürdige Fenster. Microsoft hat es als einen Bug identifiziert. (Microsoft 365, Microsoft)</description>
       <pubDate>Thu, 26 Nov 2026 10:01:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Destillation: Tim Sweeney bezeichnet Claude als Müll</title>
-      <link>https://www.golem.de/news/destillation-tim-sweeney-bezeichnet-claude-als-muell-2611-215681.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/destillation-tim-sweeney-bezeichnet-claude-als-muell-2611-215681.html</guid>
-      <description>Ausgerechnet der als KI-Befürworter bekannte Chef von Epic Games hat ein spezielles Problem mit Claude. (Tim Sweeney, KI)</description>
-      <pubDate>Thu, 26 Nov 2026 09:48:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
