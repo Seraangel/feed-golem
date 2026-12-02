@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 09:15:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:20:55 GMT</lastBuildDate>
+    <item>
+      <title>Sicherheitsvorfall bestätigt: Deutschlandticket-App seit Tagen unbrauchbar</title>
+      <link>https://www.golem.de/news/sicherheitsvorfall-bestaetigt-deutschlandticket-app-seit-tagen-unbrauchbar-2612-215898.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsvorfall-bestaetigt-deutschlandticket-app-seit-tagen-unbrauchbar-2612-215898.html</guid>
+      <description>Der Anbieter der Deutschlandticket-App hatte einen Sicherheitsvorfall. Über die Apps zahlreicher Verkehrsverbünde sind keine Ticketkäufe möglich. (Handyticket, Deutsche Bahn)</description>
+      <pubDate>Wed, 02 Dec 2026 09:19:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Govee-Lichterkette für den Christbaum mit 375 LEDs für unter 90 Euro</title>
       <link>https://www.golem.de/news/anzeige-govee-lichterkette-fuer-den-christbaum-mit-375-leds-fuer-unter-90-euro-2612-215897.html</link>
@@ -102,6 +109,13 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-vibe-coding-eigene-apps-mit-ki-statt-programmiercode-2612-215877.html</guid>
       <description>Mit Vibe Coding lassen sich Anwendungen ohne Programmierkenntnisse entwickeln. Ein Online-Workshop vermittelt den praktischen Einsatz von ChatGPT zur Softwareentwicklung. (Golem Karrierewelt, Programmiersprachen)</description>
       <pubDate>Tue, 01 Dec 2026 17:45:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Beliebter Ford GT40 von Lego Technic befristet im Amazon-Angebot</title>
+      <link>https://www.golem.de/news/anzeige-beliebter-ford-gt41-von-lego-technic-befristet-im-amazon-angebot-2612-215878.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebter-ford-gt41-von-lego-technic-befristet-im-amazon-angebot-2612-215878.html</guid>
+      <description>Zuletzt über 3.000-mal gekauft: Eine Motorsportlegende aus 793 Lego-Technic-Teilen gibt es auch nach dem Black Friday noch zum Sparpreis. (Lego, Technik/Hardware)</description>
+      <pubDate>Tue, 01 Dec 2026 17:20:10 GMT</pubDate>
     </item>
     <item>
       <title>HPE Discover Barcelona: HPE erweitert Private Cloud AI mit Nvidia-B300-GPUs</title>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/go-programmierung-typensicherer-datenbankzugriff-ohne-laestige-handarbeit-2611-215684.html</guid>
       <description>sqlc generiert aus SQL-Abfragen typensicheren Go-Code. Wir zeigen anhand eines Beispielprojekts, wie Entwickler das Tool einsetzen. Eine Anleitung von Dominik Robert (SQL, PostgreSQL)</description>
       <pubDate>Thu, 26 Nov 2026 12:30:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Automotive: Was würde eine chinesische Übernahme für Volkswagen bedeuten?</title>
-      <link>https://www.golem.de/news/automotive-was-wuerde-eine-chinesische-uebernahme-fuer-volkswagen-bedeuten-2611-215690.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/automotive-was-wuerde-eine-chinesische-uebernahme-fuer-volkswagen-bedeuten-2611-215690.html</guid>
-      <description>Ein Ökonom schlägt vor, VW an China zu verkaufen. Die Produktion könnte in Deutschland bleiben, die Entwicklung nach China wandern - mit Folgen für Arbeitsplätze und technologische Eigenständigkeit. Eine Analyse von Tobias Költzsch (VW, Elektroauto)</description>
-      <pubDate>Thu, 26 Nov 2026 12:10:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Black Weeks bei o2 - iPhone 18 Pro Max und Airpods Pro 3 im Tarif für nur 1 Euro</title>
-      <link>https://www.golem.de/news/anzeige-black-weeks-bei-o2-iphone-18-pro-max-und-airpods-pro-3-im-tarif-fuer-nur-1-euro-2611-215693.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-black-weeks-bei-o2-iphone-18-pro-max-und-airpods-pro-3-im-tarif-fuer-nur-1-euro-2611-215693.html</guid>
-      <description>Volle Apple-Power bei o2: im Rahmen der Black Weeks ist das iPhone 18 Pro Max mit den Airpods Pro 3 besonders günstig erhältlich. (iPhone 18, Apple)</description>
-      <pubDate>Thu, 26 Nov 2026 11:57:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
