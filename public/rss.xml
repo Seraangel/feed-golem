@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 16:13:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:31:07 GMT</lastBuildDate>
+    <item>
+      <title>Gaming: Indiepublisher kritisieren Valve nach Absage des Steam Next Fest</title>
+      <link>https://www.golem.de/news/gaming-indiepublisher-kritisieren-valve-nach-absage-des-steam-next-fest-2612-215933.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gaming-indiepublisher-kritisieren-valve-nach-absage-des-steam-next-fest-2612-215933.html</guid>
+      <description>Bei Steam stauen sich Spiele und Demos zur Prüfung. Brancheninsider sehen generative KI als Ursache. (Steam, Valve)</description>
+      <pubDate>Wed, 02 Dec 2026 16:26:05 GMT</pubDate>
+    </item>
     <item>
       <title>Cloud and AI Development Act: Grünen-Abgeordnete warnt vor 73-Milliarden-Belastung durch EU-Rechenzentren</title>
       <link>https://www.golem.de/news/cloud-and-ai-development-act-gruenen-abgeordnete-warnt-vor-73-milliarden-belastung-durch-eu-rechenzentren-2612-215932.html</link>
@@ -34,7 +41,7 @@
       <pubDate>Wed, 02 Dec 2026 15:33:06 GMT</pubDate>
     </item>
     <item>
-      <title>Ab 1. Januar: Bundesregierung beschließt Spritpreisdeckel</title>
+      <title>Ab 1. Januar: Bundesregierung beschließt Spritpreisdeckel auch für Autobahntankstellen</title>
       <link>https://www.golem.de/news/ab-1-januar-bundesregierung-beschliesst-spritpreisdeckel-2612-215930.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/ab-1-januar-bundesregierung-beschliesst-spritpreisdeckel-2612-215930.html</guid>
       <description>Die Bundesregierung wird einen Höchstpreis für Benzin und Diesel festlegen - mit regionalen Abstufungen. Das Gesetz ist bis Ende 2027 befristet. (Bundesregierung, Politik)</description>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/warum-ihr-trotz-krankheit-arbeitet-solange-du-nicht-im-spital-bist-arbeitest-du-das-ist-doch-normal-2611-215695.html</guid>
       <description>Mit gebrochenen Rippen am Schreibtisch, mit Lungenentzündung am Laptop: Golem-Leser erzählen, warum sie auch ohne Druck von Vorgesetzten krank arbeiten. (Arbeit, Wirtschaft)</description>
       <pubDate>Fri, 27 Nov 2026 08:32:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Fußball: Interne Daten bei Angriff auf Fifa erbeutet</title>
-      <link>https://www.golem.de/news/fussball-interne-daten-bei-angriff-auf-fifa-erbeutet-2611-215716.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/fussball-interne-daten-bei-angriff-auf-fifa-erbeutet-2611-215716.html</guid>
-      <description>Bei einem Cyberangriff auf die Fifa sind persönliche und geschäftliche Daten entwendet worden. (Fifa, Security)</description>
-      <pubDate>Fri, 27 Nov 2026 08:15:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
