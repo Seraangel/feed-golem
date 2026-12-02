@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 06:20:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:05:44 GMT</lastBuildDate>
+    <item>
+      <title>Mediathek: James-Bond-Filme zwei Monate lang kostenlos und werbefrei beim ZDF verfügbar</title>
+      <link>https://www.golem.de/news/mediathek-james-bond-filme-zwei-monate-lang-kostenlos-und-werbefrei-beim-zdf-verfuegbar-2612-215889.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mediathek-james-bond-filme-zwei-monate-lang-kostenlos-und-werbefrei-beim-zdf-verfuegbar-2612-215889.html</guid>
+      <description>Das ZDF zeigt die komplette James-Bond-Filmreihe kostenlos und ohne Werbung. Mit dabei ist ein inoffizieller Bond-Film. (James Bond, Streaming)</description>
+      <pubDate>Wed, 02 Dec 2026 07:01:11 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Security Incidents: Im Ernstfall richtig reagieren</title>
       <link>https://www.golem.de/news/anzeige-security-incidents-im-ernstfall-richtig-reagieren-2612-215881.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/auch-in-deutschland-22-organisationen-ueber-check-point-server-gehackt-2611-215682.html</guid>
       <description>Angreifer haben es auf Check-Point-Server abgesehen. Durch teils seit Monaten bekannte Sicherheitslücken konnten sie in mehrere IT-Umgebungen eindringen. (Sicherheitslücke, KI)</description>
       <pubDate>Thu, 26 Nov 2026 10:14:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bug in Office 365: Word zeigt nach Start nur leeres Pop-up an</title>
-      <link>https://www.golem.de/news/bug-in-office-365-word-zeigt-nach-start-nur-leeres-pop-up-an-2611-215685.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/bug-in-office-365-word-zeigt-nach-start-nur-leeres-pop-up-an-2611-215685.html</guid>
-      <description>Die Office-Community ist verwirrt über das merkwürdige Fenster. Microsoft hat es als einen Bug identifiziert. (Microsoft 365, Microsoft)</description>
-      <pubDate>Thu, 26 Nov 2026 10:01:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
