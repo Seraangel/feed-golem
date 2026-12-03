@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 09:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:00:51 GMT</lastBuildDate>
+    <item>
+      <title>Digitalkameras: Fujifilm und Nikon bringen neue APS-C-Boliden</title>
+      <link>https://www.golem.de/news/digitalkameras-fujifilm-und-nikon-bringen-neue-aps-c-boliden-2612-215958.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/digitalkameras-fujifilm-und-nikon-bringen-neue-aps-c-boliden-2612-215958.html</guid>
+      <description>Rund 40 Megapixel, 8K-Video und leistungsfähige Autofokussysteme: Mit der X-T6 und der Z70 bekommt das gehobene APS-C-Segment Zuwachs. (Fujifilm, Kameras)</description>
+      <pubDate>Thu, 03 Dec 2026 09:58:10 GMT</pubDate>
+    </item>
     <item>
       <title>Fortnite spielbar: Epic Games bringt Easy Anti Cheat auf Linux zum Laufen</title>
       <link>https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-165-w-powerbank-von-anker-mit-display-und-zwei-kabeln-fuer-unter-75-euro-2611-215758.html</guid>
       <description>Die Anker Laptop Powerbank A1695 kostet am Black Friday so wenig wie seit Monaten nicht. (Black Friday, Amazon)</description>
       <pubDate>Fri, 27 Nov 2026 14:33:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CPU im Backofen: Neues Werkzeug köpft Prozessoren schonender</title>
-      <link>https://www.golem.de/news/cpu-im-backofen-neues-werkzeug-koepft-prozessoren-schonender-2611-215756.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cpu-im-backofen-neues-werkzeug-koepft-prozessoren-schonender-2611-215756.html</guid>
-      <description>Thermal Grizzly stellt ein Werkzeug vor, das CPUs mit Hitze statt Gewalt vom Heatspreader trennt. Das allein genügt aber nicht. (Prozessor, PC-Hardware)</description>
-      <pubDate>Fri, 27 Nov 2026 14:28:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
