@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 12:20:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:35:48 GMT</lastBuildDate>
+    <item>
+      <title>13.000 Tonnen Fracht: Elektro-Frachtschiff nutzt Akku, Segel und Panels</title>
+      <link>https://www.golem.de/news/13-000-tonnen-fracht-elektro-frachtschiff-nutzt-akku-segel-und-panels-2612-215971.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/13-000-tonnen-fracht-elektro-frachtschiff-nutzt-akku-segel-und-panels-2612-215971.html</guid>
+      <description>Ein noch mit Dieselaggregat ausgestattetes Transportschiff wird zum derzeit größten Elektroschiff umgerüstet. Sein Einsatzgebiet macht das möglich. (Elektromobilität, Verkehr)</description>
+      <pubDate>Thu, 03 Dec 2026 12:32:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>(g+) Tool-Migration in der Realität: Von Azure Devops zu Github Enterprise - wenn der Umzug zum Umbau wird</title>
+      <link>https://www.golem.de/news/tool-migration-in-der-realitaet-von-azure-devops-zu-github-enterprise-wenn-der-umzug-zum-umbau-wird-2612-215960.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/tool-migration-in-der-realitaet-von-azure-devops-zu-github-enterprise-wenn-der-umzug-zum-umbau-wird-2612-215960.html</guid>
+      <description>Repositories sind in Stunden zu Github Enterprise umgezogen. Pipelines, Berechtigungen und Benutzerkonten beschäftigen die Teams aber noch monatelang. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, Server)</description>
+      <pubDate>Thu, 03 Dec 2026 12:30:01 GMT</pubDate>
+    </item>
     <item>
       <title>KI-Angriffskampagne: Hacker stehlen Zugangsdaten von über 400 Organisationen</title>
       <link>https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-gestuetzte-softwareentwicklung-wenn-das-gedaechtnis-von-coding-agenten-zum-problem-wird-2611-215745.html</guid>
       <description>Coding-Agenten können auf frühere Projektentscheidungen zurückgreifen. Doch nicht alle sind noch gültig. Wir zeigen, wie Codex mit widersprüchlichen Vorgaben umgeht. Ein Praxistest von Fabian Deitelhoff (Softwareentwicklung, KI)</description>
       <pubDate>Sat, 28 Nov 2026 09:00:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Defense Radar: Wie Deutschland seine Flugabwehr neu aufstellt</title>
-      <link>https://www.golem.de/news/defense-radar-wie-deutschland-seine-luftabwehr-neu-aufstellt-2611-215765.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/defense-radar-wie-deutschland-seine-luftabwehr-neu-aufstellt-2611-215765.html</guid>
-      <description>IRIS-T-SLM ist bereits im Ukrainekrieg im Einsatz. Welche Rolle das Flugabwehrsystem künftig bei der Bundeswehr spielt, erklären wir in unserem Defense Radar auf Youtube. (Defense Radar, Politik)</description>
-      <pubDate>Sat, 28 Nov 2026 08:35:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: 50 Prozent Rabatt auf alle E-Learning-Kurse</title>
-      <link>https://www.golem.de/news/anzeige-50-prozent-rabatt-auf-alle-e-learning-kurse-2611-215773.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-50-prozent-rabatt-auf-alle-e-learning-kurse-2611-215773.html</guid>
-      <description>Netzwerkfehler finden, Linux im Terminal bedienen oder Daten auswerten. In der Black Week gibt es 50 Prozent Rabatt auf alle E-Learning-Kurse der Golem Karrierewelt. (Golem Karrierewelt, Python)</description>
-      <pubDate>Sat, 28 Nov 2026 07:30:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
