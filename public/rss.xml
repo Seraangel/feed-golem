@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 10:35:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:40:47 GMT</lastBuildDate>
+    <item>
+      <title>KI: Amerikaner schlagen Iran Datencenter für Angriffe vor</title>
+      <link>https://www.golem.de/news/ki-amerikaner-schlagen-iran-datencenter-fuer-angriffe-vor-2612-215963.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-amerikaner-schlagen-iran-datencenter-fuer-angriffe-vor-2612-215963.html</guid>
+      <description>Der iranische Geheimdienstchef droht mit dem Angriff auf US-Datenzentren. Die Reaktion vieler Amerikaner zeigt, wie verhasst diese sind. (Rechenzentrum, KI)</description>
+      <pubDate>Thu, 03 Dec 2026 10:39:05 GMT</pubDate>
+    </item>
     <item>
       <title>Xbox Leak: Take-Two deutet PC-Version von GTA 6 an</title>
       <link>https://www.golem.de/news/xbox-leak-take-two-deutet-pc-version-von-gta-6-an-2612-215962.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-heute-ist-black-friday-das-sind-die-besten-20-deals-2611-215769.html</guid>
       <description>Die Black Friday Woche läuft seit über einer Woche. Heute erreicht die Schnäppchen-Aktion mit dem Black Friday ihren vorläufigen Höhepunkt. (Black Friday, Amazon)</description>
       <pubDate>Fri, 27 Nov 2026 15:58:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>AI-RAN-Konkurrenz Oscar: Huawei setzt auf Spezial-Chips statt auf Nvidia-GPUs</title>
-      <link>https://www.golem.de/news/ai-ran-konkurrenz-huawei-oscar-setzt-auf-spezial-chips-statt-auf-nvidia-gpus-2611-215764.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ai-ran-konkurrenz-huawei-oscar-setzt-auf-spezial-chips-statt-auf-nvidia-gpus-2611-215764.html</guid>
-      <description>Während Nvidia und die AI-RAN Alliance das Mobilfunk-Zugangsnetz auf universelle GPU-Server verlagern wollen, geht Huawei den entgegengesetzten Weg. (Huawei, Nvidia)</description>
-      <pubDate>Fri, 27 Nov 2026 15:23:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
