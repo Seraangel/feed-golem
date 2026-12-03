@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 17:20:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:50:52 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: DJIs neue 4K-Kamera mit Gimbal erreicht Amazons 90-Tage-Tiefpreis</title>
+      <link>https://www.golem.de/news/anzeige-djis-neue-4k-kamera-mit-gimbal-erreicht-amazons-90-tage-tiefpreis-2612-215996.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-djis-neue-4k-kamera-mit-gimbal-erreicht-amazons-90-tage-tiefpreis-2612-215996.html</guid>
+      <description>Die DJI Osmo Pocket 4P Vlog Combo mit zwei Kameras, 4K/240 fps und reichlich Zubehör erreicht bei Amazon den 90-Tage-Tiefpreis. (DJI, Kameras)</description>
+      <pubDate>Thu, 03 Dec 2026 17:45:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Reverse Engineering mit KI: Software ohne Coding nachbauen</title>
+      <link>https://www.golem.de/news/anzeige-reverse-engineering-mit-ki-software-ohne-coding-nachbauen-2612-215885.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-reverse-engineering-mit-ki-software-ohne-coding-nachbauen-2612-215885.html</guid>
+      <description>Reverse Engineering mit KI ermöglicht den Nachbau von Softwarefunktionen ohne Programmierkenntnisse. Ein Workshop vermittelt die Methode anhand praktischer Beispiele. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Thu, 03 Dec 2026 17:45:08 GMT</pubDate>
+    </item>
     <item>
       <title>Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig</title>
       <link>https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/carplay-ultra-bmw-will-daten-und-displays-selbst-kontrollieren-2611-215787.html</guid>
       <description>BMW bleibt beim Nein zu Carplay Ultra und begründet das mit Datensicherheit. Die gewohnte Apple-Anbindung soll aber bleiben. (BMW, Apple)</description>
       <pubDate>Sun, 29 Nov 2026 11:41:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Analysesoftware: Rheinmetall und Telekom planen Palantir-Konkurrenz</title>
-      <link>https://www.golem.de/news/analysesoftware-rheinmetall-und-telekom-planen-palantir-konkurrenz-2611-215783.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/analysesoftware-rheinmetall-und-telekom-planen-palantir-konkurrenz-2611-215783.html</guid>
-      <description>Die Skepsis gegenüber der US-Analysesoftware Palantir wächst. Rheinmetall und die Telekom wollen ein eigenes Angebot entwickeln. (Palantir, Telekom)</description>
-      <pubDate>Sun, 29 Nov 2026 10:59:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rechenzentrum: Behörden stoppen ungenehmigten Google-Neubau</title>
-      <link>https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html</guid>
-      <description>Belgische Behörden haben Googles Baustelle bei Charleroi gestoppt. Der Rohbau war bereits fertiggestellt. (Rechenzentrum, Google)</description>
-      <pubDate>Sun, 29 Nov 2026 10:30:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
