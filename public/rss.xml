@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 16:06:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:30:53 GMT</lastBuildDate>
+    <item>
+      <title>Mobilfunkausbau: Vodafone hängt bei Open RAN mit Samsung in Deutschland hinterher</title>
+      <link>https://www.golem.de/news/mobilfunkausbau-vodafone-haengt-bei-open-ran-mit-samsung-in-deutschland-hinterher-2612-215991.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mobilfunkausbau-vodafone-haengt-bei-open-ran-mit-samsung-in-deutschland-hinterher-2612-215991.html</guid>
+      <description>Mehr als ein Jahr nach der Ankündigung, Tausende deutsche Mobilfunkstationen mit Samsung-Technik auszurüsten, bleibt Vodafone konkrete Ausbauzahlen schuldig. (Open RAN, GreenIT)</description>
+      <pubDate>Thu, 03 Dec 2026 16:23:02 GMT</pubDate>
+    </item>
     <item>
       <title>1,3 Millionen Haushalte: Was tun, wenn der alte Telekom-Telefonanschluss abgeschaltet wird</title>
       <link>https://www.golem.de/news/1-3-millionen-haushalte-was-tun-wenn-der-alte-telekom-telefonanschluss-abgeschaltet-wird-2612-215990.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-bifaziales-balkonkraftwerk-waehrend-der-black-week-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2611-215729.html</guid>
       <description>Mit einem Balkonkraftwerk können Nutzer ihre Stromrechnung reduzieren. Bei Kleines Kraftwerk profitieren Golem-Leser während der Black Week von einem Extrarabatt. (Balkonkraftwerk, Solarenergie)</description>
       <pubDate>Sun, 29 Nov 2026 09:40:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Schwachstellenmanagement: Drei Wochen Zeit zum Patchen, dann kam die Angriffswelle</title>
-      <link>https://www.golem.de/news/schwachstellenmanagement-drei-wochen-zeit-zum-patchen-dann-kam-die-angriffswelle-2611-215754.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/schwachstellenmanagement-drei-wochen-zeit-zum-patchen-dann-kam-die-angriffswelle-2611-215754.html</guid>
-      <description>Eine Sicherheitslücke in Ciscos Telefonanlagensoftware zeigt, warum Admins weder auf Herstellerwarnungen noch auf reguläre Service-Updates warten sollten. Ein Ratgebertext von Steffen Zahn (Security, Server)</description>
-      <pubDate>Sun, 29 Nov 2026 09:00:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
