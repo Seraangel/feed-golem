@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 06:25:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:40:50 GMT</lastBuildDate>
+    <item>
+      <title>Post-Quanten-Kryptografie: NSA drängt auf neue Verschlüsselung</title>
+      <link>https://www.golem.de/news/post-quanten-kryptografie-nsa-draengt-auf-neue-verschluesselung-2612-215944.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/post-quanten-kryptografie-nsa-draengt-auf-neue-verschluesselung-2612-215944.html</guid>
+      <description>NSA und CISA drängen, der Umstieg auf Post-Quanten-Kryptografie müsse schneller gehen. Der Grund sind mächtige KI-Modelle. (Post-Quanten-Kryptografie, KI)</description>
+      <pubDate>Thu, 03 Dec 2026 06:35:06 GMT</pubDate>
+    </item>
     <item>
       <title>Gamedev: Microsoft macht handelsübliche Xbox-Konsolen zu Devkits</title>
       <link>https://www.golem.de/news/gamedev-microsoft-macht-handelsuebliche-xbox-konsolen-zu-devkits-2612-215943.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/oekonomie-forscher-sieht-97-prozentige-wahrscheinlichkeit-fuer-ki-blase-2611-215732.html</guid>
       <description>Finanzblasen werden oft vorhergesagt. Ein Forscher will aus diesem Rauschen die reale Wahrscheinlichkeit schätzen können - und ist bei KI besorgt. (Wirtschaft, Nvidia)</description>
       <pubDate>Fri, 27 Nov 2026 11:50:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bodeneffekt: Batteriebetriebener Seegleiter soll Fähren ersetzen</title>
-      <link>https://www.golem.de/news/bodeneffekt-batteriebetriebener-seegleiter-soll-faehren-ersetzen-2611-215738.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/bodeneffekt-batteriebetriebener-seegleiter-soll-faehren-ersetzen-2611-215738.html</guid>
-      <description>Dank Bodeneffekt, großer Tragflächen und Leichtbau soll sich der Gleiter schneller und vor allem effizienter als eine Fähre auf Wasser bewegen. (Flugzeug, Akku)</description>
-      <pubDate>Fri, 27 Nov 2026 11:35:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
