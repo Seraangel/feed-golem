@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 06:50:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:00:52 GMT</lastBuildDate>
+    <item>
+      <title>Wasserstofftankstellen: Resato-Insolvenz bedroht Wartung</title>
+      <link>https://www.golem.de/news/wasserstofftankstellen-resato-insolvenz-bedroht-wartung-2612-215946.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/wasserstofftankstellen-resato-insolvenz-bedroht-wartung-2612-215946.html</guid>
+      <description>Die Resato-Insolvenz wirft Fragen zur Wartung von Wasserstofftankstellen und zur Zukunft von H2 im Straßenverkehr auf. (Wasserstoff, Elektroauto)</description>
+      <pubDate>Thu, 03 Dec 2026 06:59:08 GMT</pubDate>
+    </item>
     <item>
       <title>Raketenabwehr: Israel testet Nachfolger für Arrow 2</title>
       <link>https://www.golem.de/news/raketenabwehr-israel-testet-nachfolger-fuer-arrow-2-2612-215945.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-ryzen-7-7800x3d-prozessor-zum-bestpreis-bei-amazon-2611-215742.html</guid>
       <description>Amazon verkauft den Ryzen 7 7800X3D für rund 270 Euro im Black Friday Angebot. Günstiger ist der Prozessor nirgendwo sonst. (Black Friday, Prozessor)</description>
       <pubDate>Fri, 27 Nov 2026 12:09:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>NFS2Root: 12 Jahre alter Kernel-Bug gewährt Root-Zugriff unter Linux</title>
-      <link>https://www.golem.de/news/nfs2root-12-jahre-alter-kernel-bug-gewaehrt-root-zugriff-unter-linux-2611-215735.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nfs2root-12-jahre-alter-kernel-bug-gewaehrt-root-zugriff-unter-linux-2611-215735.html</guid>
-      <description>Eine kritische Sicherheitslücke gefährdet unzählige Linux-Systeme. Angreifer können per NFS Schadcode einschleusen und gleich als Root ausführen. (Sicherheitslücke, Ubuntu)</description>
-      <pubDate>Fri, 27 Nov 2026 12:05:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
