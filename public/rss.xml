@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 06:20:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:25:57 GMT</lastBuildDate>
+    <item>
+      <title>Gamedev: Microsoft macht handelsübliche Xbox-Konsolen zu Devkits</title>
+      <link>https://www.golem.de/news/gamedev-microsoft-macht-handelsuebliche-xbox-konsolen-zu-devkits-2612-215943.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gamedev-microsoft-macht-handelsuebliche-xbox-konsolen-zu-devkits-2612-215943.html</guid>
+      <description>Studios im id@Xbox-Programm können Games auf einer Xbox aus dem Handel entwickeln und testen. Microsoft erleichtert auch private Spieletests. (Xbox, Microsoft)</description>
+      <pubDate>Thu, 03 Dec 2026 06:22:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Microsoft Purview: Sensible Unternehmensdaten schützen</title>
       <link>https://www.golem.de/news/anzeige-microsoft-purview-sensible-unternehmensdaten-schuetzen-2612-215884.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/bodeneffekt-batteriebetriebener-seegleiter-soll-faehren-ersetzen-2611-215738.html</guid>
       <description>Dank Bodeneffekt, großer Tragflächen und Leichtbau soll sich der Gleiter schneller und vor allem effizienter als eine Fähre auf Wasser bewegen. (Flugzeug, Akku)</description>
       <pubDate>Fri, 27 Nov 2026 11:35:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Astra und Sol: Nach OpenAI-Panne werden Nutzungslimits schneller erreicht</title>
-      <link>https://www.golem.de/news/astra-und-sol-nach-openai-panne-werden-nutzungslimits-schneller-erreicht-2611-215737.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/astra-und-sol-nach-openai-panne-werden-nutzungslimits-schneller-erreicht-2611-215737.html</guid>
-      <description>Die Modelle GPT-6.2 Astra und Sol wurden seit ihrer Einführung durch OpenAI falsch abgerechnet. (KI, Wirtschaft)</description>
-      <pubDate>Fri, 27 Nov 2026 11:20:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
