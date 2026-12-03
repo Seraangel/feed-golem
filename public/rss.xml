@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 06:15:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:20:51 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Microsoft Purview: Sensible Unternehmensdaten schützen</title>
+      <link>https://www.golem.de/news/anzeige-microsoft-purview-sensible-unternehmensdaten-schuetzen-2612-215884.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-purview-sensible-unternehmensdaten-schuetzen-2612-215884.html</guid>
+      <description>Microsoft Purview verbindet Datenklassifizierung, Schutzrichtlinien und die Erkennung interner Risiken. Ein Online-Workshop vermittelt den praktischen Einsatz. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Thu, 03 Dec 2026 06:15:06 GMT</pubDate>
+    </item>
     <item>
       <title>Eckpunkte beschlossen: Datenschutz für Unternehmen soll zentralisiert werden</title>
       <link>https://www.golem.de/news/eckpunkte-beschlossen-datenschutz-fuer-unternehmen-soll-zentralisiert-werden-2612-215942.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/astra-und-sol-nach-openai-panne-werden-nutzungslimits-schneller-erreicht-2611-215737.html</guid>
       <description>Die Modelle GPT-6.2 Astra und Sol wurden seit ihrer Einführung durch OpenAI falsch abgerechnet. (KI, Wirtschaft)</description>
       <pubDate>Fri, 27 Nov 2026 11:20:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Aufwind für Sammelklage: Weiteres Gericht erklärt Vodafone-Preiserhöhungsklausel für unwirksam</title>
-      <link>https://www.golem.de/news/aufwind-fuer-sammelklage-weiteres-gericht-erklaert-vodafone-preiserhoehungsklausel-fuer-unwirksam-2611-215736.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/aufwind-fuer-sammelklage-weiteres-gericht-erklaert-vodafone-preiserhoehungsklausel-fuer-unwirksam-2611-215736.html</guid>
-      <description>Verbraucherschützer feiern den Erfolg gegen Vodafone und sehen das als gutes Signal für die laufende Sammelklage. Betroffene können so Geld zurückerhalten. (Vodafone, Verbraucherschutz)</description>
-      <pubDate>Fri, 27 Nov 2026 11:04:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
