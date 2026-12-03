@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 09:30:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:50:47 GMT</lastBuildDate>
+    <item>
+      <title>Fortnite spielbar: Epic Games bringt Easy Anti Cheat auf Linux zum Laufen</title>
+      <link>https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html</guid>
+      <description>Eine spezielle Linux-Variante des Tools läuft zusammen mit Fortnite und ohne direkten Kernel-Level-Treiber. (Steam, Betriebssysteme)</description>
+      <pubDate>Thu, 03 Dec 2026 09:45:08 GMT</pubDate>
+    </item>
     <item>
       <title>Falls Terafab nicht fertig wird: Tesla spricht mit Intel über Chipfertigung</title>
       <link>https://www.golem.de/news/falls-terafab-nicht-fertig-wird-tesla-spricht-mit-intel-ueber-chipfertigung-2612-215955.html</link>
@@ -20,7 +27,7 @@
       <pubDate>Thu, 03 Dec 2026 09:26:07 GMT</pubDate>
     </item>
     <item>
-      <title>Anhörung: Nvidia hatte offenbar keinen klaren Verantwortlichen für Exportkontrollen</title>
+      <title>Anhörung: Nvidia-Chefjustiziar lässt Jensen Huang auflaufen</title>
       <link>https://www.golem.de/news/anhoerung-nvidia-hatte-offenbar-keinen-klaren-verantwortlichen-fuer-exportkontrollen-2612-215956.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/anhoerung-nvidia-hatte-offenbar-keinen-klaren-verantwortlichen-fuer-exportkontrollen-2612-215956.html</guid>
       <description>Jensen Huang verweist auf den Chefjustiziar als Exportverantwortlichen, der streitet das ab - und Alice Huang soll um einen Job gebeten haben. (Nvidia, KI)</description>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cpu-im-backofen-neues-werkzeug-koepft-prozessoren-schonender-2611-215756.html</guid>
       <description>Thermal Grizzly stellt ein Werkzeug vor, das CPUs mit Hitze statt Gewalt vom Heatspreader trennt. Das allein genügt aber nicht. (Prozessor, PC-Hardware)</description>
       <pubDate>Fri, 27 Nov 2026 14:28:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pyur-Mutterkonzern: Gläubiger übernehmen Tele Columbus</title>
-      <link>https://www.golem.de/news/pyur-mutterkonzern-glaeubiger-uebernehmen-tele-columbus-2611-215755.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/pyur-mutterkonzern-glaeubiger-uebernehmen-tele-columbus-2611-215755.html</guid>
-      <description>Der Kabelnetz- und Glasfasernetzbetreiber Tele Columbus erhält 342 Millionen Euro Kapital. Im Gegenzug übernehmen die Finanzgläubiger das Unternehmen. (Tele Columbus, Glasfaser)</description>
-      <pubDate>Fri, 27 Nov 2026 14:12:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
