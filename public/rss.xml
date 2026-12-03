@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 11:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:05:59 GMT</lastBuildDate>
+    <item>
+      <title>Omnibook Ultra 16 im Test: Am Nvidia-Chip liegt es nicht, dass wir lieber zum Macbook greifen</title>
+      <link>https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html</guid>
+      <description>Nvidias neuer ARM-Chip hat viel Potenzial. Doch HP verspielt einen Teil davon mit Schwächen bei der Hardware und unnötiger Bloatware. Ein Test von Oliver Nickel (HP, Notebook)</description>
+      <pubDate>Thu, 03 Dec 2026 11:00:05 GMT</pubDate>
+    </item>
     <item>
       <title>KI nur vorgeschoben: Entwicklerausbildung wegen schlechter Jobaussichten gestoppt</title>
       <link>https://www.golem.de/news/ki-nur-vorgeschoben-entwicklerausbildung-wegen-schlechter-jobaussichten-gestoppt-2612-215964.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/mobilfunkstandard-china-startet-bereits-in-acht-provinzen-6g-pilotprogramm-2611-215770.html</guid>
       <description>Während in Europa und den USA noch über die künftige Netzarchitektur gestritten wird, bringt China 6G in die Praxis. (6G, Mobilfunk)</description>
       <pubDate>Fri, 27 Nov 2026 17:09:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Investment-Risiken: Das KI-Dilemma der Fondsmanager</title>
-      <link>https://www.golem.de/news/investment-risiken-das-ki-dilemma-der-fondsmanager-2611-215768.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/investment-risiken-das-ki-dilemma-der-fondsmanager-2611-215768.html</guid>
-      <description>Die versteckten Abhängigkeiten von KI sollten selbst in breit gestreuten Portfolios nicht unterschätzt werden, warnt die Financial Times in meinem Meinungsbeitrag. Von The Editorial Board (Wirtschaft, Börse)</description>
-      <pubDate>Fri, 27 Nov 2026 17:00:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
