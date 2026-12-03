@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 11:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:20:53 GMT</lastBuildDate>
+    <item>
+      <title>KI-Angriffskampagne: Hacker stehlen Zugangsdaten von über 400 Organisationen</title>
+      <link>https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</guid>
+      <description>Angreifer sind über eine bekannte Sicherheitslücke in React an zahlreiche Anmeldedaten gelangt. Viele Betroffene gibt es unter anderem in Deutschland. (Cybercrime, KI)</description>
+      <pubDate>Thu, 03 Dec 2026 12:18:01 GMT</pubDate>
+    </item>
     <item>
       <title>Greenpeace-Studie: Temporärer Stopp für jedes zweite Rechenzentrum gefordert</title>
       <link>https://www.golem.de/news/greenpeace-studie-temporaerer-stopp-fuer-jedes-zweite-rechenzentrum-gefordert-2612-215966.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-50-prozent-rabatt-auf-alle-e-learning-kurse-2611-215773.html</guid>
       <description>Netzwerkfehler finden, Linux im Terminal bedienen oder Daten auswerten. In der Black Week gibt es 50 Prozent Rabatt auf alle E-Learning-Kurse der Golem Karrierewelt. (Golem Karrierewelt, Python)</description>
       <pubDate>Sat, 28 Nov 2026 07:30:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>World of Warcraft: Wenn mich die Sehnsucht nach dem alten WoW packt, starte ich Forever</title>
-      <link>https://www.golem.de/news/world-of-warcraft-fuer-mich-ist-forever-das-bessere-classic-2611-215323.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/world-of-warcraft-fuer-mich-ist-forever-das-bessere-classic-2611-215323.html</guid>
-      <description>Seit mehr als 20 Jahren kehre ich nach Azeroth zurück - und finde mit Forever das bessere Classic. Ein Erfahrungsbericht von Benedikt Plass-Fleßenkämper (World of Warcraft, MMORPG)</description>
-      <pubDate>Sat, 28 Nov 2026 06:30:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
