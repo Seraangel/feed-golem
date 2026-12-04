@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 13:11:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:50:55 GMT</lastBuildDate>
+    <item>
+      <title>Smartphones und Computer: Speicherkrise mit steigenden Preisen soll noch zwei Jahre anhalten</title>
+      <link>https://www.golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html</guid>
+      <description>Die Speicherkrise drückt auf Absatz und Preise. Marktforscher erwarten 2027 einen Verkaufsrückgang bei Smartphones unter den Wert von 2012. (PC &amp; Notebooks, Smartphone)</description>
+      <pubDate>Fri, 04 Dec 2026 13:47:10 GMT</pubDate>
+    </item>
     <item>
       <title>E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform</title>
       <link>https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/lit-kamera-kleine-schluesselringkamera-kommt-mit-vorsatzlinsen-2611-215808.html</guid>
       <description>Die Lit-Kamera wiegt nur 80 Gramm, passt bequem in die Handinnenfläche und kommt mit verschiedenen Filtern und Vorsatzlinsen. (Kameras, Foto)</description>
       <pubDate>Mon, 30 Nov 2026 11:39:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Linux-Kernel 7.4: Wegen KI werden 9.000 Codezeilen aus Linux-Kernel entfernt</title>
-      <link>https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html</guid>
-      <description>Ein Treiber aus der Anfangszeit von Linux wird nicht mehr genutzt. Viele LLMs sehen das als Sicherheitsrisiko an. (Linux, KI)</description>
-      <pubDate>Mon, 30 Nov 2026 11:26:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
