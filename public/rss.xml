@@ -11,7 +11,7 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 07:40:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:45:49 GMT</lastBuildDate>
     <item>
       <title>Luftfahrt: EU genehmigt Milliardenhilfe für synthetisches Kerosin</title>
       <link>https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html</link>
@@ -195,10 +195,10 @@
       <pubDate>Thu, 03 Dec 2026 12:30:01 GMT</pubDate>
     </item>
     <item>
-      <title>KI-Angriffskampagne: Hacker stehlen Zugangsdaten von über 400 Organisationen</title>
+      <title>KI-Angriffskampagne: Zugangsdaten von über 400 Organisationen getohlen</title>
       <link>https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</guid>
-      <description>Angreifer sind über eine bekannte Sicherheitslücke in React an zahlreiche Anmeldedaten gelangt. Viele Betroffene gibt es unter anderem in Deutschland. (Cybercrime, KI)</description>
+      <description>Ausgenutzt wurde eine seit einem Jahr bekannte React-Sicherheitslücke. Betroffen ist unter anderem die Berliner Charité. (Cybercrime, KI)</description>
       <pubDate>Thu, 03 Dec 2026 12:18:01 GMT</pubDate>
     </item>
     <item>
