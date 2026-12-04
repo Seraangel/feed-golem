@@ -11,12 +11,19 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 09:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:55:47 GMT</lastBuildDate>
     <item>
-      <title>Nuklearer Zwischenfall: Vorfall in Atomforschungszentrum nahe Moskau</title>
+      <title>Über IPv6: 21 Jahre alte Linux-Lücke erlaubt Umgehung von Firewall-Regeln</title>
+      <link>https://www.golem.de/news/ueber-ipv6-21-jahre-alte-linux-luecke-erlaubt-umgehung-von-firewall-regeln-2612-216013.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ueber-ipv6-21-jahre-alte-linux-luecke-erlaubt-umgehung-von-firewall-regeln-2612-216013.html</guid>
+      <description>In der Netfilter-Komponente des Linux-Kernels klafft seit 2006 ein gefährlicher Bug. Speziell gestaltete IPv6-Pakete können damit Firewalls überlisten. (Sicherheitslücke, Ubuntu)</description>
+      <pubDate>Fri, 04 Dec 2026 09:53:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kernwaffenforschung: Russland bestätigt nuklearen Zwischenfall nahe Moskau</title>
       <link>https://www.golem.de/news/nuklearer-zwischenfall-vorfall-in-atomforschungszentrum-nahe-moskau-2612-216007.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/nuklearer-zwischenfall-vorfall-in-atomforschungszentrum-nahe-moskau-2612-216007.html</guid>
-      <description>Wie der Kreml bestätigt, hat sich in der Nacht zum Freitag ein nuklearer Zwischenfall in einer Forschungsanlage ereignet. (Wissen, Tschernobyl)</description>
+      <description>In der Anlage in Sarow werden Reaktortechnik und Kernwaffen erforscht. Hilfskräfte sind auf dem Weg in die Stadt. (Wissen, Tschernobyl)</description>
       <pubDate>Fri, 04 Dec 2026 09:38:08 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/batterieforschung-optimales-elektrolyt-fuer-na-s-batterie-wird-gesucht-2611-215796.html</guid>
       <description>Mit einer einzigartigen Methode werden Akkus beim Altern auf molekularer Ebene gefilmt. Daraus soll das perfekte Feststoffelektrolyt entstehen. (Akku, Energiewende)</description>
       <pubDate>Mon, 30 Nov 2026 09:08:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nordkorea: ChatGPT-ähnlicher KI-Assistent warnt vor unerlaubten Fragen</title>
-      <link>https://www.golem.de/news/nordkorea-chatgpt-aehnlicher-ki-assistent-warnt-vor-unerlaubten-fragen-2611-215795.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nordkorea-chatgpt-aehnlicher-ki-assistent-warnt-vor-unerlaubten-fragen-2611-215795.html</guid>
-      <description>Nordkorea stellt einen eigenen KI-Chatbot vor, der ausdrücklich davor warnt, Themen mit soziopolitischem oder politisch unerwünschtem Inhalt anzusprechen. (KI, Politik)</description>
-      <pubDate>Mon, 30 Nov 2026 08:58:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
