@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 06:05:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:20:56 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: KI-Governance: Künstliche Intelligenz kontrolliert einsetzen</title>
+      <link>https://www.golem.de/news/anzeige-ki-governance-kuenstliche-intelligenz-kontrolliert-einsetzen-2612-215886.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-governance-kuenstliche-intelligenz-kontrolliert-einsetzen-2612-215886.html</guid>
+      <description>KI-Governance schafft Strukturen für den verantwortungsvollen Einsatz künstlicher Intelligenz. Ein Workshop vermittelt Methoden zur Risikobewertung und Compliance. (Golem Karrierewelt, Datenschutz)</description>
+      <pubDate>Fri, 04 Dec 2026 06:15:08 GMT</pubDate>
+    </item>
     <item>
       <title>Reign of Ash: Spieleklassiker Thief geht neu auf Beutezug</title>
       <link>https://www.golem.de/news/reign-of-ash-spieleklassiker-thief-geht-neu-auf-beutezug-2612-215983.html</link>
@@ -23,7 +30,7 @@
       <title>Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden</title>
       <link>https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html</guid>
-      <description>In der Anhörung vor dem US-Senat musste sich der Nvidia-CEO mehr als drei Stunden lang verantworten. Dabei kommen einige Geständnisse. (Jensen Huang, Nvidia)</description>
+      <description>In der Anhörung vor dem US-Senat hat sich der Nvidia-CEO mehr als drei Stunden lang verantworten müssen. Dabei gab es einige Geständnisse. (Jensen Huang, Nvidia)</description>
       <pubDate>Thu, 03 Dec 2026 23:21:09 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-im-unternehmen-einsetzen-und-die-kontrolle-behalten-2611-215774.html</guid>
       <description>KI kann Apps entwerfen und Büroarbeit erleichtern. Fünf Workshops zeigen, wie Teams Ergebnisse prüfen und Regeln festlegen. In der Black Week gibt es 20 Prozent Rabatt. (Golem Karrierewelt, Programmiersprachen)</description>
       <pubDate>Sun, 29 Nov 2026 13:00:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Black Friday bei Teufel - Rabatte auf Lautsprecher, Soundbar, Kopfhörer und mehr sichern</title>
-      <link>https://www.golem.de/news/anzeige-black-friday-bei-teufel-rabatte-auf-lautsprecher-soundbar-kopfhoerer-und-mehr-sichern-2611-215771.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-black-friday-bei-teufel-rabatte-auf-lautsprecher-soundbar-kopfhoerer-und-mehr-sichern-2611-215771.html</guid>
-      <description>Ob Bluetooth-Speaker, Soundbar oder Kopfhörer, im Rahmen der Black Friday Deals bei Teufel können sich Nutzer zum kleinen Preis Top-Qualität sichern. (Teufel, Black Friday)</description>
-      <pubDate>Sun, 29 Nov 2026 12:40:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
