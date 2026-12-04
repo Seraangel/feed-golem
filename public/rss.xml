@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 10:15:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:30:51 GMT</lastBuildDate>
+    <item>
+      <title>Halo: Unbekanntes Entwicklerstudio übernimmt den Master Chief</title>
+      <link>https://www.golem.de/news/halo-unbekanntes-entwicklerstudio-uebernimmt-den-master-chief-2612-216014.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/halo-unbekanntes-entwicklerstudio-uebernimmt-den-master-chief-2612-216014.html</guid>
+      <description>Erneut eine überraschende Wendung bei Halo: Nun übernimmt Methodical Games die weitere Entwicklung der Serie. (Halo, Microsoft)</description>
+      <pubDate>Fri, 04 Dec 2026 10:23:05 GMT</pubDate>
+    </item>
     <item>
       <title>Behörden könnten das verhindern: Elon Musk rechnet für 2027 mit weltweit autonom fahrenden Teslas</title>
       <link>https://www.golem.de/news/behoerden-koennten-das-verhindern-elon-musk-rechnet-fuer-2027-mit-weltweit-autonom-fahrenden-teslas-2612-216011.html</link>
@@ -27,7 +34,7 @@
       <pubDate>Fri, 04 Dec 2026 09:53:04 GMT</pubDate>
     </item>
     <item>
-      <title>Kernwaffenforschung: Russland bestätigt nuklearen Zwischenfall nahe Moskau</title>
+      <title>Kernwaffenforschung: Russland bestätigt Zwischenfall nahe Moskau</title>
       <link>https://www.golem.de/news/nuklearer-zwischenfall-vorfall-in-atomforschungszentrum-nahe-moskau-2612-216007.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/nuklearer-zwischenfall-vorfall-in-atomforschungszentrum-nahe-moskau-2612-216007.html</guid>
       <description>In der Anlage in Sarow werden Reaktortechnik und Kernwaffen erforscht. Hilfskräfte sind auf dem Weg in die Stadt. (Wissen, Tschernobyl)</description>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/google-deepmind-bei-gemini-hilft-die-ki-jetzt-selbst-nach-2611-215798.html</guid>
       <description>Googles neuer Deepmind-Chef erklärt, warum Gemini aufholt. Ganz ohne menschliche Aufsicht soll die KI aber nie arbeiten. (Gemini, Google)</description>
       <pubDate>Mon, 30 Nov 2026 09:27:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hugendubel acht Tage offline: E-Books können wieder mit der Tolino-Cloud verwendet werden</title>
-      <link>https://www.golem.de/news/hugendubel-acht-tage-offline-e-books-koennen-wieder-mit-der-tolino-cloud-verwendet-werden-2611-215797.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hugendubel-acht-tage-offline-e-books-koennen-wieder-mit-der-tolino-cloud-verwendet-werden-2611-215797.html</guid>
-      <description>Acht Tage waren die IT-Systeme bei Hugendubel aufgrund eines Hackerangriffs offline. Die Tolino-Cloud und der Onlineshop laufen wieder. (Tolino, Mobil)</description>
-      <pubDate>Mon, 30 Nov 2026 09:18:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
