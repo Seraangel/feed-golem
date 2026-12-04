@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 12:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:46 GMT</lastBuildDate>
+    <item>
+      <title>Bahnreisen zu Gerichtsterminen: Anwalt müssen für Bahnfahrten ausreichend Zeitpuffer einplanen</title>
+      <link>https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html</guid>
+      <description>Ein Anwalt verpasst einen Gerichtstermin. Die Bahnverspätung akzeptiert das Gericht nicht als unverschuldet. (Deutsche Bahn, Rechtsstreitigkeiten)</description>
+      <pubDate>Fri, 04 Dec 2026 12:42:08 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten</title>
       <link>https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/handyticket-de-ausfall-beeintraechtigt-zahlreiche-fahrkarten-apps-2611-215800.html</guid>
       <description>Der Betreiber von Handyticket.de bestätigt eine Störung seiner Plattform. Bei mehreren Fahrkarten-Apps lassen sich bereits erworbene Tickets nicht öffnen. (Handyticket, Deutsche Bahn)</description>
       <pubDate>Mon, 30 Nov 2026 10:48:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Xiaomi Redmi Note 17 Pro 5G im Black Friday Endspurt zum Tiefpreis</title>
-      <link>https://www.golem.de/news/anzeige-xiaomi-redmi-note-17-pro-5g-im-black-friday-endspurt-zum-tiefpreis-2611-215803.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-xiaomi-redmi-note-17-pro-5g-im-black-friday-endspurt-zum-tiefpreis-2611-215803.html</guid>
-      <description>Das Xiaomi Redmi Note 17 Pro 5G mit AMOLED-Display, 120 Hz und 50-MP-Hauptkamera gibt es bei Amazon noch kurz zum Black Friday Preis. (Smartphone, Mobil)</description>
-      <pubDate>Mon, 30 Nov 2026 10:21:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
