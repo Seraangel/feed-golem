@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 17:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:10:49 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Drehbarer Heizlüfter mit Fernbedienung zum Tiefstpreis bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html</guid>
+      <description>2.000 W, Thermostat und automatische Temperaturregelung: Dreos Solaris Slim H3 ist bei Amazon für unter 64 Euro erhältlich. (Technik/Hardware, Amazon)</description>
+      <pubDate>Fri, 04 Dec 2026 18:05:10 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren</title>
       <link>https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html</guid>
       <description>Ab Februar 2027 gelten neue Regeln für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste. (KI, Google)</description>
       <pubDate>Mon, 30 Nov 2026 15:53:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>AWS Quick: Amazon stellt eigene Bürosoftware mit KI-Agenten vor</title>
-      <link>https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html</guid>
-      <description>Mit Quick Docs, Quick Sheets und Quick Slides geht Amazon in Konkurrenz zu Microsofts Office-Produkten. KI-Agenten sollen die Arbeit erleichtern. (AWS, Office-Suite)</description>
-      <pubDate>Mon, 30 Nov 2026 15:34:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
