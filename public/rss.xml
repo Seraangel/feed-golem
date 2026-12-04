@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 11:25:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:35:56 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten</title>
+      <link>https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html</guid>
+      <description>Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz (Linux, POSIX)</description>
+      <pubDate>Fri, 04 Dec 2026 12:30:08 GMT</pubDate>
+    </item>
     <item>
       <title>225.000 Personen betroffen: Riesiger Patientendatenklau in Bayern</title>
       <link>https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-xiaomi-redmi-note-17-pro-5g-im-black-friday-endspurt-zum-tiefpreis-2611-215803.html</guid>
       <description>Das Xiaomi Redmi Note 17 Pro 5G mit AMOLED-Display, 120 Hz und 50-MP-Hauptkamera gibt es bei Amazon noch kurz zum Black Friday Preis. (Smartphone, Mobil)</description>
       <pubDate>Mon, 30 Nov 2026 10:21:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Erneuerbare Energien: Alter Staudamm bekommt 90.000 Solarmodule</title>
-      <link>https://www.golem.de/news/erneuerbare-energien-alter-staudamm-bekommt-90-000-solarmodule-2611-215802.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/erneuerbare-energien-alter-staudamm-bekommt-90-000-solarmodule-2611-215802.html</guid>
-      <description>EDP kombiniert in Portugal Wasserkraft und Photovoltaik. Beide Techniken teilen sich dabei denselben Netzanschlusspunkt. (GreenIT, Solarenergie)</description>
-      <pubDate>Mon, 30 Nov 2026 10:17:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
