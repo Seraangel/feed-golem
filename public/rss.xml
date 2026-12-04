@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 09:15:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:20:48 GMT</lastBuildDate>
+    <item>
+      <title>Treibersupport: Windows 11 läutet das Ende von Firewire ein</title>
+      <link>https://www.golem.de/news/treibersupport-windows-11-laeutet-das-ende-von-firewire-ein-2612-216010.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/treibersupport-windows-11-laeutet-das-ende-von-firewire-ein-2612-216010.html</guid>
+      <description>Microsoft stellt den Support für Firewire und ältere USB-1- und USB-2.0-Treiber ein. Bisher sind sie aber noch nicht entfernt worden. (Firewire, Microsoft)</description>
+      <pubDate>Fri, 04 Dec 2026 09:16:02 GMT</pubDate>
+    </item>
     <item>
       <title>Nasa-Rover: Dieb wollte Mondrover-Rad bei Facebook verkaufen</title>
       <link>https://www.golem.de/news/nasa-rover-dieb-wollte-mondrover-rad-bei-facebook-verkaufen-2612-216009.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/passwortmanager-verdaechtige-anmeldungen-bei-pcloud-pass-verunsichern-nutzer-2611-215794.html</guid>
       <description>Nutzer des Passwortmanagers pCloud Pass wurden unerwartet über neue Geräteverbindungen informiert. Ursache ist ein Cyberangriff auf den Anbieter. (Datensicherheit, Verschlüsselung)</description>
       <pubDate>Mon, 30 Nov 2026 08:06:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Titan, Keramik und 21-Tage-Akku - das steckt in Smartwatches</title>
-      <link>https://www.golem.de/news/anzeige-titan-keramik-und-21-tage-akku-das-steckt-in-smartwatches-2611-215760.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-titan-keramik-und-21-tage-akku-das-steckt-in-smartwatches-2611-215760.html</guid>
-      <description>Kratzfestes Saphirglas, Leichtbau-Legierungen und energieeffiziente Sensorik: Bei modernem Wearable-Design rückt das Zusammenspiel aus physischer Robustheit und langer Betriebsdauer in den Fokus. (Huawei, Technik/Hardware)</description>
-      <pubDate>Mon, 30 Nov 2026 08:00:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
