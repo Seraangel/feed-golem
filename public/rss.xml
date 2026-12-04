@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 10:40:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:50:49 GMT</lastBuildDate>
+    <item>
+      <title>Auto: KI macht aus 32 Jahre altem Jeep ein vernetztes Fahrzeug mit Remote-Steuerung</title>
+      <link>https://www.golem.de/news/auto-ki-macht-aus-32-jahre-altem-jeep-ein-vernetztes-fahrzeug-mit-remote-steuerung-2612-216018.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/auto-ki-macht-aus-32-jahre-altem-jeep-ein-vernetztes-fahrzeug-mit-remote-steuerung-2612-216018.html</guid>
+      <description>Muhammad Zulali kann dank eines Mikrocontrollers, einer Menge Elektrobastelarbeit und Vibe-Coding per KI seinen alten Jeep bedienen. (KI, Server)</description>
+      <pubDate>Fri, 04 Dec 2026 10:46:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Roborocks neuer Saugroboter Qrevo 2 Pro erstmals für unter 400 Euro</title>
       <link>https://www.golem.de/news/anzeige-roborocks-neuer-saugroboter-qrevo-2-pro-erstmals-fuer-unter-400-euro-2612-216020.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/arbeitsrechtler-zu-entlassungswellen-wer-mitarbeiter-entlaesst-darf-sich-nicht-verstecken-2611-215655.html</guid>
       <description>Wie fair Firmen beim Stellenabbau vorgehen, kann über ihr Image entscheiden. Ein Freshfields-Arbeitsrechtler erklärt, was Führungskräfte ihren Mitarbeitern schuldig sind. Ein Interview von Torsten Landsberg (Arbeit, KI)</description>
       <pubDate>Mon, 30 Nov 2026 09:40:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>AI Lab Report: Jetzt lernt KI auch im Schlaf</title>
-      <link>https://www.golem.de/news/ai-lab-report-jetzt-lernt-ki-auch-im-schlaf-2611-215757.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ai-lab-report-jetzt-lernt-ki-auch-im-schlaf-2611-215757.html</guid>
-      <description>KI-Agenten arbeiten ihre Erinnerungen auf, Forscher machen Modelle effizienter. Mehr dazu lest ihr in der aktuellen Ausgabe unseres KI-Newsletters. (KI, Rechenzentrum)</description>
-      <pubDate>Mon, 30 Nov 2026 09:30:12 GMT</pubDate>
     </item>
   </channel>
 </rss>
