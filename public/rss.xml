@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 20:10:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:48 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden</title>
+      <link>https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html</guid>
+      <description>In der Anhörung vor dem US-Senat musste sich der Nvidia-CEO mehr als drei Stunden lang verantworten. Dabei kommen einige Geständnisse. (Jensen Huang, Nvidia)</description>
+      <pubDate>Thu, 03 Dec 2026 23:21:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: DJIs neue 4K-Kamera mit Gimbal erreicht Amazons 90-Tage-Tiefpreis</title>
       <link>https://www.golem.de/news/anzeige-djis-neue-4k-kamera-mit-gimbal-erreicht-amazons-90-tage-tiefpreis-2612-215996.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/digitale-souveraenitaet-fuer-palantir-chef-karp-ist-deutschland-ein-tech-desaster-2611-215788.html</guid>
       <description>Alex Karp nennt Europas technische Lage schrecklich. Den Verzicht auf Palantir-Software hält er für fahrlässig. (Palantir, Politik)</description>
       <pubDate>Sun, 29 Nov 2026 12:35:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Carplay Ultra: BMW will Daten und Displays selbst kontrollieren</title>
-      <link>https://www.golem.de/news/carplay-ultra-bmw-will-daten-und-displays-selbst-kontrollieren-2611-215787.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/carplay-ultra-bmw-will-daten-und-displays-selbst-kontrollieren-2611-215787.html</guid>
-      <description>BMW bleibt beim Nein zu Carplay Ultra und begründet das mit Datensicherheit. Die gewohnte Apple-Anbindung soll aber bleiben. (BMW, Apple)</description>
-      <pubDate>Sun, 29 Nov 2026 11:41:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
