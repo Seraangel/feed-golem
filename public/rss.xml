@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 13:05:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:11:07 GMT</lastBuildDate>
+    <item>
+      <title>E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform</title>
+      <link>https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html</guid>
+      <description>Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. (Elektroauto, Politik)</description>
+      <pubDate>Fri, 04 Dec 2026 13:09:06 GMT</pubDate>
+    </item>
     <item>
       <title>Schnelle Fouriertransformation: WTF, FFT?! ... oder wie Gauß das nukleare Wettrüsten hätte verhindern können</title>
       <link>https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html</guid>
       <description>Ein Treiber aus der Anfangszeit von Linux wird nicht mehr genutzt. Viele LLMs sehen das als Sicherheitsrisiko an. (Linux, KI)</description>
       <pubDate>Mon, 30 Nov 2026 11:26:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriff auf Dienstleister: DM informiert Kundschaft über Datenpanne</title>
-      <link>https://www.golem.de/news/cyberangriff-auf-dienstleister-dm-informiert-kundschaft-ueber-datenpanne-2611-215805.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-auf-dienstleister-dm-informiert-kundschaft-ueber-datenpanne-2611-215805.html</guid>
-      <description>Bei einem Dienstleister für Kundenbewertungen sind im Oktober Daten der Kundschaft von DM abgeflossen. Betroffene werden erst jetzt informiert. (Datenleck, Cyberwar)</description>
-      <pubDate>Mon, 30 Nov 2026 11:13:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
