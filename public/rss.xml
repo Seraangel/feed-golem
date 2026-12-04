@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 13:00:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:05:51 GMT</lastBuildDate>
+    <item>
+      <title>Schnelle Fouriertransformation: WTF, FFT?! ... oder wie Gauß das nukleare Wettrüsten hätte verhindern können</title>
+      <link>https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html</guid>
+      <description>Was haben Musikdateien, WLAN und Kernwaffentests gemeinsam? Ein mathematischer Algorithmus hat die Verarbeitung von Signalen revolutioniert. Ein Deep Dive von Stefan Ruloff (Wissen)</description>
+      <pubDate>Fri, 04 Dec 2026 13:00:04 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Gaming-Monitor mit 27'', WQHD, 144 Hz zum Tiefstpreis bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-gaming-monitor-mit-27-wqhd-144-hz-zum-tiefstpreis-bei-amazon-2612-216030.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-auf-dienstleister-dm-informiert-kundschaft-ueber-datenpanne-2611-215805.html</guid>
       <description>Bei einem Dienstleister für Kundenbewertungen sind im Oktober Daten der Kundschaft von DM abgeflossen. Betroffene werden erst jetzt informiert. (Datenleck, Cyberwar)</description>
       <pubDate>Mon, 30 Nov 2026 11:13:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Datenräume für digitale Souveränität: Wie Kommunen unabhängiger von US-Clouds werden</title>
-      <link>https://www.golem.de/news/datenraeume-fuer-digitale-souveraenitaet-wie-kommunen-unabhaengiger-von-us-clouds-werden-2611-215219.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/datenraeume-fuer-digitale-souveraenitaet-wie-kommunen-unabhaengiger-von-us-clouds-werden-2611-215219.html</guid>
-      <description>Günstigerer Strom, bessere Warnungen bei Hochwasser und weniger Abhängigkeit von US-Clouds: Kommunen erproben neue Wege, um Daten sicher auszutauschen. Ein Bericht von Gerd Mischler (Was läuft im Amt, Datenschutz)</description>
-      <pubDate>Mon, 30 Nov 2026 11:00:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
