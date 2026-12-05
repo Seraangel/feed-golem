@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 08:45:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:05:54 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht</title>
+      <link>https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html</guid>
+      <description>Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms (Kubernetes, API)</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:10 GMT</pubDate>
+    </item>
     <item>
       <title>Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe</title>
       <link>https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</guid>
       <description>Nicht nur Quantencomputer bedrohen gängige Verschlüsselungsverfahren. Die Financial Times zeigt, warum auch KI zur Gefahr wird und Banken kaum vorbereitet sind. Von Michael Peel (Security, KI)</description>
       <pubDate>Mon, 30 Nov 2026 17:00:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Opensignal-Report: Vodafone dominiert im Festnetz, FWA ist keine echte Lösung</title>
-      <link>https://www.golem.de/news/opensignal-report-vodafone-dominiert-im-festnetz-fwa-ist-keine-echte-loesung-2611-215831.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/opensignal-report-vodafone-dominiert-im-festnetz-fwa-ist-keine-echte-loesung-2611-215831.html</guid>
-      <description>Opensignal hat Festnetz-Erfahrungen untersucht. Während Vodafone beim Download im Kabelnetz vorn liegt, zeigt sich bei der Telekom ein Flaschenhals. (5G, Telekom)</description>
-      <pubDate>Mon, 30 Nov 2026 16:29:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
