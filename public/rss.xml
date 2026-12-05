@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 10:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:00:56 GMT</lastBuildDate>
+    <item>
+      <title>IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen</title>
+      <link>https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html</guid>
+      <description>Ein japanischer Aktivist will Datendiebe mit einer absichtlich schlecht geschützten Webseite anlocken. (Datensicherheit, Wordpress)</description>
+      <pubDate>Sat, 05 Dec 2026 10:57:04 GMT</pubDate>
+    </item>
     <item>
       <title>Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein</title>
       <link>https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-linux-systeme-und-container-im-cloud-betrieb-automatisieren-2611-215820.html</guid>
       <description>Ansible hilft, Linux-Systeme einheitlich einzurichten. Kubernetes organisiert den Betrieb von Containern. Beide Workshops kosten bis heute um Mitternacht 20 Prozent weniger. (Golem Karrierewelt, Server-Applikationen)</description>
       <pubDate>Mon, 30 Nov 2026 17:45:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Wera Drehomentschlüssel fällt auf Amazons 365-Tage-Tiefstpreis</title>
-      <link>https://www.golem.de/news/anzeige-wera-drehomentschluessel-faellt-auf-amazons-365-tage-tiefstpreis-2611-215832.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-wera-drehomentschluessel-faellt-auf-amazons-365-tage-tiefstpreis-2611-215832.html</guid>
-      <description>Amazon verkauft das 16-teilige Fahrradwerkzeug-Set von Wera mit Drehmomentschlüssel günstig wie dieses Jahr noch nie. (Technik/Hardware)</description>
-      <pubDate>Mon, 30 Nov 2026 17:37:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
