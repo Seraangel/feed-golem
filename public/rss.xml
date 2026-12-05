@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 11:50:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:10:54 GMT</lastBuildDate>
+    <item>
+      <title>Stummes Diktieren: Kopfhörer lesen die Lippen</title>
+      <link>https://www.golem.de/news/stummes-diktieren-kopfhoerer-lesen-die-lippen-2612-216045.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/stummes-diktieren-kopfhoerer-lesen-die-lippen-2612-216045.html</guid>
+      <description>Der Kopfhörer Tacit soll Lippen-, Zungen- und Kieferbewegungen in Text umwandeln. (Kopfhörer, KI)</description>
+      <pubDate>Sat, 05 Dec 2026 12:06:06 GMT</pubDate>
+    </item>
     <item>
       <title>Atomforschungszentrum: Was zur Explosion bekannt ist, und was nicht</title>
       <link>https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-plattformunabhaengige-desktop-apps-mit-python-und-qt-entwickeln-2612-215835.html</guid>
       <description>Python und Qt ermöglichen plattformunabhängige Desktop-Anwendungen. Ein zweitägiger Online-Workshop vermittelt die Entwicklung vom ersten Fenster bis zum ausführbaren Programm. (Golem Karrierewelt, Python)</description>
       <pubDate>Tue, 01 Dec 2026 06:15:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Update: Rockstar behebt Grafik- und Gameplayfehler in GTA 6</title>
-      <link>https://www.golem.de/news/update-rockstar-behebt-grafik-und-gameplayfehler-in-gta-6-2612-215836.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/update-rockstar-behebt-grafik-und-gameplayfehler-in-gta-6-2612-215836.html</guid>
-      <description>Fehler bei der Kantenglättung, Probleme mit Missionen und dauerhaft schwitzende Spielfiguren: Ein umfangreicher Patch verbessert GTA 6. (GTA 6, Rockstar)</description>
-      <pubDate>Tue, 01 Dec 2026 06:11:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
