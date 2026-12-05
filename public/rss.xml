@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 11:00:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:35:56 GMT</lastBuildDate>
+    <item>
+      <title>Rockstar: Nationalbibliothek archiviert geheime Entwicklerunterlagen von GTA 6</title>
+      <link>https://www.golem.de/news/rockstar-nationalbibliothek-archiviert-geheime-entwicklerunterlagen-von-gta-6-2612-216044.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/rockstar-nationalbibliothek-archiviert-geheime-entwicklerunterlagen-von-gta-6-2612-216044.html</guid>
+      <description>Streng geheime Entwicklungsunterlagen und Arbeitsversionen von GTA 6 werden in Paris archiviert. Forscher erhalten ab Anfang 2027 Zugang. (GTA 6, Rockstar)</description>
+      <pubDate>Sat, 05 Dec 2026 11:26:05 GMT</pubDate>
+    </item>
     <item>
       <title>IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen</title>
       <link>https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/connect-netztest-2027-viel-lob-fuer-alle-und-ein-zu-schoener-einstieg-fuer-1-1-2612-215825.html</guid>
       <description>Im jährlichen Mobilfunk-Netztest von Connect und Umlaut gewinnen wieder alle: Die Telekom holt den 16. Sieg in Folge und 1&amp;1 erhält ein sehr gut. (Studien, Long Term Evolution)</description>
       <pubDate>Mon, 30 Nov 2026 23:01:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Linux-Systeme und Container im Cloud-Betrieb automatisieren</title>
-      <link>https://www.golem.de/news/anzeige-linux-systeme-und-container-im-cloud-betrieb-automatisieren-2611-215820.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-linux-systeme-und-container-im-cloud-betrieb-automatisieren-2611-215820.html</guid>
-      <description>Ansible hilft, Linux-Systeme einheitlich einzurichten. Kubernetes organisiert den Betrieb von Containern. Beide Workshops kosten bis heute um Mitternacht 20 Prozent weniger. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Mon, 30 Nov 2026 17:45:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
