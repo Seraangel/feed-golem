@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 18:10:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:40:57 GMT</lastBuildDate>
+    <item>
+      <title>Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe</title>
+      <link>https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html</guid>
+      <description>Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. (Militär, Fallout)</description>
+      <pubDate>Sat, 05 Dec 2026 06:31:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zu dunkel, zu pixelig, zu unergonomisch: Technik zum Abgewöhnen</title>
+      <link>https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html</guid>
+      <description>Vom Tamagotchi bis zur Magic Mouse: Über sinnlose Technik, die es zum Glück nicht mehr oder leider immer noch gibt. Von Andrea Maurer (Technik/Hardware, Blu-ray)</description>
+      <pubDate>Sat, 05 Dec 2026 06:30:04 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Drehbarer Heizlüfter mit Fernbedienung zum Tiefstpreis bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/opensignal-report-vodafone-dominiert-im-festnetz-fwa-ist-keine-echte-loesung-2611-215831.html</guid>
       <description>Opensignal hat Festnetz-Erfahrungen untersucht. Während Vodafone beim Download im Kabelnetz vorn liegt, zeigt sich bei der Telekom ein Flaschenhals. (5G, Telekom)</description>
       <pubDate>Mon, 30 Nov 2026 16:29:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>GAC: Chinesischer Batteriehersteller zündet Handgranate unter E-Auto</title>
-      <link>https://www.golem.de/news/gac-chinesischer-batteriehersteller-zuendet-handgranate-unter-e-auto-2611-215830.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gac-chinesischer-batteriehersteller-zuendet-handgranate-unter-e-auto-2611-215830.html</guid>
-      <description>In einer Reihe von Tests wollte der chinesische Hersteller GAC zeigen, wie robust seine Batterien sind. Am Ende wird eine Handgranate gezündet. (Elektroauto, Akku)</description>
-      <pubDate>Mon, 30 Nov 2026 16:11:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>MCP-Server wird Pflicht: Google führt neue Regeln für KI-Agenten ein</title>
-      <link>https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html</guid>
-      <description>Ab Februar 2027 gelten neue Regeln für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste. (KI, Google)</description>
-      <pubDate>Mon, 30 Nov 2026 15:53:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
