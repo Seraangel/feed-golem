@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 12:10:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:40:57 GMT</lastBuildDate>
+    <item>
+      <title>E195-E2: Embraer-Jet darf autonom starten</title>
+      <link>https://www.golem.de/news/e195-e2-embraer-jet-darf-autonom-starten-2612-216046.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/e195-e2-embraer-jet-darf-autonom-starten-2612-216046.html</guid>
+      <description>Brasilien zertifiziert ein automatisches Startsystem für das Flugzeug Embraer E195-E2. Das könnte Crews im Alltag spürbar entlastet. (Flugzeug, Luftfahrt)</description>
+      <pubDate>Sat, 05 Dec 2026 12:31:08 GMT</pubDate>
+    </item>
     <item>
       <title>Stummes Diktieren: Kopfhörer lesen die Lippen</title>
       <link>https://www.golem.de/news/stummes-diktieren-kopfhoerer-lesen-die-lippen-2612-216045.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/entwicklungspause-angekuendigt-anthropic-knackt-verschluesselung-fuer-das-quantenzeitalter-2612-215838.html</guid>
       <description>Anthropics Ansatz könnte relevant werden, ist mit heutiger Technik allerdings nicht praktisch umsetzbar. (Quantencomputer, KI)</description>
       <pubDate>Tue, 01 Dec 2026 06:27:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Plattformunabhängige Desktop-Apps mit Python und Qt entwickeln</title>
-      <link>https://www.golem.de/news/anzeige-plattformunabhaengige-desktop-apps-mit-python-und-qt-entwickeln-2612-215835.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-plattformunabhaengige-desktop-apps-mit-python-und-qt-entwickeln-2612-215835.html</guid>
-      <description>Python und Qt ermöglichen plattformunabhängige Desktop-Anwendungen. Ein zweitägiger Online-Workshop vermittelt die Entwicklung vom ersten Fenster bis zum ausführbaren Programm. (Golem Karrierewelt, Python)</description>
-      <pubDate>Tue, 01 Dec 2026 06:15:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
