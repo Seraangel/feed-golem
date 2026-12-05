@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 09:05:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:45:52 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Bose QuietComfort 2 günstig wie nie bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-bose-quietcomfort-2-guenstig-wie-nie-bei-amazon-2612-216028.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-bose-quietcomfort-2-guenstig-wie-nie-bei-amazon-2612-216028.html</guid>
+      <description>Bose bringt mit den QuietComfort 2 räumlichen Klang und besseres Noise-Cancelling in seine QuietComfort-Reihe. Bei Amazon sind die neuen Over-Ears zum neuen Tiefstpreis verfügbar. (Kopfhörer, Amazon)</description>
+      <pubDate>Sat, 05 Dec 2026 09:40:10 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht</title>
       <link>https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ericsson-mobility-report-generative-ki-sorgt-fuer-deutlichen-anstieg-beim-mobilfunk-uplink-2611-215833.html</guid>
       <description>Der Datenverkehr durch generative KI-Anwendungen in Mobilfunknetzen hat sich laut Ericsson verfünffacht. Das Gesamtvolumen ist noch gering, außer im Upload. (Ericsson, Mobilfunk)</description>
       <pubDate>Mon, 30 Nov 2026 17:10:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Security: Kann KI Verschlüsselung knacken?</title>
-      <link>https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</guid>
-      <description>Nicht nur Quantencomputer bedrohen gängige Verschlüsselungsverfahren. Die Financial Times zeigt, warum auch KI zur Gefahr wird und Banken kaum vorbereitet sind. Von Michael Peel (Security, KI)</description>
-      <pubDate>Mon, 30 Nov 2026 17:00:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
