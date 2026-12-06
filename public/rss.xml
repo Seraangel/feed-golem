@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 12:25:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:05:32 GMT</lastBuildDate>
+    <item>
+      <title>Patentstreit mit Philips: Anker muss Qi-Ladegeräte zurückrufen</title>
+      <link>https://www.golem.de/news/patentstreit-mit-philips-anker-muss-qi-ladegeraete-zurueckrufen-2612-216059.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/patentstreit-mit-philips-anker-muss-qi-ladegeraete-zurueckrufen-2612-216059.html</guid>
+      <description>Ein Gericht hat Anker den Verkauf mehrerer kabelloser Ladegeräte untersagt. Philips hatte wegen eines Patents zum Qi-Handshake geklagt. (Anker, Philips)</description>
+      <pubDate>Sun, 06 Dec 2026 12:56:11 GMT</pubDate>
+    </item>
     <item>
       <title>IARC: Cannabisrauchen wahrscheinlich krebserregend</title>
       <link>https://www.golem.de/news/iarc-cannabisrauchen-wahrscheinlich-krebserregend-2612-216053.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/zwei-faktor-authentisierung-googles-2fa-app-stuerzt-auf-iphones-ab-2612-215847.html</guid>
       <description>Unter iOS 27 stürzt bei zahlreichen Nutzern der Google Authenticator ab. Ohne 2FA lassen sich zahlreiche Apps nicht nutzen. (iPhone, Google)</description>
       <pubDate>Tue, 01 Dec 2026 09:03:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Entwickler ausgesperrt: Google will SMS-Freigabe für gesperrte Konten ausweiten</title>
-      <link>https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html</guid>
-      <description>Nach der öffentlichen Kritik an der Sperre des Google-Accounts eines Entwicklers, verspricht Google Besserung. (Google, Gmail)</description>
-      <pubDate>Tue, 01 Dec 2026 08:54:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
