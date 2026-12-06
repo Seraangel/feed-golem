@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 01:00:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:35:53 GMT</lastBuildDate>
+    <item>
+      <title>Notfall-Kommunikationsset: Die richtige Ausrüstung für den Ernstfall</title>
+      <link>https://www.golem.de/news/notfall-kommunikationsset-die-richtige-ausruestung-fuer-den-ernstfall-2612-215851.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/notfall-kommunikationsset-die-richtige-ausruestung-fuer-den-ernstfall-2612-215851.html</guid>
+      <description>Wenn Strom und Mobilfunk ausfallen, hilft die richtige Ausrüstung. Wir stellen Notfallsets in drei Preisklassen zusammen. Ein Ratgebertext von Fabian Deitelhoff (Blackout, Mesh)</description>
+      <pubDate>Sun, 06 Dec 2026 06:30:03 GMT</pubDate>
+    </item>
     <item>
       <title>Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung</title>
       <link>https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-goedit-office-anhaenge-direkt-in-confluence-bearbeiten-2612-215763.html</guid>
       <description>Mit GoEdit lassen sich Office-Dokumente in Confluence und Jira direkt im Browser gemeinsam bearbeiten - inklusive Schutz vor gegenseitigem Überschreiben. (Software)</description>
       <pubDate>Tue, 01 Dec 2026 08:00:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Glownet: Netflix-KI macht aus 8-Bit-Material 4K-HDR</title>
-      <link>https://www.golem.de/news/glownet-netflix-ki-macht-aus-8-bit-material-4k-hdr-2612-215841.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/glownet-netflix-ki-macht-aus-8-bit-material-4k-hdr-2612-215841.html</guid>
-      <description>Netflix wertet SDR-Material für Profiproduktionen auf. Mit dem Modell Glownet entstehen dadurch 16-Bit-Daten in 4K. (Netflix, KI)</description>
-      <pubDate>Tue, 01 Dec 2026 07:46:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
