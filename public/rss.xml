@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 11:55:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:25:39 GMT</lastBuildDate>
+    <item>
+      <title>IARC: Cannabisrauchen wahrscheinlich krebserregend</title>
+      <link>https://www.golem.de/news/iarc-cannabisrauchen-wahrscheinlich-krebserregend-2612-216053.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/iarc-cannabisrauchen-wahrscheinlich-krebserregend-2612-216053.html</guid>
+      <description>Die Internationale Agentur für Krebsforschung stuft Cannabisrauchen als wahrscheinlich krebserregend ein. (Medizin, Studien)</description>
+      <pubDate>Sun, 06 Dec 2026 12:20:05 GMT</pubDate>
+    </item>
     <item>
       <title>Britischer Geheimdienst: MI6-Chefin warnt vor "katastrophalen Risiken" durch KI</title>
       <link>https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html</guid>
       <description>Nach der öffentlichen Kritik an der Sperre des Google-Accounts eines Entwicklers, verspricht Google Besserung. (Google, Gmail)</description>
       <pubDate>Tue, 01 Dec 2026 08:54:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg</title>
-      <link>https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html</guid>
-      <description>KI-Agenten treiben offenbar die Angriffszahlen hoch. Manche Notfallteams sind so ausgelastet, dass sie weitere Fälle nicht mehr annehmen. (Security, Malware)</description>
-      <pubDate>Tue, 01 Dec 2026 08:33:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
