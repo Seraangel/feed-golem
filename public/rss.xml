@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 06:35:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:06:02 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Wissensmanagement im Eigenbetrieb: Docmost im Praxistest - eine Alternative zu Notion und Confluence</title>
+      <link>https://www.golem.de/news/wissensmanagement-im-eigenbetrieb-docmost-im-praxistest-eine-alternative-zu-notion-und-confluence-2612-216021.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/wissensmanagement-im-eigenbetrieb-docmost-im-praxistest-eine-alternative-zu-notion-und-confluence-2612-216021.html</guid>
+      <description>Mit Docmost können Teams ihr Wissen auf dem eigenen Server organisieren. Wir zeigen die Einrichtung und was die freie Community-Version bietet. Ein Ratgebertext von Ferdinand Thommes (Linux, Web2.0)</description>
+      <pubDate>Sun, 06 Dec 2026 09:00:03 GMT</pubDate>
+    </item>
     <item>
       <title>Notfall-Kommunikationsset: Die richtige Ausrüstung für den Ernstfall</title>
       <link>https://www.golem.de/news/notfall-kommunikationsset-die-richtige-ausruestung-fuer-den-ernstfall-2612-215851.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/toast-insta360-bringt-farbiges-e-ink-fuer-kuehlschrank-co-2612-215837.html</guid>
       <description>Der kleine Bilderrahmen mit Farb-E-Ink zeigt das letzte Foto auch bei leerem Akku, die Bildqualität ist erstaunlich gut. (E-Ink, Kameras)</description>
       <pubDate>Tue, 01 Dec 2026 08:00:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: GoEdit - Office-Anhänge direkt in Confluence bearbeiten</title>
-      <link>https://www.golem.de/news/anzeige-goedit-office-anhaenge-direkt-in-confluence-bearbeiten-2612-215763.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-goedit-office-anhaenge-direkt-in-confluence-bearbeiten-2612-215763.html</guid>
-      <description>Mit GoEdit lassen sich Office-Dokumente in Confluence und Jira direkt im Browser gemeinsam bearbeiten - inklusive Schutz vor gegenseitigem Überschreiben. (Software)</description>
-      <pubDate>Tue, 01 Dec 2026 08:00:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
