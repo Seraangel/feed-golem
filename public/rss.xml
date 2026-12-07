@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 17:05:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:50:31 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Mobile Endgeräte mit Microsoft Intune zentral verwalten</title>
+      <link>https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html</guid>
+      <description>Die Verwaltung heterogener Geräte stellt IT-Administratoren vor Herausforderungen. Ein Workshop vermittelt den praktischen Einsatz von Microsoft Intune. (Golem Karrierewelt, Betriebssysteme)</description>
+      <pubDate>Mon, 07 Dec 2026 17:45:02 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) KI am Handgelenk: Apple und Amazon wollen, dass wir nichts mehr vergessen. Ob das eine gute Idee ist?</title>
       <link>https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nach-jahrelanger-wartezeit-sparkasse-erlaubt-erstmals-zahlungen-mit-google-pay-2612-215896.html</guid>
       <description>Nach vielen Jahren Wartezeit können Sparkassenkunden erstmals Google Pay nutzen. So können sie per Smartphone oder Smartwatch bezahlen. (Google Pay, Smartphone)</description>
       <pubDate>Wed, 02 Dec 2026 09:04:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI gewinnt: OpenAI knackt britischen Cyber-Härtetest in fünf Stunden</title>
-      <link>https://www.golem.de/news/ki-gewinnt-openai-knackt-britischen-cyber-haertetest-in-fuenf-stunden-2612-215892.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-gewinnt-openai-knackt-britischen-cyber-haertetest-in-fuenf-stunden-2612-215892.html</guid>
-      <description>Ein OpenAI-Modell löste eine besonders schwere Cyber-Aufgabe überraschend schnell und erhöht den Druck auf die britische IT-Sicherheit. (Security, KI)</description>
-      <pubDate>Wed, 02 Dec 2026 08:55:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
