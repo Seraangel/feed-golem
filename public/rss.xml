@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 10:20:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:30:38 GMT</lastBuildDate>
+    <item>
+      <title>Microsoft warnt: Kritische Exchange-Lücke wird aktiv ausgenutzt</title>
+      <link>https://www.golem.de/news/microsoft-warnt-kritische-exchange-luecke-wird-aktiv-ausgenutzt-2612-216076.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/microsoft-warnt-kritische-exchange-luecke-wird-aktiv-ausgenutzt-2612-216076.html</guid>
+      <description>Über die Lücke lassen sich etwa E-Mails aus fremden Postfächern abgreifen oder verschicken. Exchange 2016 und 2019 bleiben dauerhaft angreifbar. (Sicherheitslücke, Microsoft)</description>
+      <pubDate>Mon, 07 Dec 2026 10:22:08 GMT</pubDate>
+    </item>
     <item>
       <title>Kein Prime-Abo erforderlich: Erste Staffel von Fallout kostenlos bei Amazon</title>
       <link>https://www.golem.de/news/kein-prime-abo-erforderlich-erste-staffel-von-fallout-kostenlos-bei-amazon-2612-216073.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/support-domain-gekapert-qr-codes-auf-druckern-verweisen-ploetzlich-auf-pornoseite-2612-215861.html</guid>
       <description>Auf zahlreichen Xerox-Druckern im Vereinigten Königreich sind Service-Etiketten mit QR-Codes angebracht. Statt Support gibt es darüber nun Pornos. (Drucker, Xerox)</description>
       <pubDate>Tue, 01 Dec 2026 12:47:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) App-Entwicklung mit React Native: Vom Design zur App - was generierter Code wirklich taugt</title>
-      <link>https://www.golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html</guid>
-      <description>Nicht jeder generierte App-Code ist funktional und wartbar. Wir zeigen mit einer React-Native-App, wie Entwickler die Qualität systematisch prüfen. Eine Anleitung von Fabian Deitelhoff (Softwareentwicklung, Barrierefreiheit)</description>
-      <pubDate>Tue, 01 Dec 2026 12:30:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
