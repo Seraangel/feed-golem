@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 14:25:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:50:33 GMT</lastBuildDate>
+    <item>
+      <title>IT Thinks!: In diesem Spiel bauen wir einen Grafikchip</title>
+      <link>https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html</guid>
+      <description>Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. (Spiele, Grafikkarten)</description>
+      <pubDate>Mon, 07 Dec 2026 14:43:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Tragbarer Lautsprecher mit 140 W reduziert bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-tragbarer-lautsprecher-mit-140-w-reduziert-bei-amazon-2612-216090.html</link>
@@ -268,7 +275,7 @@
       <title>Post-Quanten-Kryptografie: Zertifikate tauschen, sonst warnt Chrome ab März 2027</title>
       <link>https://www.golem.de/news/post-quanten-kryptografie-zertifikate-tauschen-sonst-warnt-chrome-ab-maerz-2027-2612-216055.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/post-quanten-kryptografie-zertifikate-tauschen-sonst-warnt-chrome-ab-maerz-2027-2612-216055.html</guid>
-      <description>Google warnt in Chrome ab März 2027 bei bestimmten Zertifikaten. Websitebetreiber sollten ihre Zertifikatskette früh prüfen. (Chrome, Google)</description>
+      <description>Google warnt in Chrome ab März 2027 bei bestimmten Zertifikaten. Websitebetreiber sollten ihre Zertifikatskette früh prüfen. (Security, Google)</description>
       <pubDate>Sun, 06 Dec 2026 11:14:06 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/verteidigung-industrie-will-selbst-drohnenabwehr-uebernehmen-2612-215882.html</guid>
       <description>Die deutsche Industrie signalisiert Bereitschaft, die Abwehr von Drohnen teilweise selbst zu übernehmen. (Industrieanlage, Politik)</description>
       <pubDate>Tue, 01 Dec 2026 18:01:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>EU-Telekommunikationsministerrat: EU-Staaten begrenzen Frequenzanteil für SpaceX und AST Spacemobile</title>
-      <link>https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html</guid>
-      <description>Bei ihrer Tagung in Brüssel haben die EU-Telco-Minister ihre Position zur Neuvergabe der 2-GHz-Satellitenfrequenzen festgelegt: Trotz massivem Druck aus den USA wegen SpaceX. (Satelliten, Rechenzentrum)</description>
-      <pubDate>Tue, 01 Dec 2026 17:46:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
