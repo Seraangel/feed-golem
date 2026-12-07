@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 12:55:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:10:32 GMT</lastBuildDate>
+    <item>
+      <title>Teilautomatisiertes Fahren: BMW Autobahnassisten fährt nun in mehr Ländern</title>
+      <link>https://www.golem.de/news/teilautomatisiertes-fahren-bmw-autobahnassisten-faehrt-nun-in-mehr-laendern-2612-216087.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/teilautomatisiertes-fahren-bmw-autobahnassisten-faehrt-nun-in-mehr-laendern-2612-216087.html</guid>
+      <description>BMW erweitert den Autobahnassistenten per Software-Update. Neu sind weitere Länder, zusätzliche Straßen in Deutschland und eine 3D-Ansicht. (BMW, Auto)</description>
+      <pubDate>Mon, 07 Dec 2026 13:07:08 GMT</pubDate>
+    </item>
     <item>
       <title>Streit um Bewertung: Tesla-SpaceX-Fusion vorerst gescheitert</title>
       <link>https://www.golem.de/news/streit-um-bewertung-tesla-spacex-fusion-vorerst-gescheitert-2612-216088.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebter-ford-gt41-von-lego-technic-befristet-im-amazon-angebot-2612-215878.html</guid>
       <description>Zuletzt über 3.000-mal gekauft: Eine Motorsportlegende aus 793 Lego-Technic-Teilen gibt es auch nach dem Black Friday noch zum Sparpreis. (Lego, Technik/Hardware)</description>
       <pubDate>Tue, 01 Dec 2026 17:20:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>HPE Discover Barcelona: HPE erweitert Private Cloud AI mit Nvidia-B300-GPUs</title>
-      <link>https://www.golem.de/news/hpe-discover-barcelona-hpe-erweitert-private-cloud-ai-mit-nvidia-b300-gpus-2612-215876.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hpe-discover-barcelona-hpe-erweitert-private-cloud-ai-mit-nvidia-b300-gpus-2612-215876.html</guid>
-      <description>Zum Start der HPE Discover baut Hewlett Packard Enterprise seine On-Premises-KI-Infrastruktur mit Nvidia weiter aus. Wir berichten, was bisher bekannt ist. (HPE, Prozessor)</description>
-      <pubDate>Tue, 01 Dec 2026 17:02:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
