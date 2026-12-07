@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 17:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:05:32 GMT</lastBuildDate>
+    <item>
+      <title>(g+) KI am Handgelenk: Apple und Amazon wollen, dass wir nichts mehr vergessen. Ob das eine gute Idee ist?</title>
+      <link>https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html</guid>
+      <description>Einen Monat lang testeten zwei Reporter der New York Times die mithörenden KI-Geräte von Apple und Amazon. Zum großen Missfallen ihrer Mitmenschen. Von Brian X. Chen und Kalley Huang (KI, Apple)</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:09 GMT</pubDate>
+    </item>
     <item>
       <title>Kinderschutz-Vergleich: Trump-Regierung will Triumphbogen mit Tiktok-Geld bezahlen</title>
       <link>https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-gewinnt-openai-knackt-britischen-cyber-haertetest-in-fuenf-stunden-2612-215892.html</guid>
       <description>Ein OpenAI-Modell löste eine besonders schwere Cyber-Aufgabe überraschend schnell und erhöht den Druck auf die britische IT-Sicherheit. (Security, KI)</description>
       <pubDate>Wed, 02 Dec 2026 08:55:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI: Amazons Ergo kann auf eigener Infrastruktur betrieben werden</title>
-      <link>https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html</guid>
-      <description>Amazon stellt sein erstes eigenes Open-Weights-Modell vor. Ergo soll vor allem Programmier- und Agentenaufgaben schnell und günstig erledigen. (Amazon, KI)</description>
-      <pubDate>Wed, 02 Dec 2026 08:44:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
