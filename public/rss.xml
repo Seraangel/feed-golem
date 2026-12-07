@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 11:05:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:15:36 GMT</lastBuildDate>
+    <item>
+      <title>Canonical: Vier Konten überschwemmen Snap Store mit über 800 Apps</title>
+      <link>https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html</guid>
+      <description>Eines der Konten hat in nur 24 Stunden über 114 neue Apps in den Snap Store von Canonical gebracht. (KI, Linux)</description>
+      <pubDate>Mon, 07 Dec 2026 11:13:05 GMT</pubDate>
+    </item>
     <item>
       <title>Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte</title>
       <link>https://www.golem.de/news/leapmotor-b03x-im-praxistest-ein-id-cross-aus-china-der-vw-wehtun-duerfte-2612-215981.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/studie-zum-solarausbau-photovoltaik-benoetigt-80-twh-speicherkapazitaet-2612-215866.html</guid>
       <description>Soll Solarenergie wie geplant ausgebaut werden, ergibt sich ein enormer Speicherbedarf. Gleichzeitig sinken die Netzausbaukosten im selben Maß. (Solarenergie, Akku)</description>
       <pubDate>Tue, 01 Dec 2026 14:19:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Datenschutz: Google entkoppelt Suchverlauf und KI-Training</title>
-      <link>https://www.golem.de/news/google-suchhistorie-laesst-sich-behalten-daten-werden-nicht-an-ki-training-weitergegeben-2612-215867.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/google-suchhistorie-laesst-sich-behalten-daten-werden-nicht-an-ki-training-weitergegeben-2612-215867.html</guid>
-      <description>Google-Nutzer können künftig ihre Suchhistorie behalten und trotzdem verhindern, dass Google mit neuen Suchdaten seine KI trainiert. (Google, KI)</description>
-      <pubDate>Tue, 01 Dec 2026 14:01:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
