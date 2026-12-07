@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 07:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:30:37 GMT</lastBuildDate>
+    <item>
+      <title>Kundendaten erbeutet: Hoster Webgo meldet Cyberangriff mit Datenklau</title>
+      <link>https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html</guid>
+      <description>Unbefugte sind unter anderem an Bank- und Vertragsdaten der Kundschaft von Webgo gelangt. Der Hoster rät zum Passwort-Wechsel. (Datenleck, Cyberwar)</description>
+      <pubDate>Mon, 07 Dec 2026 07:29:05 GMT</pubDate>
+    </item>
     <item>
       <title>165 Server abgeschaltet: Razzia gegen illegales Pay-TV-Netzwerk mit Millioneneinnahmen</title>
       <link>https://www.golem.de/news/165-server-abgeschaltet-razzia-gegen-illegales-pay-tv-netzwerk-mit-millioneneinnahmen-2612-216063.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html</guid>
       <description>Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme zu erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)</description>
       <pubDate>Tue, 01 Dec 2026 10:22:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Größter Einbruch seit 2022: Bitcoin verliert 350 Milliarden Dollar an Marktwert</title>
-      <link>https://www.golem.de/news/groesster-einbruch-seit-2022-bitcoin-verliert-350-milliarden-dollar-an-marktwert-2612-215850.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/groesster-einbruch-seit-2022-bitcoin-verliert-350-milliarden-dollar-an-marktwert-2612-215850.html</guid>
-      <description>Die Erholung der Techaktien geht nicht auf den Kryptomarkt über. Die US-Notenbank und ein Großinvestor setzen den Bitcoin weiter unter Druck. (Bitcoin, Wirtschaft)</description>
-      <pubDate>Tue, 01 Dec 2026 10:04:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
