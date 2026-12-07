@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:25:35 GMT</lastBuildDate>
+    <item>
+      <title>Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</title>
+      <link>https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html</guid>
+      <description>Der Einsatz eines agentischen Pentesting-Werkzeugs bei den Cyberangriffen auf US‑Behörden deutet eine Verbindung der Hacker nach China an. (KI, Sicherheitslücke)</description>
+      <pubDate>Mon, 07 Dec 2026 09:22:02 GMT</pubDate>
+    </item>
     <item>
       <title>Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm</title>
       <link>https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/mobilfunk-und-tv-freenet-kundschaft-erhaelt-waipu-tv-dauerhaft-kostenlos-2612-215858.html</guid>
       <description>Bei Vodafone, Telekom und O2 kostet es extra, bei Freenet-Mobilfunktarifen ist es neuerdings gratis dabei: Das TV-Streamingabo Waipu TV. (WaipuTV, Disney)</description>
       <pubDate>Tue, 01 Dec 2026 11:42:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wärmewende: Wärmepumpe im Schiffscontainer versorgt kompletten Wohnblock</title>
-      <link>https://www.golem.de/news/waermewende-waermepumpe-im-schiffscontainer-versorgt-kompletten-wohnblock-2612-215857.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/waermewende-waermepumpe-im-schiffscontainer-versorgt-kompletten-wohnblock-2612-215857.html</guid>
-      <description>Der Wohnungskonzern Vonovia hat damit begonnen, XL-Wärmepumpen zu installieren. Der Austausch der Bestandsheizung dauert einen Tag. (Wärmepumpe, Energiewende)</description>
-      <pubDate>Tue, 01 Dec 2026 11:27:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
