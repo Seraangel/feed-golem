@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 15:20:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:40:37 GMT</lastBuildDate>
+    <item>
+      <title>Patentstreit um Displaylink: Vino-Entwickler droht Synaptics-Patente anzufechten</title>
+      <link>https://www.golem.de/news/patentstreit-um-displaylink-vino-entwickler-droht-synaptics-patente-anzufechten-2612-216098.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/patentstreit-um-displaylink-vino-entwickler-droht-synaptics-patente-anzufechten-2612-216098.html</guid>
+      <description>Nach rechtlichen Drohungen gegen seinen quelloffenen Linux-Treiber fordert der Entwickler Mike Lothian Synaptics zu einer Verzichtserklärung auf. (Open Source, Treiber)</description>
+      <pubDate>Mon, 07 Dec 2026 15:36:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Kabellose Tastatur und Maus von Logitech im Set jetzt bei Amazon deutlich günstiger</title>
       <link>https://www.golem.de/news/anzeige-kabellose-tastatur-und-maus-von-logitech-im-set-jetzt-bei-amazon-deutlich-guenstiger-2612-216096.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/whatsapp-warnt-malware-attacken-auf-iphones-beobachtet-2612-215890.html</guid>
       <description>Der bloße Aufruf einer präparierten Website reicht aus, um Malware auf iPhones mit älteren iOS-Versionen zu schleusen. Whatsapp schlägt nun Alarm. (iOS, iPhone)</description>
       <pubDate>Wed, 02 Dec 2026 07:39:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Meta-Smart-Glasses im Auto: Im Mercedes wird die smarte Brille zum Kopfhörer</title>
-      <link>https://www.golem.de/news/smart-glasses-im-auto-das-navi-in-der-brille-2612-215870.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/smart-glasses-im-auto-das-navi-in-der-brille-2612-215870.html</guid>
-      <description>Navi-Ansagen, Nachrichten und Telefonate landen direkt am Ohr. Doch warum nicht einfach Bluetooth-Kopfhörer verwenden? Ein Bericht von Fabian Hoberg (Datenbrille, Navigationssystem)</description>
-      <pubDate>Wed, 02 Dec 2026 07:12:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
