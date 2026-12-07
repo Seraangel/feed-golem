@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 10:45:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:50:32 GMT</lastBuildDate>
+    <item>
+      <title>US-Geheimdienst: NSA will KI-gestützte Kryptografieforschung einschränken</title>
+      <link>https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html</guid>
+      <description>KI-Modelle könnten gängige Verschlüsselungsverfahren schneller knacken als erwartet. Das hat auch die Geheimdienste aufgeschreckt. (Verschlüsselung, KI)</description>
+      <pubDate>Mon, 07 Dec 2026 10:49:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Echo Show 15 mit Fire TV und Alexa+ zum Tiefpreis bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-echo-show-15-mit-fire-tv-und-alexa-zum-tiefpreis-bei-amazon-2612-216078.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebter-roborock-saugroboter-qrevo-s-pro-erstmals-fuer-unter-330-euro-2612-215865.html</guid>
       <description>Neuer Amazon-Tiefstpreis: Den beliebten Roborock Qrevo S Pro gibt es mit Multifunktions-Reinigungsstation befristet für weniger als 330 Euro. (Saugroboter, Amazon)</description>
       <pubDate>Tue, 01 Dec 2026 13:46:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken</title>
-      <link>https://www.golem.de/news/enge-zusammenarbeit-mit-spacex-nvidia-will-2027-ki-rechenzentren-ins-all-schicken-2612-215864.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/enge-zusammenarbeit-mit-spacex-nvidia-will-2027-ki-rechenzentren-ins-all-schicken-2612-215864.html</guid>
-      <description>Mit Kyber Galaxy bringt Nvidia die Rechenleistung eines Vera-Rubin-Systems in einem deutlich kleineren Gehäuse unter - um es ins All zu schicken. (KI, Prozessor)</description>
-      <pubDate>Tue, 01 Dec 2026 13:16:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
