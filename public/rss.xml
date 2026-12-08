@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 15:41:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:01:05 GMT</lastBuildDate>
+    <item>
+      <title>EU-Cloudregulierung: AWS und Azure werden erste Gatekeeper</title>
+      <link>https://www.golem.de/news/eu-cloudregulierung-aws-und-azure-werden-erste-gatekeeper-2612-216147.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/eu-cloudregulierung-aws-und-azure-werden-erste-gatekeeper-2612-216147.html</guid>
+      <description>Amazon und Microsoft müssen ihre Clouddienste innerhalb von sechs Monaten an die Vorgaben des DMA anpassen. Amazon hat bereits eine Klage angekündigt. (DMA, Microsoft)</description>
+      <pubDate>Tue, 08 Dec 2026 15:54:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Dimmbare Stirnlampe mit Akku für nur 9,98 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-dimmbare-stirnlampe-mit-akku-fuer-nur-9-98-euro-bei-amazon-2612-216143.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-tragbarer-15-6-zoll-monitor-mit-usb-c-zum-amazon-tiefpreis-nur-56-89-euro-2612-215928.html</guid>
       <description>Der tragbare Monitor von Cuiuic erweitert den Laptop um 15,6 Zoll in Full HD, braucht nur ein USB-C-Kabel und ist wieder zum Tiefpreis zu haben. (Technik/Hardware, Notebook)</description>
       <pubDate>Wed, 02 Dec 2026 17:10:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Wirtschaft: Wie KI zur größten Bedrohung für das globale Finanzsystem wurde</title>
-      <link>https://www.golem.de/news/wirtschaft-wie-ki-zur-groessten-bedrohung-fuer-das-globale-finanzsystem-wurde-2612-215934.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/wirtschaft-wie-ki-zur-groessten-bedrohung-fuer-das-globale-finanzsystem-wurde-2612-215934.html</guid>
-      <description>Von Bank-Runs bis zu Börsencrashs: Die Financial Times hat mit Zentralbankern und anderen Experten über die Gefahren durch KI gesprochen. Unsere Leseempfehlung. Von Martin Arnold (Wirtschaft, KI)</description>
-      <pubDate>Wed, 02 Dec 2026 17:00:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
