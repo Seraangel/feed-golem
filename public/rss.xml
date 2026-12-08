@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 10:06:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:26:09 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Google Pixel Watch 5 mit LTE günstig wie nie bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-google-pixel-watch-5-mit-lte-guenstig-wie-nie-bei-amazon-2612-216123.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-google-pixel-watch-5-mit-lte-guenstig-wie-nie-bei-amazon-2612-216123.html</guid>
+      <description>Die Google Pixel Watch 5 mit Actua-360-Display, Gemini und Google-Apps gibt es in der LTE-Version zum neuen Tiefstpreis bei Amazon! (Google Pixel, Smartwatch)</description>
+      <pubDate>Tue, 08 Dec 2026 10:21:05 GMT</pubDate>
+    </item>
     <item>
       <title>Neural Rendering: AMD arbeitet an einem Konter auf Nvidias DLSS 5</title>
       <link>https://www.golem.de/news/neural-rendering-amd-arbeitet-an-einem-konter-auf-nvidias-dlss-5-2612-216121.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kuerzere-bauzeiten-samsung-plant-rechenzentren-auf-dem-wasser-2612-215901.html</guid>
       <description>Günstigere Kühlung, weniger Flächenverbrauch und kürzere Bauzeiten: Samsung Heavy Industries prüft den Bau großer schwimmender Rechenzentren. (Rechenzentrum, Samsung)</description>
       <pubDate>Wed, 02 Dec 2026 12:17:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt</title>
-      <link>https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html</guid>
-      <description>Fritz hat KI auf die Router-Firmware der Fritzbox angesetzt. Die Bearbeitung der Ergebnisse dauert Monate. (Sicherheitslücke, Netzwerk)</description>
-      <pubDate>Wed, 02 Dec 2026 11:46:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
