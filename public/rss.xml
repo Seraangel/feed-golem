@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 06:21:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:46:00 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia-Skandal: Nvidia-Chefjurist widerspricht Huangs vereidigten Aussagen</title>
+      <link>https://www.golem.de/news/nvidia-skandal-nvidia-chefjurist-widerspricht-huangs-vereidigten-aussagen-2612-216107.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nvidia-skandal-nvidia-chefjurist-widerspricht-huangs-vereidigten-aussagen-2612-216107.html</guid>
+      <description>Der Nvidia-Chefjurist Tim Teter widerspricht dem Nvidia-CEO Jensen Huang bei den Themen China-Reisen, Megaspeed und Chiplieferungen. (Nvidia, KI)</description>
+      <pubDate>Tue, 08 Dec 2026 06:43:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: KI-Souveränität bei Modellwahl und Betrieb</title>
       <link>https://www.golem.de/news/anzeige-ki-souveraenitaet-bei-modellwahl-und-betrieb-2612-216105.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-neue-nintendo-switch-2-mit-austauschbarem-akku-zum-90-tage-tiefpreis-2612-215895.html</guid>
       <description>Die neue Nintendo Switch 2 mit leichter austauschbarem Akku ist im Handel angekommen - bei Amazon sogar zum 90-Tage-Tiefpreis. (Nintendo Switch, Nintendo)</description>
       <pubDate>Wed, 02 Dec 2026 09:23:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sicherheitsvorfall bestätigt: Deutschlandticket-App seit Tagen unbrauchbar</title>
-      <link>https://www.golem.de/news/sicherheitsvorfall-bestaetigt-deutschlandticket-app-seit-tagen-unbrauchbar-2612-215898.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsvorfall-bestaetigt-deutschlandticket-app-seit-tagen-unbrauchbar-2612-215898.html</guid>
-      <description>Der Anbieter der Deutschlandticket-App hatte einen Sicherheitsvorfall. Über die Apps zahlreicher Verkehrsverbünde sind keine Ticketkäufe möglich. (Handyticket, Deutsche Bahn)</description>
-      <pubDate>Wed, 02 Dec 2026 09:19:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
