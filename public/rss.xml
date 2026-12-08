@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 09:36:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:51:00 GMT</lastBuildDate>
+    <item>
+      <title>App-Entwicklung: Apple eröffnet erstes Entwicklerzentrum Europas in Berlin</title>
+      <link>https://www.golem.de/news/app-entwicklung-apple-eroeffnet-erstes-entwicklerzentrum-europas-in-berlin-2612-216122.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/app-entwicklung-apple-eroeffnet-erstes-entwicklerzentrum-europas-in-berlin-2612-216122.html</guid>
+      <description>Zentren für App-Entwickler hatte Apple bisher in Asien und Kalifornien. Der erste Standort Europas ist in Berlin. (Apple, Prozessor)</description>
+      <pubDate>Tue, 08 Dec 2026 09:49:03 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: FRITZ!Smart Thermo 302 Thermostat zum Tiefpreis unter 45 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-fritz-smart-thermo-302-thermostat-zum-tiefpreis-unter-45-euro-bei-amazon-2612-216119.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/schadsoftware-fake-2fa-apps-im-microsoft-store-schleusen-backdoors-ein-2612-215914.html</guid>
       <description>Vier Apps im Microsoft Store gaben sich als 2FA- und KI-Tool aus. Dahinter steckten allerdings Backdoors. (Datensicherheit, Virus)</description>
       <pubDate>Wed, 02 Dec 2026 11:33:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cellforce-Werk: SPC Energy investiert 130 Millionen in Natrium-Ionen-Zellen</title>
-      <link>https://www.golem.de/news/cellforce-werk-spc-energy-investiert-130-millionen-in-natrium-ionen-zellen-2612-215911.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cellforce-werk-spc-energy-investiert-130-millionen-in-natrium-ionen-zellen-2612-215911.html</guid>
-      <description>SPC Energy übernimmt das Cellforce-Werk von Porsche. Ab 2028 sollen dort Natrium-Ionen-Zellen entstehen, 139 Arbeitsplätze inklusive. (Wirtschaft, Rechenzentrum)</description>
-      <pubDate>Wed, 02 Dec 2026 11:17:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
