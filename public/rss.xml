@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 08:51:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:01:02 GMT</lastBuildDate>
+    <item>
+      <title>Südkorea: Großer Cloudanbieter über Lücke in Nvidia-Treiber gehackt</title>
+      <link>https://www.golem.de/news/suedkorea-grosser-cloudanbieter-ueber-luecke-in-nvidia-treiber-gehackt-2612-216117.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/suedkorea-grosser-cloudanbieter-ueber-luecke-in-nvidia-treiber-gehackt-2612-216117.html</guid>
+      <description>Ein Cyberangriff trifft NHN Cloud, einen der größten Cloud-Anbieter Südkoreas. Angriffspunkt war nach Unternehmensangaben ein GPU-Treiber von Nvidia. (Sicherheitslücke, Grafikkarten)</description>
+      <pubDate>Tue, 08 Dec 2026 08:59:09 GMT</pubDate>
+    </item>
     <item>
       <title>Hetzner Inference API: Open-Weight-KI-Modelle aus europäischen Rechenzentren</title>
       <link>https://www.golem.de/news/hetzner-inference-api-open-weight-ki-modelle-aus-europaeischen-rechenzentren-2612-216115.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/deepfakes-verbot-von-nacktbildgeneratoren-in-kraft-getreten-2612-215905.html</guid>
       <description>Zum 2. Dezember 2026 gelten in der EU neue Vorgaben für KI-generierte Inhalte. Davon sind sämtliche KI-Modelle betroffen. (KI, Politik)</description>
       <pubDate>Wed, 02 Dec 2026 10:49:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Beliebter Luftbefeuchter mit 30 Stunden Laufzeit zum Tiefstpreis bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-beliebter-luftbefeuchter-mit-30-stunden-laufzeit-zum-tiefstpreis-bei-amazon-2612-215908.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebter-luftbefeuchter-mit-30-stunden-laufzeit-zum-tiefstpreis-bei-amazon-2612-215908.html</guid>
-      <description>Trockene Raumluft ist im Winter ein häufiges Problem. Dreos Luftbefeuchter mit automatischer Feuchtigkeitsregelung schafft Abhilfe. Amazon verkauft ihn wieder zum Tiefstpreis. (Technik/Hardware, Amazon)</description>
-      <pubDate>Wed, 02 Dec 2026 10:41:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
