@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 06:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:31:13 GMT</lastBuildDate>
+    <item>
+      <title>Powerco verfehlt Produktionsziel: Der schwierige Hochlauf der Batteriezellproduktion in Salzgitter</title>
+      <link>https://www.golem.de/news/powerco-verfehlt-produktionsziel-der-schwierige-hochlauf-der-batteriezellproduktion-in-salzgitter-2612-216146.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/powerco-verfehlt-produktionsziel-der-schwierige-hochlauf-der-batteriezellproduktion-in-salzgitter-2612-216146.html</guid>
+      <description>Vor einem Jahr hat Powerco seine Batteriezellfabrik in Salzgitter in Betrieb genommen. Vom geplanten Ausbauziel ist die VW-Tochter weit entfernt. Eine Exklusivmeldung von Friedhelm Greis (Akku, Technologie)</description>
+      <pubDate>Wed, 09 Dec 2026 06:30:07 GMT</pubDate>
+    </item>
     <item>
       <title>Atomkraft: Frankreich peilt bis zu 20 neue Atomreaktoren an</title>
       <link>https://www.golem.de/news/atomkraft-frankreich-peilt-bis-zu-20-neue-atomreaktoren-an-2612-216155.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/raketenabwehr-israel-testet-nachfolger-fuer-arrow-2-2612-215945.html</guid>
       <description>Israel testet erstmals die Abfangrakete Arrow 4. Details fehlen noch, doch auch Deutschland könnte das System im Blick haben. (Rakete, Politik)</description>
       <pubDate>Thu, 03 Dec 2026 06:47:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Post-Quanten-Kryptografie: NSA drängt auf neue Verschlüsselung</title>
-      <link>https://www.golem.de/news/post-quanten-kryptografie-nsa-draengt-auf-neue-verschluesselung-2612-215944.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/post-quanten-kryptografie-nsa-draengt-auf-neue-verschluesselung-2612-215944.html</guid>
-      <description>NSA und CISA drängen, der Umstieg auf Post-Quanten-Kryptografie müsse schneller gehen. Der Grund sind mächtige KI-Modelle. (Post-Quanten-Kryptografie, KI)</description>
-      <pubDate>Thu, 03 Dec 2026 06:35:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
