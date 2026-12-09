@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 12:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:36:01 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Softwareentwicklung: KI-Code ist schnell geschrieben, aber nicht schnell geprüft</title>
+      <link>https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html</guid>
+      <description>Wer beim Programmieren Zeit spart, kann sie bei der Fehlersuche wieder verlieren. Was aktuelle Studien Entwicklern über die Qualität von KI-Code verraten. Eine Analyse von Klaus Manhart (Softwareentwicklung, KI)</description>
+      <pubDate>Wed, 09 Dec 2026 12:30:06 GMT</pubDate>
+    </item>
     <item>
       <title>Sicherheitsupdates für Router: OpenWRT schränkt Security-Support ein</title>
       <link>https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/tool-migration-in-der-realitaet-von-azure-devops-zu-github-enterprise-wenn-der-umzug-zum-umbau-wird-2612-215960.html</guid>
       <description>Repositories sind in Stunden zu Github Enterprise umgezogen. Pipelines, Berechtigungen und Benutzerkonten beschäftigen die Teams aber noch monatelang. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, Server)</description>
       <pubDate>Thu, 03 Dec 2026 12:30:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-Angriffskampagne: Zugangsdaten von über 400 Organisationen gestohlen</title>
-      <link>https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</guid>
-      <description>Ausgenutzt wurde eine seit einem Jahr bekannte React-Sicherheitslücke. Betroffen ist unter anderem die Berliner Charité. (Cybercrime, KI)</description>
-      <pubDate>Thu, 03 Dec 2026 12:18:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
