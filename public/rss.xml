@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 07:56:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:01:07 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Huawei bringt mechanische Blutdruckmessung ans Handgelenk</title>
+      <link>https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216084.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216084.html</guid>
+      <description>Die Huawei Watch D3 kommt mit einem Mikropumpensystem, das eine verlässliche Blutdruckmessung ermöglicht - ganz ohne klassische Oberarmmanschette. (Technik/Hardware, Huawei)</description>
+      <pubDate>Wed, 09 Dec 2026 08:00:06 GMT</pubDate>
+    </item>
     <item>
       <title>KI und Datenschutz: Apple-Chef weist EU Schuld an fehlender Siri AI zu</title>
       <link>https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-wearables-mehr-als-schritte-und-herzfrequenz-2612-215910.html</guid>
       <description>Moderne Sport-Algorithmen können Bewegungen und Belastungen immer präziser auswerten. Was dahintersteckt und warum diese Technologie auch für den Breitensport interessant wird. (Technik/Hardware, Huawei)</description>
       <pubDate>Thu, 03 Dec 2026 08:00:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriff trifft Kalorienzähler: Datenpanne bei Ernährungs-App Yazio</title>
-      <link>https://www.golem.de/news/cyberangriff-trifft-kalorienzaehler-datenpanne-bei-ernaehrungs-app-yazio-2612-215949.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-trifft-kalorienzaehler-datenpanne-bei-ernaehrungs-app-yazio-2612-215949.html</guid>
-      <description>Die millionenfach genutzte Kalorienzähler-App Yazio meldet einen Sicherheitsvorfall. Individuelle Profil- und Fitnessdaten sind abgeflossen. (Datenleck, Cyberwar)</description>
-      <pubDate>Thu, 03 Dec 2026 07:56:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
