@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 06:31:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:46:13 GMT</lastBuildDate>
+    <item>
+      <title>Voxel Series-1: 20.000-Dollar-Roboter soll im Haushalt helfen</title>
+      <link>https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html</guid>
+      <description>Der Haushaltsroboter Voxel Series-1 soll aufräumen, Gegenstände holen und Pflanzen gießen. Der US-Start ist für 2028 geplant. (Roboter, Smart Home)</description>
+      <pubDate>Wed, 09 Dec 2026 06:40:08 GMT</pubDate>
+    </item>
     <item>
       <title>Powerco verfehlt Produktionsziel: Der schwierige Hochlauf der Batteriezellproduktion in Salzgitter</title>
       <link>https://www.golem.de/news/powerco-verfehlt-produktionsziel-der-schwierige-hochlauf-der-batteriezellproduktion-in-salzgitter-2612-216146.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/wasserstofftankstellen-resato-insolvenz-bedroht-wartung-2612-215946.html</guid>
       <description>Die Resato-Insolvenz wirft Fragen zur Wartung von Wasserstofftankstellen und zur Zukunft von H2 im Straßenverkehr auf. (Wasserstoff, Elektroauto)</description>
       <pubDate>Thu, 03 Dec 2026 06:59:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Raketenabwehr: Israel testet Nachfolger für Arrow 2</title>
-      <link>https://www.golem.de/news/raketenabwehr-israel-testet-nachfolger-fuer-arrow-2-2612-215945.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/raketenabwehr-israel-testet-nachfolger-fuer-arrow-2-2612-215945.html</guid>
-      <description>Israel testet erstmals die Abfangrakete Arrow 4. Details fehlen noch, doch auch Deutschland könnte das System im Blick haben. (Rakete, Politik)</description>
-      <pubDate>Thu, 03 Dec 2026 06:47:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
