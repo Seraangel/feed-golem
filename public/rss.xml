@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 09:26:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:36:13 GMT</lastBuildDate>
+    <item>
+      <title>NemesIIS: Kritische .Net-Lücke gefährdet Millionen von Windows-Systemen</title>
+      <link>https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html</guid>
+      <description>Über .Net-Anwendungen und IIS-Webserver lässt sich Schadcode auf Windows-Systeme schleusen. Erste Attacken laufen bereits. Die Angriffsfläche ist riesig. (Sicherheitslücke, Microsoft)</description>
+      <pubDate>Wed, 09 Dec 2026 09:33:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Fritz!Repeater 3000 AX mit Wi-Fi 6 und weitere Modelle jetzt reduziert bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-fritz-repeater-3000-ax-mit-wi-fi-6-und-weitere-modelle-jetzt-reduziert-bei-amazon-2612-216170.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/falls-terafab-nicht-fertig-wird-tesla-spricht-mit-intel-ueber-chipfertigung-2612-215955.html</guid>
       <description>In Teslas Terafab soll Intels 14A-Fertigung eingesetzt werden, die bislang noch nicht ausgereift ist. (Tesla, Intel)</description>
       <pubDate>Thu, 03 Dec 2026 09:26:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anhörung: Nvidia-Chefjustiziar lässt Jensen Huang auflaufen</title>
-      <link>https://www.golem.de/news/anhoerung-nvidia-hatte-offenbar-keinen-klaren-verantwortlichen-fuer-exportkontrollen-2612-215956.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anhoerung-nvidia-hatte-offenbar-keinen-klaren-verantwortlichen-fuer-exportkontrollen-2612-215956.html</guid>
-      <description>Jensen Huang verweist auf den Chefjustiziar als Exportverantwortlichen, der streitet das ab - und Alice Huang soll um einen Job gebeten haben. (Nvidia, KI)</description>
-      <pubDate>Thu, 03 Dec 2026 09:18:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
