@@ -11,9 +11,16 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 11:56:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:11:14 GMT</lastBuildDate>
     <item>
-      <title>WIzards of the Coast: Magic the Gathering bekommt Star-Wars-Karten</title>
+      <title>Sicherheitsupdates für Router: OpenWRT schränkt Security-Support ein</title>
+      <link>https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html</guid>
+      <description>Bei Routern mit OpenWRT bleibt nur noch wenig Zeit für den Wechsel auf neue Releases. Der Support für ältere Versionen soll künftig immer sofort enden. (OpenWRT, Firmware)</description>
+      <pubDate>Wed, 09 Dec 2026 12:08:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wizards of the Coast: Magic the Gathering bekommt Star-Wars-Karten</title>
       <link>https://www.golem.de/news/wizards-of-the-coast-magic-the-gathering-bekommt-star-wars-karten-2612-216180.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/wizards-of-the-coast-magic-the-gathering-bekommt-star-wars-karten-2612-216180.html</guid>
       <description>Erst Star Trek, nun Star Wars: Magic the Gathering ist schnell dabei, wenn es um Lizenzen mit populären Marken geht. (Star Wars, Disney)</description>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html</guid>
       <description>Ausgenutzt wurde eine seit einem Jahr bekannte React-Sicherheitslücke. Betroffen ist unter anderem die Berliner Charité. (Cybercrime, KI)</description>
       <pubDate>Thu, 03 Dec 2026 12:18:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Greenpeace-Studie: Temporärer Stopp für jedes zweite Rechenzentrum gefordert</title>
-      <link>https://www.golem.de/news/greenpeace-studie-temporaerer-stopp-fuer-jedes-zweite-rechenzentrum-gefordert-2612-215966.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/greenpeace-studie-temporaerer-stopp-fuer-jedes-zweite-rechenzentrum-gefordert-2612-215966.html</guid>
-      <description>Die Umweltschutzorganisation Greenpeace hat sich die Auswirkungen von großen Rechenzentren angeschaut. Sechs Projekte seien "untragbar". (Rechenzentrum, Wirtschaft)</description>
-      <pubDate>Thu, 03 Dec 2026 11:29:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
