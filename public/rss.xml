@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 10:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:01:05 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia-Krise: Mitgehuangen, mitgefangen</title>
+      <link>https://www.golem.de/news/nvidia-krise-mitgehuangen-mitgefangen-2612-216138.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nvidia-krise-mitgehuangen-mitgefangen-2612-216138.html</guid>
+      <description>Der Kursanstieg nach Jensen Huangs Rückkehr ist weitgehend verpufft. Statt Nvidias Krise zu beenden, hat Donald Trump sie bis ins Weiße Haus getragen. Ein IMHO von Tobias Költzsch (Jensen Huang, Nvidia)</description>
+      <pubDate>Wed, 09 Dec 2026 11:00:10 GMT</pubDate>
+    </item>
     <item>
       <title>Deutscher Entwicklerpreis: Anno 117 ist das beste deutsche Spiel 2026</title>
       <link>https://www.golem.de/news/deutscher-entwicklerpreis-anno-117-ist-das-beste-deutsche-spiel-2026-2612-216163.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-nur-vorgeschoben-entwicklerausbildung-wegen-schlechter-jobaussichten-gestoppt-2612-215964.html</guid>
       <description>Der Zoho-Gründer bezeichnet den Ausbildungsstopp für Softwareentwickler als Anpassung an eine neue Realität. (Unternehmen, Softwareentwicklung)</description>
       <pubDate>Thu, 03 Dec 2026 10:51:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI: US-Bürger schlagen Iran Datencenter für Angriffe vor</title>
-      <link>https://www.golem.de/news/ki-amerikaner-schlagen-iran-datencenter-fuer-angriffe-vor-2612-215963.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-amerikaner-schlagen-iran-datencenter-fuer-angriffe-vor-2612-215963.html</guid>
-      <description>Der iranische Geheimdienstchef droht mit dem Angriff auf US-Datenzentren. Die Reaktion vieler Amerikaner zeigt, wie verhasst diese sind. (Rechenzentrum, KI)</description>
-      <pubDate>Thu, 03 Dec 2026 10:39:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
