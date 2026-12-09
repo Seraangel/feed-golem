@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 12:36:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:46:13 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Raclette oder Fondue? Mit diesem Kombigerät geht beides!</title>
+      <link>https://www.golem.de/news/anzeige-raclette-oder-fondue-mit-diesem-kombigeraet-geht-beides-2612-216183.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-raclette-oder-fondue-mit-diesem-kombigeraet-geht-beides-2612-216183.html</guid>
+      <description>Raclette und Fondue gelten als Klassiker für die Feiertage. Ein Kombigerät erspart die Entscheidung und bereitet beides gleichzeitig zu. (Technik/Hardware)</description>
+      <pubDate>Wed, 09 Dec 2026 12:38:04 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Softwareentwicklung: KI-Code ist schnell geschrieben, aber nicht schnell geprüft</title>
       <link>https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/13-000-tonnen-fracht-elektro-frachtschiff-nutzt-akku-segel-und-panels-2612-215971.html</guid>
       <description>Ein noch mit Dieselaggregat ausgestattetes Transportschiff wird zum derzeit größten Elektroschiff umgerüstet. Sein Einsatzgebiet macht das möglich. (Elektromobilität, Verkehr)</description>
       <pubDate>Thu, 03 Dec 2026 12:32:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Tool-Migration in der Realität: Von Azure Devops zu Github Enterprise - wenn der Umzug zum Umbau wird</title>
-      <link>https://www.golem.de/news/tool-migration-in-der-realitaet-von-azure-devops-zu-github-enterprise-wenn-der-umzug-zum-umbau-wird-2612-215960.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/tool-migration-in-der-realitaet-von-azure-devops-zu-github-enterprise-wenn-der-umzug-zum-umbau-wird-2612-215960.html</guid>
-      <description>Repositories sind in Stunden zu Github Enterprise umgezogen. Pipelines, Berechtigungen und Benutzerkonten beschäftigen die Teams aber noch monatelang. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, Server)</description>
-      <pubDate>Thu, 03 Dec 2026 12:30:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
