@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 11:31:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:36:12 GMT</lastBuildDate>
+    <item>
+      <title>Webbrowser: 273 Sicherheitslücken in Google Chrome entdeckt</title>
+      <link>https://www.golem.de/news/webbrowser-273-sicherheitsluecken-in-google-chrome-entdeckt-2612-216177.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/webbrowser-273-sicherheitsluecken-in-google-chrome-entdeckt-2612-216177.html</guid>
+      <description>Google hat ein wichtiges Chrome-Update veröffentlicht. Es schließt zahlreiche Sicherheitslücken in wichtigen Komponenten des Webbrowsers. (Sicherheitslücke, Google)</description>
+      <pubDate>Wed, 09 Dec 2026 11:34:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Amazon-Bestseller: Sonoff Zigbee Dongle Max mit PoE für Home Assistant für nur noch 33 Euro</title>
+      <link>https://www.golem.de/news/anzeige-amazon-bestseller-sonoff-zigbee-dongle-max-mit-poe-fuer-home-assistant-fuer-nur-noch-33-euro-2612-216178.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-amazon-bestseller-sonoff-zigbee-dongle-max-mit-poe-fuer-home-assistant-fuer-nur-noch-33-euro-2612-216178.html</guid>
+      <description>Der Sonoff Dongle Max funkt Zigbee und Thread, hängt per PoE, WLAN oder USB am Netz und ist als Bestseller befristet günstiger zu haben. (Technik/Hardware, Smart Home)</description>
+      <pubDate>Wed, 09 Dec 2026 11:32:10 GMT</pubDate>
+    </item>
     <item>
       <title>Megaspeed-Affäre: Nvidia-Aktionär klagt wegen Wiedereinsetzung von Jensen Huang</title>
       <link>https://www.golem.de/news/megaspeed-affaere-nvidia-aktionaer-klagt-wegen-wiedereinsetzung-von-jensen-huang-2612-216175.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-notebook-powerbank-mit-130-watt-und-20-000-mah-zum-amazon-tiefstpreis-2612-215967.html</guid>
       <description>Amazon verkauft eine Ugreen-Powerbank zum Angebotspreis. Die Notebook-Powerbank hat drei Anschlüsse und lädt Notebook-, Smartphone- und Tablet-Akku zügig. (PC &amp; Notebooks, Amazon)</description>
       <pubDate>Thu, 03 Dec 2026 11:22:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dunkelflaute: Preissprung bei Strom erwartet</title>
-      <link>https://www.golem.de/news/dunkelflaute-preissprung-bei-strom-erwartet-2612-215965.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/dunkelflaute-preissprung-bei-strom-erwartet-2612-215965.html</guid>
-      <description>Strom wird am Donnerstag und Freitag mit bis zu 1.000 Euro je Megawattstunde gehandelt. Wenig Wind und sehr viel Gas machen sich bemerkbar. (Windkraft, Solarenergie)</description>
-      <pubDate>Thu, 03 Dec 2026 11:16:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Omnibook Ultra 16 im Test: Am Nvidia-Chip liegt es nicht, dass wir lieber zum Macbook greifen</title>
-      <link>https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/omnibook-ultra-16-im-test-am-nvidia-chip-liegt-es-nicht-dass-wir-lieber-zum-macbook-greifen-2612-215923.html</guid>
-      <description>Nvidias neuer ARM-Chip hat viel Potenzial. Doch HP verspielt einen Teil davon mit Schwächen bei der Hardware und unnötiger Bloatware. Ein Test von Oliver Nickel (HP, Notebook)</description>
-      <pubDate>Thu, 03 Dec 2026 11:00:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
