@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 10:16:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:26:07 GMT</lastBuildDate>
+    <item>
+      <title>Suspend to RAM: Neuer Stand-by-Modus schaltet Raspberry Pi 5 schneller ein</title>
+      <link>https://www.golem.de/news/suspend-to-ram-neuer-stand-by-modus-schaltet-raspberry-pi-5-schneller-ein-2612-216171.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/suspend-to-ram-neuer-stand-by-modus-schaltet-raspberry-pi-5-schneller-ein-2612-216171.html</guid>
+      <description>Der Modus Suspend to RAM soll zudem recht wenig Energie benötigen und kann bereits beim Raspberry Pi 5 ausprobiert werden. (Raspberry Pi, DIY - Do it yourself)</description>
+      <pubDate>Wed, 09 Dec 2026 10:22:02 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Konferenzlautsprecher mit sechs Mikrofonen zum Sparpreis bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-konferenzlautsprecher-mit-sechs-mikrofonen-zum-sparpreis-bei-amazon-2612-216173.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-govee-tv-hintergrundbeleuchtung-zum-amazon-tiefpreis-unter-54-euro-2612-215961.html</guid>
       <description>Das Govee TV-Backlight 3 Lite liest per Kamera die Bildfarben aus, verlängert sie an die Wand und ist gerade deutlich reduziert. (Technik/Hardware, Smart Home)</description>
       <pubDate>Thu, 03 Dec 2026 10:18:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nach Rekord-Hack: Binance schickt 23.444 Bitcoin-Transaktionen an Krypto-Hacker</title>
-      <link>https://www.golem.de/news/nach-rekord-hack-binance-schickt-23-444-bitcoin-transaktionen-an-krypto-hacker-2612-215959.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nach-rekord-hack-binance-schickt-23-444-bitcoin-transaktionen-an-krypto-hacker-2612-215959.html</guid>
-      <description>Bei dem Rekord-Hack auf Binance erbeutete Kryptowerte sollen eingefroren werden. Die Zustellung des Gerichtsbeschlusses lief etwas skurril ab. (Cybercrime, Cyberwar)</description>
-      <pubDate>Thu, 03 Dec 2026 10:13:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
