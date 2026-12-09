@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 06:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:50:58 GMT</lastBuildDate>
+    <item>
+      <title>KI und Verschlüsselung: Anthropic zieht bei Claude die Krypto-Bremse</title>
+      <link>https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html</guid>
+      <description>Anthropic begrenzt Claude bei Kryptografie, um Missbrauch zu erschweren. Defensive Sicherheitsarbeit soll weiter möglich bleiben. (Anthropic, KI)</description>
+      <pubDate>Wed, 09 Dec 2026 06:47:09 GMT</pubDate>
+    </item>
     <item>
       <title>Voxel Series-1: 20.000-Dollar-Roboter soll im Haushalt helfen</title>
       <link>https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/pentagon-china-soll-eine-waffe-im-erdorbit-getestet-haben-2612-215947.html</guid>
       <description>China hat laut Pentagon eine Waffe im All getestet. Das System soll andere Satelliten angreifen können. (China, Politik)</description>
       <pubDate>Thu, 03 Dec 2026 07:32:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wasserstofftankstellen: Resato-Insolvenz bedroht Wartung</title>
-      <link>https://www.golem.de/news/wasserstofftankstellen-resato-insolvenz-bedroht-wartung-2612-215946.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/wasserstofftankstellen-resato-insolvenz-bedroht-wartung-2612-215946.html</guid>
-      <description>Die Resato-Insolvenz wirft Fragen zur Wartung von Wasserstofftankstellen und zur Zukunft von H2 im Straßenverkehr auf. (Wasserstoff, Elektroauto)</description>
-      <pubDate>Thu, 03 Dec 2026 06:59:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
