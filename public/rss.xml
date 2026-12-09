@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 08:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:36:01 GMT</lastBuildDate>
+    <item>
+      <title>Chatkontrolle: EU-Verhandlungen zur Chatkontrolle scheitern erneut</title>
+      <link>https://www.golem.de/news/chatkontrolle-eu-verhandlungen-zur-chatkontrolle-scheitern-erneut-2612-216161.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/chatkontrolle-eu-verhandlungen-zur-chatkontrolle-scheitern-erneut-2612-216161.html</guid>
+      <description>Die siebte Verhandlungsrunde hat am 8. Dezember ohne Ergebnis geendet. Parlament und Rat streiten weiterhin über das Scannen privater Chats. (Überwachung, Instant Messenger)</description>
+      <pubDate>Wed, 09 Dec 2026 08:33:02 GMT</pubDate>
+    </item>
     <item>
       <title>Windows, Office, Exchange: Microsoft schließt mehr als 1.300 Sicherheitslücken</title>
       <link>https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-slop-linkedin-wird-die-ki-texte-nicht-los-2612-215950.html</guid>
       <description>Laut GPTZero sind rund 40 Prozent der Linkedin-Posts reine KI-Texte. Die Plattform meldet trotzdem Fortschritte. (Linkedin, Software)</description>
       <pubDate>Thu, 03 Dec 2026 08:20:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rack &amp; Stack 2027: Das Programm füllt sich, jetzt noch Early-Bird-Tickets sichern</title>
-      <link>https://www.golem.de/news/rack-stack-2027-das-programm-fuellt-sich-jetzt-noch-early-bird-tickets-sichern-2612-215924.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rack-stack-2027-das-programm-fuellt-sich-jetzt-noch-early-bird-tickets-sichern-2612-215924.html</guid>
-      <description>Die Golem-Konferenz zur digitalen Souveränität bietet zwei Tage voller technischer Einblicke und konkreter Lösungsansätze. (Souveränität, In eigener Sache)</description>
-      <pubDate>Thu, 03 Dec 2026 08:05:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
