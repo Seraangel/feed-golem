@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 09:36:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:51:01 GMT</lastBuildDate>
+    <item>
+      <title>Satya Nadella: Nicht die stärkste KI zählt, sondern ihr wirtschaftlicher Nutzen</title>
+      <link>https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html</guid>
+      <description>Microsoft-Chef Satya Nadella fordert Unternehmen auf, KI-Systeme stärker mit Hinblick auf Kosten und nachweisbaren Ergebnissen auszuwählen. (KI, Microsoft)</description>
+      <pubDate>Wed, 09 Dec 2026 09:49:11 GMT</pubDate>
+    </item>
     <item>
       <title>NemesIIS: Kritische .Net-Lücke gefährdet Millionen von Windows-Systemen</title>
       <link>https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html</guid>
       <description>Eine spezielle Linux-Variante des Tools läuft zusammen mit Fortnite und ohne direkten Kernel-Level-Treiber. (Steam, Betriebssysteme)</description>
       <pubDate>Thu, 03 Dec 2026 09:45:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Falls Terafab nicht fertig wird: Tesla spricht mit Intel über Chipfertigung</title>
-      <link>https://www.golem.de/news/falls-terafab-nicht-fertig-wird-tesla-spricht-mit-intel-ueber-chipfertigung-2612-215955.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/falls-terafab-nicht-fertig-wird-tesla-spricht-mit-intel-ueber-chipfertigung-2612-215955.html</guid>
-      <description>In Teslas Terafab soll Intels 14A-Fertigung eingesetzt werden, die bislang noch nicht ausgereift ist. (Tesla, Intel)</description>
-      <pubDate>Thu, 03 Dec 2026 09:26:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
