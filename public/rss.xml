@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 06:50:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:01:00 GMT</lastBuildDate>
+    <item>
+      <title>Ransomware: Hacker fordern von Nestlé 80 Millionen Dollar Lösegeld</title>
+      <link>https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html</guid>
+      <description>Eine Ransomware-Gruppe fordert 80 Millionen US-Dollar von Nestlé. Erste Proben deuten auf interne Konten und Zahlungsprotokolle hin. (Ransomware, Microsoft)</description>
+      <pubDate>Wed, 09 Dec 2026 06:59:09 GMT</pubDate>
+    </item>
     <item>
       <title>KI und Verschlüsselung: Anthropic zieht bei Claude die Krypto-Bremse</title>
       <link>https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/waipu-tv-gratis-dazu-ein-jahr-netflix-ohne-werbung-buchen-und-ueber-50-euro-sparen-2612-215948.html</guid>
       <description>Über GMX lässt sich Netflix ohne Werbung für ein Jahr mit einem Preisnachlass von 51 Euro buchen. Waipu TV gibt es gratis dazu. (Netflix, Streaming)</description>
       <pubDate>Thu, 03 Dec 2026 07:49:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pentagon: China soll eine Waffe im Erdorbit getestet haben</title>
-      <link>https://www.golem.de/news/pentagon-china-soll-eine-waffe-im-erdorbit-getestet-haben-2612-215947.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/pentagon-china-soll-eine-waffe-im-erdorbit-getestet-haben-2612-215947.html</guid>
-      <description>China hat laut Pentagon eine Waffe im All getestet. Das System soll andere Satelliten angreifen können. (China, Politik)</description>
-      <pubDate>Thu, 03 Dec 2026 07:32:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
