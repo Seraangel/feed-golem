@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 07:46:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:59 GMT</lastBuildDate>
+    <item>
+      <title>Microsoft 365: Klassisches Outlook entgeht Zwangsumstieg 2027</title>
+      <link>https://www.golem.de/news/microsoft-365-klassisches-outlook-entgeht-zwangsumstieg-2027-2612-216205.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/microsoft-365-klassisches-outlook-entgeht-zwangsumstieg-2027-2612-216205.html</guid>
+      <description>Microsoft stellt Firmen ab März 2027 nicht automatisch auf das neue Outlook um. Den Zeitpunkt bestimmen die IT-Abteilungen selbst. (Outlook, Microsoft)</description>
+      <pubDate>Thu, 10 Dec 2026 07:59:07 GMT</pubDate>
+    </item>
     <item>
       <title>Bargeld bleibt erhalten: Händler müssen digitalen Euro als digitales Zahlungsmittel akzeptieren</title>
       <link>https://www.golem.de/news/bargeld-bleibt-erhalten-haendler-muessen-digitalen-euro-als-digitales-zahlungsmittel-akzeptieren-2612-216204.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html</guid>
       <description>Kerosin lässt sich aus Wasserstoff und CO2 herstellen. Anlagen dafür sollen mit Finanzierungshilfen aus Deutschland, Luxemburg und Österreich entstehen. (Luftfahrt, Politik)</description>
       <pubDate>Fri, 04 Dec 2026 07:20:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Internet der Dinge: Vodafone testet reduziertes 5G Redcap für intelligente Stromzähler</title>
-      <link>https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html</guid>
-      <description>Gemeinsam mit Smart-Meter-Herstellern erprobt Vodafone die stromsparende 5G-Variante Redcap. Doch für den Einsatz tief in Zählerkästen und Kellern gibt es physikalische Nachteile. (Vodafone, Mobilfunk)</description>
-      <pubDate>Fri, 04 Dec 2026 07:00:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
