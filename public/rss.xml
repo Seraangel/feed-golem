@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 12:11:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:16:00 GMT</lastBuildDate>
+    <item>
+      <title>Hashicorp: IBM-Tochter nimmt nach Cyberangriff ganze Cloudumgebung offline</title>
+      <link>https://www.golem.de/news/hashicorp-ibm-tochter-nimmt-nach-cyberangriff-ganze-cloudumgebung-offline-2612-216231.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hashicorp-ibm-tochter-nimmt-nach-cyberangriff-ganze-cloudumgebung-offline-2612-216231.html</guid>
+      <description>Hashicorp hat einen Cyberangriff auf seine HPC-Terraform-Umgebung festgestellt. Das Unternehmen hat sie vorerst vom Netz genommen. (Cloud-Dienste, IBM)</description>
+      <pubDate>Thu, 10 Dec 2026 12:13:03 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Govee LED-Tischlampe mit Matter und App wieder zum Amazon-Tiefpreis für 42 Euro</title>
       <link>https://www.golem.de/news/anzeige-govee-led-tischlampe-mit-matter-und-app-wieder-zum-amazon-tiefpreis-fuer-42-euro-2612-216230.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html</guid>
       <description>Fällt die Bank aus, kann laut dem britischen KI-Minister ein Zweitkonto helfen. Die Regierung rät hingegen zu Bargeld. (Onlinebanking, Cyberwar)</description>
       <pubDate>Fri, 04 Dec 2026 14:27:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Westwoods Retro-Strategiespiel: Fanprojekt macht Dune 2000 dreidimensional</title>
-      <link>https://www.golem.de/news/westwoods-retro-strategiespiel-fanprojekt-macht-dune-2000-dreidimensional-2612-216022.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/westwoods-retro-strategiespiel-fanprojekt-macht-dune-2000-dreidimensional-2612-216022.html</guid>
-      <description>In OpenD2K können Fans des Westwood-Klassikers auch miteinander im Koop die Wüste von Arrakis unsicher machen. (Dune, Spiele)</description>
-      <pubDate>Fri, 04 Dec 2026 14:05:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
