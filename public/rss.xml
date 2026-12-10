@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 16:56:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:26:17 GMT</lastBuildDate>
+    <item>
+      <title>KI-Infrastruktur: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien</title>
+      <link>https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html</guid>
+      <description>Ein Münchner Unternehmen treibt ein KI-Megaprojekt auf dem Balkan voran. Hinter dem 25-Milliarden-Euro-Vorhaben steht der Neuling Brinell Compute. (Rechenzentrum, Telekommunikation)</description>
+      <pubDate>Thu, 10 Dec 2026 17:25:03 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Lenovo-Tablet mit Tastastur und Stift reduziert bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-lenovo-tablet-mit-tastastur-und-stift-reduziert-bei-amazon-2612-216243.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html</guid>
       <description>2.000 W, Thermostat und automatische Temperaturregelung: Dreos Solaris Slim H3 ist bei Amazon für unter 64 Euro erhältlich. (Technik/Hardware, Amazon)</description>
       <pubDate>Fri, 04 Dec 2026 18:05:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren</title>
-      <link>https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html</guid>
-      <description>Microsoft 365 Copilot stellt IT-Administratoren vor neue technische und sicherheitsbezogene Aufgaben. Ein Online-Workshop vermittelt Grundlagen für den produktiven Betrieb. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Fri, 04 Dec 2026 17:45:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
