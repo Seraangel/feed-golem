@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 12:16:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:36:14 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Smart Home: Mit einem Go-Programm die Belegung im Waschsalon prüfen</title>
+      <link>https://www.golem.de/news/smart-home-mit-einem-go-programm-die-belegung-im-waschsalon-pruefen-2612-216221.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/smart-home-mit-einem-go-programm-die-belegung-im-waschsalon-pruefen-2612-216221.html</guid>
+      <description>Bevor er Wäsche wäscht, prüft unser Autor die Aktivität im Waschsalon anhand eines Go-Programms, das einen Tapo-Bewegungsmelder abfragt. Eine Anleitung von Michael Schilli (Smart Home, Python)</description>
+      <pubDate>Thu, 10 Dec 2026 12:30:02 GMT</pubDate>
+    </item>
     <item>
       <title>Hashicorp: IBM-Tochter nimmt nach Cyberangriff ganze Cloudumgebung offline</title>
       <link>https://www.golem.de/news/hashicorp-ibm-tochter-nimmt-nach-cyberangriff-ganze-cloudumgebung-offline-2612-216231.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-outdoor-smartphone-von-blackview-mit-riesigem-speicher-fuer-unter-200-euro-bei-amazon-2612-216035.html</guid>
       <description>Besondere Pläne erfordern besonderes Equipment: Für Outdoor-Abenteuer bietet Blackview ein spezielles Smartphone mit langer Akkulaufzeit. (Technik/Hardware, Smartphone)</description>
       <pubDate>Fri, 04 Dec 2026 14:27:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriffe: Britischer KI-Minister schlägt Zweitkonto vor</title>
-      <link>https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html</guid>
-      <description>Fällt die Bank aus, kann laut dem britischen KI-Minister ein Zweitkonto helfen. Die Regierung rät hingegen zu Bargeld. (Onlinebanking, Cyberwar)</description>
-      <pubDate>Fri, 04 Dec 2026 14:27:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
