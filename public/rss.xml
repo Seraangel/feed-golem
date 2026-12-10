@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 06:11:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:21:01 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Lokales KI-Labor für Cybersecurity aufbauen</title>
+      <link>https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html</guid>
+      <description>Ein lokales KI-Labor für Cybersecurity braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Thu, 10 Dec 2026 06:15:04 GMT</pubDate>
+    </item>
     <item>
       <title>Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen US-Dollar</title>
       <link>https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html</guid>
       <description>Nach den geplanten EU-Regeln wären derzeit über 70 Prozent der verkauften E-Autos und Plug-in-Hybride nicht förderfähig. (Elektroauto, Politik)</description>
       <pubDate>Thu, 03 Dec 2026 17:12:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Electronic Arts: Iron Man hebt in Chicago für Einzelspieler ab</title>
-      <link>https://www.golem.de/news/electronic-arts-iron-man-hebt-2027-in-chicago-fuer-einzelspieler-ab-2612-215992.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/electronic-arts-iron-man-hebt-2027-in-chicago-fuer-einzelspieler-ab-2612-215992.html</guid>
-      <description>Im Kampf wechselt der Marvel-Superheld zwischen Schwebeflug, schnellen Ausweichmanövern und Nahkampf. (Marvel, Electronic Arts)</description>
-      <pubDate>Thu, 03 Dec 2026 16:37:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
