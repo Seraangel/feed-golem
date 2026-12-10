@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 10:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:16:16 GMT</lastBuildDate>
+    <item>
+      <title>Mimic Robotics: Black Forest Labs schielt auf Roboter</title>
+      <link>https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html</guid>
+      <description>Das Freiburger KI-Unternehmen Black Forest Labs soll über den Kauf von Mimic Robotics verhandeln und den Einstieg in die Robotik planen. (KI, Roboter)</description>
+      <pubDate>Thu, 10 Dec 2026 10:11:06 GMT</pubDate>
+    </item>
     <item>
       <title>Google Minis: KI-Helfer bekommen eigene E-Mail-Adressen</title>
       <link>https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html</link>
@@ -69,7 +76,7 @@
       <pubDate>Thu, 10 Dec 2026 08:14:08 GMT</pubDate>
     </item>
     <item>
-      <title>Sicherheitslücke: 35.000 Exchange-Server anfällig für laufende Attacken</title>
+      <title>Deutschland auf Platz 2: 35.000 Exchange-Server sind angreifbar</title>
       <link>https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html</guid>
       <description>Cyberkriminelle dringen über eine kritische Exchange-Lücke in fremde E-Mail-Postfächer ein. Auch in Deutschland sind viele Server noch ungeschützt. (Sicherheitslücke, Microsoft)</description>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/behoerden-koennten-das-verhindern-elon-musk-rechnet-fuer-2027-mit-weltweit-autonom-fahrenden-teslas-2612-216011.html</guid>
       <description>Mit seinen Prognosen lag Elon Musk schon öfter daneben. Diesmal hängt es nicht allein an Tesla. (Tesla, Elektroauto)</description>
       <pubDate>Fri, 04 Dec 2026 10:08:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Über IPv6: 21 Jahre alte Linux-Lücke erlaubt Umgehung von Firewall-Regeln</title>
-      <link>https://www.golem.de/news/ueber-ipv6-21-jahre-alte-linux-luecke-erlaubt-umgehung-von-firewall-regeln-2612-216013.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ueber-ipv6-21-jahre-alte-linux-luecke-erlaubt-umgehung-von-firewall-regeln-2612-216013.html</guid>
-      <description>In der Netfilter-Komponente des Linux-Kernels klafft seit 2006 ein gefährlicher Bug. Speziell gestaltete IPv6-Pakete können damit Firewalls überlisten. (Sicherheitslücke, Ubuntu)</description>
-      <pubDate>Fri, 04 Dec 2026 09:53:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
