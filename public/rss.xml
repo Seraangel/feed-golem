@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 06:21:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:26:00 GMT</lastBuildDate>
+    <item>
+      <title>Vantage Data Centers: Aus für Milliarden-Rechenzentrum in Groß-Gerau</title>
+      <link>https://www.golem.de/news/vantage-data-centers-aus-fuer-milliarden-rechenzentrum-in-gross-gerau-2612-216201.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/vantage-data-centers-aus-fuer-milliarden-rechenzentrum-in-gross-gerau-2612-216201.html</guid>
+      <description>Vantage zieht das 2,5-Milliarden-Euro-Projekt zurück. Auch Zugeständnisse bei Bauhöhe, Steuereinnahmen und Klimaschutz nutzten nichts. (Rechenzentrum, GreenIT)</description>
+      <pubDate>Thu, 10 Dec 2026 06:23:02 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Lokales KI-Labor für Cybersecurity aufbauen</title>
       <link>https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-reverse-engineering-mit-ki-software-ohne-coding-nachbauen-2612-215885.html</guid>
       <description>Reverse Engineering mit KI ermöglicht den Nachbau von Softwarefunktionen ohne Programmierkenntnisse. Ein Workshop vermittelt die Methode anhand praktischer Beispiele. (Golem Karrierewelt, Programmiersprachen)</description>
       <pubDate>Thu, 03 Dec 2026 17:45:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>EU-Förderung: Selbst in Europa gebaute E-Autos sind nicht europäisch genug</title>
-      <link>https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html</guid>
-      <description>Nach den geplanten EU-Regeln wären derzeit über 70 Prozent der verkauften E-Autos und Plug-in-Hybride nicht förderfähig. (Elektroauto, Politik)</description>
-      <pubDate>Thu, 03 Dec 2026 17:12:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
