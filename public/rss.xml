@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 17:31:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:56:05 GMT</lastBuildDate>
+    <item>
+      <title>EU-Notifizierungsverfahren: Telekom kritisiert unbegründete Sicherheitseinstufung von Mobilfunk-Antennen</title>
+      <link>https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html</guid>
+      <description>Erstmals sind Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur öffentlich geworden. (Telekom, Huawei)</description>
+      <pubDate>Thu, 10 Dec 2026 17:52:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Mit KI bestehende Software ohne Programmierung nachbauen</title>
+      <link>https://www.golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html</guid>
+      <description>Reverse Engineering mit KI ermöglicht den Nachbau von Software ohne Programmierkenntnisse. Ein Online-Workshop vermittelt die Methode anhand praktischer Übungen. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Thu, 10 Dec 2026 17:50:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Needit Drive One Pro Verkehrsassistent jetzt für unter 60 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-needit-drive-one-pro-verkehrsassistent-jetzt-fuer-unter-60-euro-bei-amazon-2612-216242.html</link>
@@ -20,7 +34,7 @@
       <pubDate>Thu, 10 Dec 2026 17:30:03 GMT</pubDate>
     </item>
     <item>
-      <title>KI-Infrastruktur: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien</title>
+      <title>25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien</title>
       <link>https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html</guid>
       <description>Ein Münchner Unternehmen treibt ein KI-Megaprojekt auf dem Balkan voran. Hinter dem 25-Milliarden-Euro-Vorhaben steht der Neuling Brinell Compute. (Rechenzentrum, Telekommunikation)</description>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html</guid>
       <description>Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms (Kubernetes, API)</description>
       <pubDate>Sat, 05 Dec 2026 09:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe</title>
-      <link>https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html</guid>
-      <description>Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. (Militär, Fallout)</description>
-      <pubDate>Sat, 05 Dec 2026 06:31:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Zu dunkel, zu pixelig, zu unbequem: Technik zum Abgewöhnen</title>
-      <link>https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html</guid>
-      <description>Sechs Batterien für vier Stunden Zocken, eine Maus, die zum Laden auf den Rücken muss: acht technische Zumutungen. Von Andrea Maurer (Technik/Hardware, Blu-ray)</description>
-      <pubDate>Sat, 05 Dec 2026 06:30:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
