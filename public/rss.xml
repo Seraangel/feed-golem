@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 11:16:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:21:02 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Action Cam mit Leica-Objektiv und 8K zum Tiefpreis bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-action-cam-mit-leica-objektiv-und-8k-zum-tiefpreis-bei-amazon-2612-216224.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-action-cam-mit-leica-objektiv-und-8k-zum-tiefpreis-bei-amazon-2612-216224.html</guid>
+      <description>Die Action Cam Insta360 Ace Pro 2 mit Leica-Objektiv, 8K-Sensor und zwei KI-Chips für spektakuläre Aufnahmen ist bei Amazon reduziert. (Insta360, Leica)</description>
+      <pubDate>Thu, 10 Dec 2026 11:17:06 GMT</pubDate>
+    </item>
     <item>
       <title>Finanzierungsprobleme: Nscale muss Rechenzentrumsbau für Anthropic pausieren</title>
       <link>https://www.golem.de/news/finanzierungsprobleme-nscale-muss-rechenzentrumsbau-fuer-anthropic-pausieren-2612-216220.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html</guid>
       <description>Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz (Linux, POSIX)</description>
       <pubDate>Fri, 04 Dec 2026 12:30:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>225.000 Personen betroffen: Riesiger Patientendatenklau in Bayern</title>
-      <link>https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html</guid>
-      <description>Ein Cyberangriff auf das Münchener Sonnen-Gesundheitszentrum betrifft fast eine Viertelmillion Menschen. Medizinische Unterlagen sind abgeflossen. (Datenleck, Cyberwar)</description>
-      <pubDate>Fri, 04 Dec 2026 11:20:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
