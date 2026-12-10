@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 10:41:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:51:02 GMT</lastBuildDate>
+    <item>
+      <title>Angriffe auf NemesIIS: Tausende Windows-Server innerhalb von Stunden gekapert</title>
+      <link>https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html</guid>
+      <description>NemesIIS wird zum Security-Desaster: Einem Forscher zufolge werden online erreichbare Windows-Systeme mit IIS-Webserver gerade "regelrecht bombardiert". Eine Analyse von Marc Stöckel (Sicherheitslücke, Microsoft)</description>
+      <pubDate>Thu, 10 Dec 2026 10:49:08 GMT</pubDate>
+    </item>
     <item>
       <title>Projekt Nyx: Anduril soll Wingman-Drohnen für britische Apaches bauen</title>
       <link>https://www.golem.de/news/projekt-nyx-anduril-soll-wingman-drohnen-fuer-britische-apaches-bauen-2612-216216.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/auto-ki-macht-aus-32-jahre-altem-jeep-ein-vernetztes-fahrzeug-mit-remote-steuerung-2612-216018.html</guid>
       <description>Muhammad Zulali kann dank eines Mikrocontrollers, einer Menge Elektrobastelarbeit und Vibe-Coding per KI seinen alten Jeep bedienen. (KI, Server)</description>
       <pubDate>Fri, 04 Dec 2026 10:46:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Roborocks neuer Saugroboter Qrevo 2 Pro erstmals für unter 400 Euro</title>
-      <link>https://www.golem.de/news/anzeige-roborocks-neuer-saugroboter-qrevo-2-pro-erstmals-fuer-unter-400-euro-2612-216020.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-roborocks-neuer-saugroboter-qrevo-2-pro-erstmals-fuer-unter-400-euro-2612-216020.html</guid>
-      <description>Wer sein Haus oder seine Wohnung möglichst optimal reinigen lassen will, sollte einen Blick auf den Roborock Qrevo 2 Pro werfen. Den gibt es gerade zum Amazon-Tiefstpreis. (Roborock, Amazon)</description>
-      <pubDate>Fri, 04 Dec 2026 10:32:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
