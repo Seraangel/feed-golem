@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 08:11:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:16:00 GMT</lastBuildDate>
+    <item>
+      <title>Neben NemesIIS: Weitere aktiv ausgenutzte IIS-Lücke gefährdet Windows-Server</title>
+      <link>https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html</guid>
+      <description>Microsoft warnt vor einer weiteren Lücke im IIS-Webserver, mit der sich Schadcode einschleusen lässt. Ein Notfallupdate soll es richten. (Sicherheitslücke, Microsoft)</description>
+      <pubDate>Fri, 11 Dec 2026 08:10:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: GIGABYTE AERO X16: Mit AMD Ryzen Prozessor und KI-Power produktiver arbeiten</title>
       <link>https://www.golem.de/news/anzeige-gigabyte-aero-x16-mit-amd-ryzen-prozessor-und-ki-power-produktiver-arbeiten-2612-216229.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/werke-bleiben-erhalten-mercedes-benz-kippt-35-stunden-woche-2612-216054.html</guid>
       <description>In der Debatte um Kostensenkungen an deutschen Standorten hat sich das Mercedes-Management mit IG Metall und Betriebrat geeinigt. (Mercedes Benz, Wirtschaft)</description>
       <pubDate>Sun, 06 Dec 2026 09:31:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Wissensmanagement im Eigenbetrieb: Docmost im Praxistest - eine Alternative zu Notion und Confluence</title>
-      <link>https://www.golem.de/news/wissensmanagement-im-eigenbetrieb-docmost-im-praxistest-eine-alternative-zu-notion-und-confluence-2612-216021.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/wissensmanagement-im-eigenbetrieb-docmost-im-praxistest-eine-alternative-zu-notion-und-confluence-2612-216021.html</guid>
-      <description>Mit Docmost können Teams ihr Wissen auf dem eigenen Server organisieren. Wir zeigen die Einrichtung und was die freie Community-Version bietet. Ein Ratgebertext von Ferdinand Thommes (Linux, Web2.0)</description>
-      <pubDate>Sun, 06 Dec 2026 09:00:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
