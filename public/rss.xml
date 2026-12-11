@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 10:05:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:21:00 GMT</lastBuildDate>
+    <item>
+      <title>Orjson: Python-Bibliothek mit 238 Millionen Downloads pro Monat ist angreifbar</title>
+      <link>https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html</guid>
+      <description>Über die Python-Bibliothek Orjson lässt sich Schadcode in viele Anwendungen schleusen. Der zuständige Maintainer reagiert seit Monaten nicht. (Sicherheitslücke, Python)</description>
+      <pubDate>Fri, 11 Dec 2026 10:17:07 GMT</pubDate>
+    </item>
     <item>
       <title>Star Wars: Trailer zeigt Remake von Knights of the Old Republic</title>
       <link>https://www.golem.de/news/star-wars-trailer-zeigt-remake-von-knights-of-the-old-republic-2612-216273.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-unternehmensdaten-mit-microsoft-purview-gezielt-schuetzen-2612-215888.html</guid>
       <description>Microsoft Purview verbindet Datenklassifizierung und Schutzmechanismen in Microsoft 365. Ein Online-Workshop der Golem Karrierewelt vermittelt deren praktische Anwendung. (Golem Karrierewelt, Server-Applikationen)</description>
       <pubDate>Mon, 07 Dec 2026 06:15:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Modelljahr 2027: Indian Motorcycle mit 12,3-Zoll-Touchscreen für Carplay</title>
-      <link>https://www.golem.de/news/modelljahr-2027-indian-motorcycle-mit-12-3-zoll-touchscreen-fuer-carplay-2612-216061.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/modelljahr-2027-indian-motorcycle-mit-12-3-zoll-touchscreen-fuer-carplay-2612-216061.html</guid>
-      <description>Indian Motorcycle rüstet die Modellpalette 2027 mit mehr Leistung, neuen Displays und zusätzlichem Zubehör auf. (Mobilität, Display)</description>
-      <pubDate>Sun, 06 Dec 2026 14:35:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
