@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 17:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:20:51 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Beliebtes Universal-Akku-Ladegerät jetzt für unter 23 Euro bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-beliebtes-universal-akku-ladegeraet-jetzt-fuer-unter-23-euro-bei-amazon-2612-216297.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebtes-universal-akku-ladegeraet-jetzt-fuer-unter-23-euro-bei-amazon-2612-216297.html</guid>
+      <description>Das Bonai Universal-Ladegerät lädt Akkus von AAA bis D sowie 9-Volt-Blöcke, zeigt den Fortschritt pro Schacht und frischt alte Zellen auf. (Technik/Hardware)</description>
+      <pubDate>Fri, 11 Dec 2026 17:15:09 GMT</pubDate>
+    </item>
     <item>
       <title>Trace Act: US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China</title>
       <link>https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/programmieren-in-assemblersprache-was-beim-ausfuehren-eines-programms-wirklich-passiert-2612-216081.html</guid>
       <description>Auch wer nie in Assemblersprache programmiert, profitiert von ihren Grundlagen. Ein kleines Beispielprogramm zeigt, warum. Eine Anleitung von Michael Lohr (Linux, Prozessor)</description>
       <pubDate>Mon, 07 Dec 2026 12:30:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>G.Skill: Webseite von RAM-Hersteller verbreitet Malware</title>
-      <link>https://www.golem.de/news/rgb-steuersoftware-malware-ueber-offizielle-g-skill-website-verbreitet-2612-216085.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rgb-steuersoftware-malware-ueber-offizielle-g-skill-website-verbreitet-2612-216085.html</guid>
-      <description>Der RAM-Hersteller G.Skill bestätigt einen Sicherheitsvorfall. Jemand hat offizielle Downloadlinks manipuliert, um Malware in Umlauf zu bringen. (Malware, Virus)</description>
-      <pubDate>Mon, 07 Dec 2026 12:12:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
