@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 16:41:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:05:56 GMT</lastBuildDate>
+    <item>
+      <title>Trace Act: US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China</title>
+      <link>https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html</guid>
+      <description>Zwei US-Abgeordnete wollen offene KI-Modelle aus China nur noch gegen Registrierung freigeben. Das träfe etwa Qwen von Alibaba. (KI, Datenschutz)</description>
+      <pubDate>Fri, 11 Dec 2026 17:00:07 GMT</pubDate>
+    </item>
     <item>
       <title>Android Auto: Google schaltet neues Android Auto für erste Fahrzeuge frei</title>
       <link>https://www.golem.de/news/android-auto-google-schaltet-neues-android-auto-fuer-erste-fahrzeuge-frei-2612-216304.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/rgb-steuersoftware-malware-ueber-offizielle-g-skill-website-verbreitet-2612-216085.html</guid>
       <description>Der RAM-Hersteller G.Skill bestätigt einen Sicherheitsvorfall. Jemand hat offizielle Downloadlinks manipuliert, um Malware in Umlauf zu bringen. (Malware, Virus)</description>
       <pubDate>Mon, 07 Dec 2026 12:12:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Datenschutz: Hisense-Fernseher senden alle 2,7 Sekunden Daten an Werbepartner in Israel</title>
-      <link>https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html</guid>
-      <description>Eine Person hat festgestellt, dass Audiodaten aufgenommen und verpackt werden. Hisense weiß dadurch, was gerade auf dem TV angezeigt wird. (Fernseher, Heimkino)</description>
-      <pubDate>Mon, 07 Dec 2026 11:49:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
