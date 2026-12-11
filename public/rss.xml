@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 10:50:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:01:13 GMT</lastBuildDate>
+    <item>
+      <title>Was KI mit euren Jobs macht: "Mein Arbeitsalltag fühlt sich jetzt größtenteils sinnlos an"</title>
+      <link>https://www.golem.de/news/was-ki-mit-euren-jobs-macht-mein-arbeitsalltag-fuehlt-sich-jetzt-groesstenteils-sinnlos-an-2612-216241.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/was-ki-mit-euren-jobs-macht-mein-arbeitsalltag-fuehlt-sich-jetzt-groesstenteils-sinnlos-an-2612-216241.html</guid>
+      <description>Der eine schreibt seit Monaten keinen eigenen Code mehr, der andere stemmt dank KI Projekte, für die ihm bislang das Personal fehlte. Hier sind eure Beiträge zur Frage: Ersetzt KI eure Arbeit? (KI, Server)</description>
+      <pubDate>Fri, 11 Dec 2026 11:00:03 GMT</pubDate>
+    </item>
     <item>
       <title>Raumsonde: Rekordmission Mars Odyssey endet nach 25 Jahren</title>
       <link>https://www.golem.de/news/raumsonde-rekordmission-mars-odyssey-endet-nach-25-jahren-2612-216278.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-215968.html</guid>
       <description>Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. (Reisen, Wirtschaft)</description>
       <pubDate>Mon, 07 Dec 2026 08:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kundendaten erbeutet: Hoster Webgo meldet Cyberangriff mit Datenklau</title>
-      <link>https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html</guid>
-      <description>Unbefugte sind unter anderem an Bank- und Vertragsdaten der Kundschaft von Webgo gelangt. Der Hoster rät zum Passwort-Wechsel. (Datenleck, Cyberwar)</description>
-      <pubDate>Mon, 07 Dec 2026 07:29:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
