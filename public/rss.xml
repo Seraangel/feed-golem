@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 16:01:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:16:14 GMT</lastBuildDate>
+    <item>
+      <title>Wasmdroid: Android 17 läuft vollständig im Browser</title>
+      <link>https://www.golem.de/news/wasmdroid-android-17-laeuft-vollstaendig-im-browser-2612-216299.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/wasmdroid-android-17-laeuft-vollstaendig-im-browser-2612-216299.html</guid>
+      <description>Die Ausführung von Android im Browser erfolgt lokal, erfordert jedoch einen größeren Download und mehrere Gigabyte Arbeitsspeicher. (Android, Browser)</description>
+      <pubDate>Fri, 11 Dec 2026 16:14:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Begehrter Gaming-Monitor von Lenovo reduziert bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-begehrter-gaming-monitor-von-lenovo-reduziert-bei-amazon-2612-216287.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-begehrter-gaming-monitor-von-lenovo-reduziert-bei-amazon-2612-216287.html</guid>
+      <description>Den Gaming-Monitor Lenovo Legion 27QD-10 mit 27''-IPS-Display, QHD-Auflösung, 240 Hz und HDMI 2.1 gibt es zum Aktionspreis bei Amazon. (Lenovo, Technik/Hardware)</description>
+      <pubDate>Fri, 11 Dec 2026 16:05:09 GMT</pubDate>
+    </item>
     <item>
       <title>Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht</title>
       <link>https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/sadisten-netzwerk-white-tiger-zu-haftstrafe-wegen-mordes-verurteilt-2612-216083.html</guid>
       <description>Shariar J. hat nach Auffassung des Hamburger Landgerichts einen Jugendlichen ermordet. Er soll Kopf eines sadistischen Online-Netzwerks gewesen sein. (Cybercrime, Politik)</description>
       <pubDate>Mon, 07 Dec 2026 11:36:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Echo-Lautsprecher gibt es erneut zum Black-Friday-Tiefstpreis</title>
-      <link>https://www.golem.de/news/anzeige-echo-lautsprecher-gibt-es-erneut-zum-black-friday-tiefstpreis-2612-216082.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-echo-lautsprecher-gibt-es-erneut-zum-black-friday-tiefstpreis-2612-216082.html</guid>
-      <description>Die meisten aktuellen Echo-Lautsprecher gibt es wieder zum Amazon-Tiefstpreis. Alle neuen Echo-Lautsprecher bieten den Zugriff auf die neue KI-Version Alexa+. (Echo Dot, Amazon)</description>
-      <pubDate>Mon, 07 Dec 2026 11:32:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Werbung bleibt erlaubt: Youtube streicht Tantiemen für KI-generierte Musik</title>
-      <link>https://www.golem.de/news/werbung-bleibt-erlaubt-youtube-streicht-tantiemen-fuer-ki-generierte-musik-2612-216080.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/werbung-bleibt-erlaubt-youtube-streicht-tantiemen-fuer-ki-generierte-musik-2612-216080.html</guid>
-      <description>Sollte sich ein KI-Titel in der Zukunft als Erfolg erweisen, behält sich Youtube eine erneute Änderung der Tantiemenregeln vor. (KI, Youtube)</description>
-      <pubDate>Mon, 07 Dec 2026 11:28:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
