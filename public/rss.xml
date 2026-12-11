@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 17:56:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:06:02 GMT</lastBuildDate>
+    <item>
+      <title>Crossfire: Storybasierter Taktik-Shooter zwingt Feinde zur Zusammenarbeit</title>
+      <link>https://www.golem.de/news/crossfire-storybasierter-taktik-shooter-zwingt-feinde-zur-zusammenarbeit-2612-216236.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/crossfire-storybasierter-taktik-shooter-zwingt-feinde-zur-zusammenarbeit-2612-216236.html</guid>
+      <description>Entwickler von Uncharted und The Last of Us machen einen Singleplayer-Thriller, in dem sich eine Söldnerin mit einem Rivalen verbünden muss. (Actionspiel, Spiele)</description>
+      <pubDate>Fri, 11 Dec 2026 06:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>EU-Notifizierungsverfahren: Telekom kritisiert unbegründete Sicherheitseinstufung von Mobilfunk-Antennen</title>
       <link>https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-bose-quietcomfort-2-guenstig-wie-nie-bei-amazon-2612-216028.html</guid>
       <description>Bose bringt mit den QuietComfort 2 räumlichen Klang und besseres Noise-Cancelling in seine QuietComfort-Reihe. Bei Amazon sind die neuen Over-Ears zum neuen Tiefstpreis verfügbar. (Kopfhörer, Amazon)</description>
       <pubDate>Sat, 05 Dec 2026 09:40:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht</title>
-      <link>https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html</guid>
-      <description>Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms (Kubernetes, API)</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
