@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 10:35:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:50:58 GMT</lastBuildDate>
+    <item>
+      <title>Raumsonde: Rekordmission Mars Odyssey endet nach 25 Jahren</title>
+      <link>https://www.golem.de/news/raumsonde-rekordmission-mars-odyssey-endet-nach-25-jahren-2612-216278.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/raumsonde-rekordmission-mars-odyssey-endet-nach-25-jahren-2612-216278.html</guid>
+      <description>Dem dienstältesten Raumfahrzeug im Mars-Orbit ist der Treibstoff ausgegangen. Seine geplante Lebenszeit überschritt der Satellit weit. (Mars, Nasa)</description>
+      <pubDate>Fri, 11 Dec 2026 10:48:09 GMT</pubDate>
+    </item>
     <item>
       <title>Netzsperren: Cloudflare schaltet 1.1.1.1 in Belgien ab</title>
       <link>https://www.golem.de/news/netzsperren-cloudflare-schaltet-1-1-1-1-in-belgien-ab-2612-216274.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html</guid>
       <description>Unbefugte sind unter anderem an Bank- und Vertragsdaten der Kundschaft von Webgo gelangt. Der Hoster rät zum Passwort-Wechsel. (Datenleck, Cyberwar)</description>
       <pubDate>Mon, 07 Dec 2026 07:29:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>165 Server abgeschaltet: Razzia gegen illegales Pay-TV-Netzwerk mit Millioneneinnahmen</title>
-      <link>https://www.golem.de/news/165-server-abgeschaltet-razzia-gegen-illegales-pay-tv-netzwerk-mit-millioneneinnahmen-2612-216063.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/165-server-abgeschaltet-razzia-gegen-illegales-pay-tv-netzwerk-mit-millioneneinnahmen-2612-216063.html</guid>
-      <description>Eine Gruppe soll mehrere Jahre lang illegal Pay-TV-Inhalte weiterverbreitet und damit schätzungsweise 28 Millionen Euro eingenommen haben. (Streaming, Politik)</description>
-      <pubDate>Mon, 07 Dec 2026 06:56:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
