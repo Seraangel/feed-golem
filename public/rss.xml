@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 15:35:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:01:02 GMT</lastBuildDate>
+    <item>
+      <title>Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht</title>
+      <link>https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html</guid>
+      <description>Github ist bei seiner Spendenplattform ein extrem kurioser Fehler unterlaufen. Das Problem war seit über zwei Jahren bekannt. (Softwareentwicklung, Open Source)</description>
+      <pubDate>Fri, 11 Dec 2026 15:56:02 GMT</pubDate>
+    </item>
     <item>
       <title>Lambda 51°: VW will maßgeschneiderte Chips in Dresden entwickeln</title>
       <link>https://www.golem.de/news/lambda-51-vw-will-massgeschneiderte-chips-in-dresden-entwickeln-2612-216302.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/werbung-bleibt-erlaubt-youtube-streicht-tantiemen-fuer-ki-generierte-musik-2612-216080.html</guid>
       <description>Sollte sich ein KI-Titel in der Zukunft als Erfolg erweisen, behält sich Youtube eine erneute Änderung der Tantiemenregeln vor. (KI, Youtube)</description>
       <pubDate>Mon, 07 Dec 2026 11:28:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Snap Store: Vier Konten überschwemmen Ubuntus Apps Store mit über 800 Apps</title>
-      <link>https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html</guid>
-      <description>Eines der Konten hat in nur 24 Stunden über 114 neue Apps in den Snap Store von Canonical gebracht. (KI, Linux)</description>
-      <pubDate>Mon, 07 Dec 2026 11:13:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
