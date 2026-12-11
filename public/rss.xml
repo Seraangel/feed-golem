@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 08:35:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:01:14 GMT</lastBuildDate>
+    <item>
+      <title>KI und Quantencomputer: Was Bitcoin und Ethereum wirklich gefährlich werden könnte</title>
+      <link>https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html</guid>
+      <description>KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen. (Bitcoin, KI)</description>
+      <pubDate>Fri, 11 Dec 2026 09:00:09 GMT</pubDate>
+    </item>
     <item>
       <title>Softwareverteilung: Platform One des US-Militärs nur noch eingeschränkt zugänglich</title>
       <link>https://www.golem.de/news/softwareverteilung-platform-one-des-us-militaers-nur-noch-eingeschraenkt-zugaenglich-2612-216268.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html</guid>
       <description>Die Chefin des britischen Geheimdienstes fordert Grenzen für die KI-Entwicklung und warnt vor "kognitiver Kriegsführung" Russlands. (KI, Cyberwar)</description>
       <pubDate>Sun, 06 Dec 2026 11:47:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Post-Quanten-Kryptografie: Zertifikate tauschen, sonst warnt Chrome ab März 2027</title>
-      <link>https://www.golem.de/news/post-quanten-kryptografie-zertifikate-tauschen-sonst-warnt-chrome-ab-maerz-2027-2612-216055.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/post-quanten-kryptografie-zertifikate-tauschen-sonst-warnt-chrome-ab-maerz-2027-2612-216055.html</guid>
-      <description>Google warnt in Chrome ab März 2027 bei bestimmten Zertifikaten. Websitebetreiber sollten ihre Zertifikatskette früh prüfen. (Security, Google)</description>
-      <pubDate>Sun, 06 Dec 2026 11:14:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
