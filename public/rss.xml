@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 12:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:36:14 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Absicherung nach Token-Diebstahl: Siebeneinhalb Wochen im Postfach der Geschäftsführung</title>
+      <link>https://www.golem.de/news/absicherung-nach-token-diebstahl-siebeneinhalb-wochen-im-postfach-der-geschaeftsfuehrung-2612-216280.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/absicherung-nach-token-diebstahl-siebeneinhalb-wochen-im-postfach-der-geschaeftsfuehrung-2612-216280.html</guid>
+      <description>Was bei einem Token-Diebstahl trotz MFA passieren kann und welche Lehren Administratoren aus einem realen Sicherheitsvorfall ziehen können. Eine Analyse von Aaron Siller (Security, Web Service)</description>
+      <pubDate>Fri, 11 Dec 2026 12:30:01 GMT</pubDate>
+    </item>
     <item>
       <title>Auch unter Android: Uralte Lücken im TCP/IP-Stack von Linux verleihen Root-Zugriff</title>
       <link>https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-eufy-solocam-s340-solar-aussenkamera-ohne-abo-fuer-unter-110-euro-bei-amazon-2612-216071.html</guid>
       <description>Die eufy SoloCam S340 mit Dual-Kamera und 8-fachem Zoom ist jetzt fast wieder auf dem Allzeit-Bestpreis. (Technik/Hardware, Smart Home)</description>
       <pubDate>Mon, 07 Dec 2026 09:45:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</title>
-      <link>https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html</guid>
-      <description>Der Einsatz eines agentischen Pentesting-Werkzeugs bei den Cyberangriffen auf US‑Behörden deutet eine Verbindung der Hacker nach China an. (KI, Sicherheitslücke)</description>
-      <pubDate>Mon, 07 Dec 2026 09:22:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
