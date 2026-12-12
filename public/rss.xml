@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 12:00:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:40:44 GMT</lastBuildDate>
+    <item>
+      <title>OBI: Datenleck bei Obi: Diese Bestelldaten waren zugänglich</title>
+      <link>https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html</guid>
+      <description>Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch prüfen. (Datenleck, Datenschutz)</description>
+      <pubDate>Sat, 12 Dec 2026 12:35:04 GMT</pubDate>
+    </item>
     <item>
       <title>Studie: Viele DSL-Kunden wollen Glasfaser - aber nicht mehr zahlen</title>
       <link>https://www.golem.de/news/studie-viele-dsl-kunden-wollen-glasfaser-aber-nicht-mehr-zahlen-2612-216314.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mehr-klang-fuer-wenig-geld-sonos-era-100-zum-tiefstpreis-2612-216100.html</guid>
       <description>Der Sonos Era 100 überzeugte in unserem Golem-Test mit dem Klang und der einfachen Bedienung. Nun gibt es den kompakten Smart Speaker zum Rekordpreis. (Multi-Room, Amazon)</description>
       <pubDate>Mon, 07 Dec 2026 16:28:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: 4K-Webcam für Windows, Mac und Linux zum Sparpreis bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-4k-webcam-fuer-windows-mac-und-linux-zum-sparpreis-bei-amazon-2612-216101.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-4k-webcam-fuer-windows-mac-und-linux-zum-sparpreis-bei-amazon-2612-216101.html</guid>
-      <description>Die Webcam Ugreen Fine Cam Lite 4K mit automatischer Lichtkorrektur, Autofokus und Dual-Mikrofon gibt es zum Sparpreis bei Amazon. (Webcam, Technik/Hardware)</description>
-      <pubDate>Mon, 07 Dec 2026 15:58:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
