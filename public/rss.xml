@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 09:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:30:42 GMT</lastBuildDate>
+    <item>
+      <title>GPT-6.3 Astra: Astra hört zu und denkt länger nach</title>
+      <link>https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html</guid>
+      <description>OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. (OpenAI, KI)</description>
+      <pubDate>Sat, 12 Dec 2026 10:29:02 GMT</pubDate>
+    </item>
     <item>
       <title>Jubiläum: Apple soll neue Luxusklasse oberhalb der Pro-iPhones planen</title>
       <link>https://www.golem.de/news/jubilaeum-apple-soll-neue-luxusklasse-oberhalb-der-pro-iphones-planen-2612-216309.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-kabellose-tastatur-und-maus-von-logitech-im-set-jetzt-bei-amazon-deutlich-guenstiger-2612-216096.html</guid>
       <description>Das Tastatur-Maus-Set Logitech MK950 wechselt per Tastendruck zwischen drei Geräten und ist bei Amazon günstiger. (Technik/Hardware)</description>
       <pubDate>Mon, 07 Dec 2026 15:17:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet</title>
-      <link>https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html</guid>
-      <description>Muse kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken. Zum Start sind unter anderem Sixt und Media Markt Saturn angebunden. (KI, Datenschutz)</description>
-      <pubDate>Mon, 07 Dec 2026 15:11:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
