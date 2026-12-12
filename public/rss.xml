@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 13:15:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:55:40 GMT</lastBuildDate>
+    <item>
+      <title>Simpsons Hit &amp; Run: Das GTA der Simpsons kehrt nach 24 Jahren zurück</title>
+      <link>https://www.golem.de/news/simpsons-hit-run-das-gta-der-simpsons-kehrt-nach-24-jahren-zurueck-2612-216316.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/simpsons-hit-run-das-gta-der-simpsons-kehrt-nach-24-jahren-zurueck-2612-216316.html</guid>
+      <description>Homer und Marge statt Jason und Lucia, Springfield statt Florida: Activision bringt das Kultspiel Simpsons - Hit &amp; Run zurück. (Simpsons, Grand Theft Auto)</description>
+      <pubDate>Sat, 12 Dec 2026 13:50:08 GMT</pubDate>
+    </item>
     <item>
       <title>Relativity Space: Eric Schmidts Raketenfirma landet Amazon-Großauftrag</title>
       <link>https://www.golem.de/news/relativity-space-eric-schmidts-raketenfirma-landet-amazon-grossauftrag-2612-216315.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/operation-kahlschlag-audi-vorstand-will-bis-zu-12-500-stellen-streichen-2612-216102.html</guid>
       <description>Audi will eine neue Autofabrik in den USA bauen. Den Beschäftigten in Deutschland drohen aber harte Einschnitte. (Audi, Technologie)</description>
       <pubDate>Mon, 07 Dec 2026 17:54:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mobile Endgeräte mit Microsoft Intune zentral verwalten</title>
-      <link>https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html</guid>
-      <description>Die Verwaltung heterogener Geräte stellt IT-Administratoren vor Herausforderungen. Ein Workshop vermittelt den praktischen Einsatz von Microsoft Intune. (Golem Karrierewelt, Betriebssysteme)</description>
-      <pubDate>Mon, 07 Dec 2026 17:45:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
