@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 14:25:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:00:53 GMT</lastBuildDate>
+    <item>
+      <title>USA: Lieferdrohnen-Lärm lässt Anwohner auf die Barrikaden gehen</title>
+      <link>https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html</guid>
+      <description>Mit dem Ausbau von Lieferdrohnen steigen in den USA die Lärmbeschwerden. Sensoren deuten auf häufige Flüge entlang fester Routen hin. (Drohne, Amazon)</description>
+      <pubDate>Sat, 12 Dec 2026 14:58:10 GMT</pubDate>
+    </item>
     <item>
       <title>Sicherheit: USA verschärfen Exportregeln für Quantencomputing</title>
       <link>https://www.golem.de/news/sicherheit-usa-verschaerfen-exportregeln-fuer-quantencomputing-2612-216317.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nvidia-skandal-nvidia-chefjurist-widerspricht-huangs-vereidigten-aussagen-2612-216107.html</guid>
       <description>Der Nvidia-Chefjurist Tim Teter widerspricht dem Nvidia-CEO Jensen Huang bei den Themen China-Reisen, Megaspeed und Chiplieferungen. (Nvidia, KI)</description>
       <pubDate>Tue, 08 Dec 2026 06:43:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: KI-Souveränität bei Modellwahl und Betrieb</title>
-      <link>https://www.golem.de/news/anzeige-ki-souveraenitaet-bei-modellwahl-und-betrieb-2612-216105.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-souveraenitaet-bei-modellwahl-und-betrieb-2612-216105.html</guid>
-      <description>KI-Souveränität verlangt Entscheidungen über Daten, Modelle und Infrastruktur. Ein Online-Workshop zeigt, wie Unternehmen Lizenzen und Betriebsmodelle bewerten. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Tue, 08 Dec 2026 06:15:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
