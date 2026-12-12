@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 08:40:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:05:39 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Agentic Coding: Erst Rausch, dann Rechnung</title>
+      <link>https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html</guid>
+      <description>20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Prüfen wieder auf. Was von Agentic Coding übrig bleibt, wenn der Lärm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, KI)</description>
+      <pubDate>Sat, 12 Dec 2026 09:00:10 GMT</pubDate>
+    </item>
     <item>
       <title>RCH-155 im Defense Radar: Wie der Drohnenkrieg die Artillerie verändert</title>
       <link>https://www.golem.de/news/rch-155-im-defense-radar-wie-der-drohnenkrieg-die-artillerie-veraendert-2612-216300.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html</guid>
       <description>Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. (Spiele, Grafikkarten)</description>
       <pubDate>Mon, 07 Dec 2026 14:43:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Tragbarer Lautsprecher mit 140 W reduziert bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-tragbarer-lautsprecher-mit-140-w-reduziert-bei-amazon-2612-216090.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-tragbarer-lautsprecher-mit-140-w-reduziert-bei-amazon-2612-216090.html</guid>
-      <description>Den tragbaren Lautsprecher Soundcore by Anker Boom 2 Plus mit 140 W, Lichteffekten und Powerbank-Funktion gibt es zum Sparpreis bei Amazon. (Lautsprecher, Sound-Hardware)</description>
-      <pubDate>Mon, 07 Dec 2026 14:17:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
