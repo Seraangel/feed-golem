@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 13:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:15:39 GMT</lastBuildDate>
+    <item>
+      <title>Relativity Space: Eric Schmidts Raketenfirma landet Amazon-Großauftrag</title>
+      <link>https://www.golem.de/news/relativity-space-eric-schmidts-raketenfirma-landet-amazon-grossauftrag-2612-216315.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/relativity-space-eric-schmidts-raketenfirma-landet-amazon-grossauftrag-2612-216315.html</guid>
+      <description>Relativity Space hat einen Großauftrag von Amazon an Land gezogen. Nur ist die Rakete Terran R noch nie geflogen. (Raumfahrt, Amazon)</description>
+      <pubDate>Sat, 12 Dec 2026 13:11:06 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: IT-Jobs in Administration, Softwareentwicklung und Cybersecurity</title>
       <link>https://www.golem.de/news/anzeige-it-jobs-in-administration-softwareentwicklung-und-cybersecurity-2612-216271.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html</guid>
       <description>Die Verwaltung heterogener Geräte stellt IT-Administratoren vor Herausforderungen. Ein Workshop vermittelt den praktischen Einsatz von Microsoft Intune. (Golem Karrierewelt, Betriebssysteme)</description>
       <pubDate>Mon, 07 Dec 2026 17:45:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) KI am Handgelenk: Apple und Amazon wollen, dass wir nichts mehr vergessen. Ob das eine gute Idee ist?</title>
-      <link>https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html</guid>
-      <description>Einen Monat lang testeten zwei Reporter der New York Times die mithörenden KI-Geräte von Apple und Amazon. Zum großen Missfallen ihrer Mitmenschen. Von Brian X. Chen und Kalley Huang (KI, Apple)</description>
-      <pubDate>Mon, 07 Dec 2026 17:00:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
