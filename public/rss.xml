@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 09:05:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:15:56 GMT</lastBuildDate>
+    <item>
+      <title>Cyberangriff: Tschechien nimmt Behördensysteme vom Netz</title>
+      <link>https://www.golem.de/news/cyberangriff-tschechien-nimmt-behoerdensysteme-vom-netz-2612-216319.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-tschechien-nimmt-behoerdensysteme-vom-netz-2612-216319.html</guid>
+      <description>Nach einem schweren Cyberangriff trennte Tschechiens Innenministerium seine Systeme vom Netz. Erste Dienste laufen wieder. (Cybercrime, Politik)</description>
+      <pubDate>Sun, 13 Dec 2026 09:14:11 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Smart Home: Wetterdaten abholen und grafisch auswerten</title>
       <link>https://www.golem.de/news/smart-home-wetterdaten-abholen-und-grafisch-auswerten-2612-216298.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/interoperable-context-ki-agenten-sollen-ihr-wissen-teilen-2612-216113.html</guid>
       <description>Arbeitswissen soll von einem KI-Agenten zum anderen wandern. Chatverläufe zählen allerdings nicht dazu. (KI, Microsoft)</description>
       <pubDate>Tue, 08 Dec 2026 07:42:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Keine Anmeldung nötig: Kritische Teamviewer-Lücke ermöglicht Schadcodeausführung</title>
-      <link>https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html</guid>
-      <description>Alle gängigen Teamviewer-Clients für Windows, Linux, MacOS, iOS und Android gelten als anfällig. Der Hersteller rät dringend zum Update. (Sicherheitslücke, Fernwartung)</description>
-      <pubDate>Tue, 08 Dec 2026 07:32:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
