@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 10:30:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:10:51 GMT</lastBuildDate>
+    <item>
+      <title>Tesla und Sachsen-Anhalt: AfD-Regierungschef erwägt Cybertruck als Dienstwagen</title>
+      <link>https://www.golem.de/news/tesla-und-sachsen-anhalt-afd-regierungschef-erwaegt-cybertruck-als-dienstwagen-2612-216321.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/tesla-und-sachsen-anhalt-afd-regierungschef-erwaegt-cybertruck-als-dienstwagen-2612-216321.html</guid>
+      <description>Sachsen-Anhalts Ministerpräsident bringt Teslas Cybertruck als Dienstwagen ins Spiel und hofft zugleich auf Investitionen von Tesla in Sachsen-Anhalt. (Tesla Cybertruck, Elektroauto)</description>
+      <pubDate>Sun, 13 Dec 2026 11:09:02 GMT</pubDate>
+    </item>
     <item>
       <title>Zahlungsdienstleister gehackt: Ryanair-Datenpanne betrifft 500.000 Kunden</title>
       <link>https://www.golem.de/news/zahlungsdienstleister-gehackt-ryanair-datenpanne-betrifft-500-000-kunden-2612-216320.html</link>
@@ -114,7 +121,7 @@
       <title>CD Projekt Red: Ich finde Lady Gaga in The Witcher 4 eher gaga als gut</title>
       <link>https://www.golem.de/news/cd-projekt-red-ich-finde-lady-gaga-in-the-witcher-4-eher-gaga-als-gut-2612-216311.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/cd-projekt-red-ich-finde-lady-gaga-in-the-witcher-4-eher-gaga-als-gut-2612-216311.html</guid>
-      <description>Keanu Reeves in Cyberpunk 2077 war eine geniale Besetzung. Lady Gaga in The Witcher 4 wirkt auf mich dagegen wie ein teurer Marketinggag. (The Witcher 4, Rollenspiel)</description>
+      <description>Keanu Reeves in Cyberpunk 2077 war eine geniale Besetzung. Lady Gaga in The Witcher 4 wirkt auf mich dagegen wie ein teurer Marketinggag. Ein IMHO von Peter Steinlechner (The Witcher 4, Rollenspiel)</description>
       <pubDate>Sat, 12 Dec 2026 11:12:03 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/hetzner-inference-api-open-weight-ki-modelle-aus-europaeischen-rechenzentren-2612-216115.html</guid>
       <description>Nach einem Testlauf im August macht Hetzner aus seinem KI-Inferenz-Experiment ein reguläres Produkt. (KI, API)</description>
       <pubDate>Tue, 08 Dec 2026 08:47:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI: New York Times verklagt Musks KI-Unternehmen wegen Grok</title>
-      <link>https://www.golem.de/news/ki-new-york-times-verklagt-musks-ki-unternehmen-wegen-grok-2612-216116.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-new-york-times-verklagt-musks-ki-unternehmen-wegen-grok-2612-216116.html</guid>
-      <description>Die New York Times wirft SpaceXSI vor, Millionen Artikel unerlaubt für Grok genutzt zu haben. Sie fordert Milliarden US-Dollar an Schadensersatz. (Urheberrecht, KI)</description>
-      <pubDate>Tue, 08 Dec 2026 08:37:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
