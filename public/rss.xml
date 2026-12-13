@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 09:45:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:55:54 GMT</lastBuildDate>
+    <item>
+      <title>Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</title>
+      <link>https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html</guid>
+      <description>Auch KI-Agenten können zu einer Runde Tetris oder Nethack schwer Nein sagen - wenn man ihnen dafür einen Admin-Key verspricht. (Security, KI)</description>
+      <pubDate>Sun, 13 Dec 2026 09:52:04 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Balkonkraftwerk mit Anker-Speicher mit exklusivem Rabatt 600 Euro günstiger</title>
       <link>https://www.golem.de/news/anzeige-balkonkraftwerk-mit-anker-speicher-mit-exklusivem-rabatt-600-euro-guenstiger-2612-216303.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberattacke-auf-berlin-was-die-neue-regierung-fuer-mehr-cybersicherheit-tun-sollte-2612-216092.html</guid>
       <description>Mehrere Terabyte vertraulicher Daten wurden in Berlin erbeutet. Sicherheitsexperte Manuel Atug erklärt, was die nächste Landesregierung anders machen muss. Ein Interview von Friedhelm Greis (Security, Server)</description>
       <pubDate>Tue, 08 Dec 2026 08:26:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Klage in den USA: Delta soll individuelle Flugpreise per KI berechnen</title>
-      <link>https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html</guid>
-      <description>Acht Personen verklagen Delta. Die Airline soll persönliche Daten in KI-Preissysteme eingespeist haben. (KI, Datenschutz)</description>
-      <pubDate>Tue, 08 Dec 2026 08:16:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
