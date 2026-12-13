@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 09:15:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:45:45 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Balkonkraftwerk mit Anker-Speicher mit exklusivem Rabatt 600 Euro günstiger</title>
+      <link>https://www.golem.de/news/anzeige-balkonkraftwerk-mit-anker-speicher-mit-exklusivem-rabatt-600-euro-guenstiger-2612-216303.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-balkonkraftwerk-mit-anker-speicher-mit-exklusivem-rabatt-600-euro-guenstiger-2612-216303.html</guid>
+      <description>Der Händler Kleines Kraftwerk hat ein Balkonkraftwerk mit Anker-Speicher exklusiv für Golem-Leser um 600 Euro reduziert. (Balkonkraftwerk, Solarenergie)</description>
+      <pubDate>Sun, 13 Dec 2026 09:40:05 GMT</pubDate>
+    </item>
     <item>
       <title>Cyberangriff: Tschechien nimmt Behördensysteme vom Netz</title>
       <link>https://www.golem.de/news/cyberangriff-tschechien-nimmt-behoerdensysteme-vom-netz-2612-216319.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html</guid>
       <description>Acht Personen verklagen Delta. Die Airline soll persönliche Daten in KI-Preissysteme eingespeist haben. (KI, Datenschutz)</description>
       <pubDate>Tue, 08 Dec 2026 08:16:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Interoperable Context: KI-Agenten sollen ihr Wissen teilen</title>
-      <link>https://www.golem.de/news/interoperable-context-ki-agenten-sollen-ihr-wissen-teilen-2612-216113.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/interoperable-context-ki-agenten-sollen-ihr-wissen-teilen-2612-216113.html</guid>
-      <description>Arbeitswissen soll von einem KI-Agenten zum anderen wandern. Chatverläufe zählen allerdings nicht dazu. (KI, Microsoft)</description>
-      <pubDate>Tue, 08 Dec 2026 07:42:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
