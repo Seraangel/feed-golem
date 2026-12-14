@@ -11,12 +11,19 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 10:40:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:00:53 GMT</lastBuildDate>
+    <item>
+      <title>Strömungssimulation: Formel 1 erlaubt ab 2028 GPUs und Machine Learning</title>
+      <link>https://www.golem.de/news/stroemungssimulation-formel-1-erlaubt-ab-2028-gpus-und-machine-learning-2612-216341.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/stroemungssimulation-formel-1-erlaubt-ab-2028-gpus-und-machine-learning-2612-216341.html</guid>
+      <description>Statt Taktfrequenz, Kernzahl und Rechenzeit, müssen Formel-1-Teams zukünftig ein Budget zur thermischen Verlustleistung auf ihre Hardware verteilen. (Formel 1, Prozessor)</description>
+      <pubDate>Mon, 14 Dec 2026 10:48:02 GMT</pubDate>
+    </item>
     <item>
       <title>Rockstar Games: Microsoft sperrt Xbox-Spieler für vulgären Erfolg in GTA 6</title>
       <link>https://www.golem.de/news/rockstar-games-microsoft-sperrt-xbox-spieler-fuer-vulgaeren-erfolg-in-gta-6-2612-216338.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/rockstar-games-microsoft-sperrt-xbox-spieler-fuer-vulgaeren-erfolg-in-gta-6-2612-216338.html</guid>
-      <description>Wer in GTA 6 das zweite Kapitel der Kampagne abschließt, riskiert auf der Xbox eine Sperre wegen vulgärer Sprache. (GTA 6, Rockstar)</description>
+      <description>Wer in GTA 6 das zweite Kapitel der Kampagne abschließt, riskierte auf der Xbox eine Sperre wegen vulgärer Sprache. (GTA 6, Rockstar)</description>
       <pubDate>Mon, 14 Dec 2026 10:36:09 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-kompakte-powerstation-mit-300-w-und-288-wh-reduziert-bei-amazon-2612-216134.html</guid>
       <description>Die Powerstation Anker Solix C300X mit 300 W, 288 Wh, sieben Anschlüssen und Notstromfunktion gibt es zum Aktionspreis bei Amazon. (Powerstation, Technik/Hardware)</description>
       <pubDate>Tue, 08 Dec 2026 13:17:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Telekom Magenta TV Smart+: Netflix, Disney+ und HBO Max einmal pro Monat gratis wechseln</title>
-      <link>https://www.golem.de/news/telekom-magenta-tv-smart-netflix-disney-und-hbo-max-einmal-pro-monat-gratis-wechseln-2612-216132.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/telekom-magenta-tv-smart-netflix-disney-und-hbo-max-einmal-pro-monat-gratis-wechseln-2612-216132.html</guid>
-      <description>Der Ansatz der Telekom ist richtig. Viele Kunden werden Magenta TV Smart+ trotzdem nie buchen. (MagentaTV, Telekom)</description>
-      <pubDate>Tue, 08 Dec 2026 13:13:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
