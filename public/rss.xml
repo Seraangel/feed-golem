@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 07:40:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:30:53 GMT</lastBuildDate>
+    <item>
+      <title>State of CMS: Webprofis setzen auf KI und kehren Wordpress den Rücken</title>
+      <link>https://www.golem.de/news/state-of-cms-webprofis-setzen-auf-ki-und-kehren-wordpress-den-ruecken-2612-216329.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/state-of-cms-webprofis-setzen-auf-ki-und-kehren-wordpress-den-ruecken-2612-216329.html</guid>
+      <description>Fast alle Webprofis lassen KI im CMS mitarbeiten. Selbst veröffentlichen darf sie aber kaum. (CMS, Studien)</description>
+      <pubDate>Mon, 14 Dec 2026 08:28:11 GMT</pubDate>
+    </item>
     <item>
       <title>Azure: Fehlerhafter Agent legt Microsofts Cloudspeicher lahm</title>
       <link>https://www.golem.de/news/azure-fehlerhafter-agent-legt-microsofts-cloudspeicher-lahm-2612-216327.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-kennzeichnung-im-praxistest-warum-wir-uns-auf-ki-labels-nicht-verlassen-koennen-2612-216118.html</guid>
       <description>180 Uploads auf 13 Plattformen zeigen: Fehlen Herkunftsdaten, verschwindet auch das KI-Label. Ein fehlender Hinweis beweist daher keine Echtheit. Eine Recherche von Oliver Jessner (AI Act, Soziales Netz)</description>
       <pubDate>Tue, 08 Dec 2026 11:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quantenrisiko: Binance verschiebt Bitcoin im Wert von 15 Milliarden US-Dollar</title>
-      <link>https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html</guid>
-      <description>Binance überträgt Cold-Wallet-Bestände auf Segwit-Adressen und ein früher Bitcoin-Miner bewegt nach fast 17 Jahren erstmals wieder seine Coins. (Bitcoin, Verschlüsselung)</description>
-      <pubDate>Tue, 08 Dec 2026 10:52:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
