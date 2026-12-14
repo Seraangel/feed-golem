@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 09:16:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:25:51 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Fire TV Stick 4K Plus mit Xbox Gamepass unter 40 Euro bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-fire-tv-stick-4k-plus-mit-xbox-gamepass-unter-40-euro-bei-amazon-2612-216333.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-fire-tv-stick-4k-plus-mit-xbox-gamepass-unter-40-euro-bei-amazon-2612-216333.html</guid>
+      <description>Der Fire TV Stick 4K Plus streamt in 4K mit Dolby Vision, funkt per Wi-Fi 6 und erlaubt, anders als das neue 4K‑Modell, eigene Apps. (Technik/Hardware, Streaming)</description>
+      <pubDate>Mon, 14 Dec 2026 09:22:04 GMT</pubDate>
+    </item>
     <item>
       <title>Familienkinobesuch: Zwölfjährige sollen mit ihren Eltern auch in FSK-16-Filme dürfen</title>
       <link>https://www.golem.de/news/familienkinobesuch-zwoelfjaehrige-sollen-mit-ihren-eltern-auch-in-fsk-16-filme-duerfen-2612-216332.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-referenz-kopfhoerer-sony-wh-1000x-the-collexion-zum-amazon-bestpreis-2612-216130.html</guid>
       <description>Kein anderer Sony-Kopfhörer setzt auf so hochwertige Materialien wie der WH-1000X The Collexion. Das Spitzenmodell gibt es für kurze Zeit bei Amazon zum Tiefstpreis. (Sony, Amazon)</description>
       <pubDate>Tue, 08 Dec 2026 11:49:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Über TCP-Ports: Neun Jahre alte Linux-Lücke ermöglicht Lauschangriff</title>
-      <link>https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html</guid>
-      <description>Im Linux-Kernel klafft seit 2017 eine Sicherheitslücke, mit der sich unter bestimmten Bedingungen unbemerkt TCP-Traffic mitschneiden lässt. (Sicherheitslücke, Linux-Kernel)</description>
-      <pubDate>Tue, 08 Dec 2026 11:33:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
