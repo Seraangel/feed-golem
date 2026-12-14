@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 16:36:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:11:02 GMT</lastBuildDate>
+    <item>
+      <title>(g+) KI und IT-Sicherheit: Der wahre Preis der jüngsten Cyberpanik</title>
+      <link>https://www.golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html</guid>
+      <description>Zwischen Alarmismus und Verharmlosung: Die Financial Times erklärt, was uns das Jahr-2000-Problem für die KI-Ära lehrt. Von Richard Waters (KI, Bruce Schneier)</description>
+      <pubDate>Mon, 14 Dec 2026 17:00:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sponsoring: Aston Martin beendet Deal mit Militär-Drohnenhersteller</title>
+      <link>https://www.golem.de/news/sponsoring-aston-martin-beendet-deal-mit-militaer-drohnenhersteller-2612-216359.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sponsoring-aston-martin-beendet-deal-mit-militaer-drohnenhersteller-2612-216359.html</guid>
+      <description>Nach einem Monat endet die Partnerschaft zwischen Aston Martin und Ondas. Der Drohnen-Hersteller liefert Angriffsdrohnen an Israel. (Formel 1, Wirtschaft)</description>
+      <pubDate>Mon, 14 Dec 2026 16:58:10 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Kopfhörer mit Live-Übersetzung für 37,99 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-kopfhoerer-mit-live-uebersetzung-fuer-37-99-euro-bei-amazon-2612-216367.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html</guid>
       <description>Eine Ransomware-Gruppe fordert 80 Millionen US-Dollar von Nestlé. Erste Proben deuten auf interne Konten und Zahlungsprotokolle hin. (Ransomware, Microsoft)</description>
       <pubDate>Wed, 09 Dec 2026 06:59:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI und Verschlüsselung: Anthropic begrenzt Claude bei Kryptografie</title>
-      <link>https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html</guid>
-      <description>Die neuen Schutzmaßnahmen sollen verhindern, dass Claude beim Brechen von Verschlüsselung hilft. (Anthropic, KI)</description>
-      <pubDate>Wed, 09 Dec 2026 06:47:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Voxel Series-1: 20.000-Dollar-Roboter soll im Haushalt helfen</title>
-      <link>https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html</guid>
-      <description>Der Haushaltsroboter Voxel Series-1 soll aufräumen, Gegenstände holen und Pflanzen gießen. Der US-Start ist für 2028 geplant. (Roboter, Smart Home)</description>
-      <pubDate>Wed, 09 Dec 2026 06:40:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
