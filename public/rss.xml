@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 12:10:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:35:53 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Workflow-Orchestrierung mit Kestra: Wann Kestra n8n, Airflow und Cron überflüssig macht</title>
+      <link>https://www.golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html</guid>
+      <description>Anhand eines Bestellimports zeigen wir, wann Kestra n8n, Airflow und Cron ersetzen kann und wann sich der Einsatz mehrerer Werkzeuge weiterhin lohnt. Ein Ratgebertext von Philip Lorenz (Softwareentwicklung, API)</description>
+      <pubDate>Mon, 14 Dec 2026 12:30:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Verschiedene beliebte Philips-Hue-Lampen bei Amazon im Angebot</title>
       <link>https://www.golem.de/news/anzeige-verschiedene-beliebte-philips-hue-lampen-bei-amazon-im-angebot-2612-216345.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/arke-dateimanager-alternative-zu-file-explorer-in-windows-11-soll-merklich-schneller-sein-2612-216145.html</guid>
       <description>Gegenüber dem vorinstallierten File Explorer soll Arke unter anderem auch weniger RAM benötigen. (Software, Betriebssysteme)</description>
       <pubDate>Tue, 08 Dec 2026 15:35:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Vier Apple-Pencil-Spitzen für unter 1,50 Euro pro Stück bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-vier-apple-pencil-spitzen-fuer-unter-1-50-euro-pro-stueck-bei-amazon-2612-216142.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-vier-apple-pencil-spitzen-fuer-unter-1-50-euro-pro-stueck-bei-amazon-2612-216142.html</guid>
-      <description>Apple warnt vor Displayschäden durch abgenutzte Pencil-Spitzen. Ein kompatibles Viererpack kostet bei Amazon nur rund 6 Euro. (Technik/Hardware, Apple)</description>
-      <pubDate>Tue, 08 Dec 2026 15:19:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
