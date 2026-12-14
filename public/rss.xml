@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 13:15:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:26:02 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: KI-Governance im Unternehmen aufbauen</title>
+      <link>https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html</guid>
+      <description>Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. (Golem Karrierewelt, KI)</description>
+      <pubDate>Mon, 14 Dec 2026 06:15:06 GMT</pubDate>
+    </item>
     <item>
       <title>LCRT: Nasa stellt Pläne für Radioteleskop auf dem Mond vor</title>
       <link>https://www.golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/neural-rendering-amd-arbeitet-an-einem-konter-auf-nvidias-dlss-5-2612-216121.html</guid>
       <description>Fotorealistische Spielegrafik bei hohen Bildraten ist das Ziel von AMD. Auch Besitzer älterer Radeon-Grafikkarten sollen profitieren. (AMD, Grafikkarten)</description>
       <pubDate>Tue, 08 Dec 2026 10:04:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>App-Entwicklung: Apple eröffnet erstes Entwicklungszentrum Europas in Berlin</title>
-      <link>https://www.golem.de/news/app-entwicklung-apple-eroeffnet-erstes-entwicklerzentrum-europas-in-berlin-2612-216122.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/app-entwicklung-apple-eroeffnet-erstes-entwicklerzentrum-europas-in-berlin-2612-216122.html</guid>
-      <description>Zentren für App-Entwickler hatte Apple bisher in Asien und Kalifornien. Der erste Standort Europas ist in Berlin. (Apple, Prozessor)</description>
-      <pubDate>Tue, 08 Dec 2026 09:49:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
