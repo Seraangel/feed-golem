@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 09:45:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:56:06 GMT</lastBuildDate>
+    <item>
+      <title>KDE Linux und Gnome OS: Desktop-Projekte werden zur Ubuntu-Konkurrenz</title>
+      <link>https://www.golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html</guid>
+      <description>Beide Linux-Projekte setzen auf unveränderliche Systemabbilder und Flatpak, haben aber noch einen weiten Weg vor sich. (Linux-Distribution, Ubuntu)</description>
+      <pubDate>Mon, 14 Dec 2026 09:48:06 GMT</pubDate>
+    </item>
     <item>
       <title>Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel</title>
       <link>https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-eneloop-aa-akkus-im-viererpack-jetzt-nur-2-76-euro-pro-stueck-bei-amazon-2612-216131.html</guid>
       <description>Die Eneloop AA-Akkus kommen vorgeladen aus der Packung, halten ihre Ladung jahrelang und sind im Viererpack befristet deutlich günstiger. (Technik/Hardware, Akku)</description>
       <pubDate>Tue, 08 Dec 2026 12:35:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) KI in der IT-Ausbildung: Wie Ausbilder KI nutzen, ohne das Lernen zu verlernen</title>
-      <link>https://www.golem.de/news/ki-in-der-it-ausbildung-wie-ausbilder-ki-nutzen-ohne-das-lernen-zu-verlernen-2612-216129.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-in-der-it-ausbildung-wie-ausbilder-ki-nutzen-ohne-das-lernen-zu-verlernen-2612-216129.html</guid>
-      <description>Wie lässt sich KI als Lernhilfe nutzen, ohne Wissenslücken zu fördern? Ein IT-Trainer gibt Ausbildern und Lehrkräften Empfehlungen aus der Praxis. Ein Ratgebertext von Frank Hofmann (Ausbildung, KI)</description>
-      <pubDate>Tue, 08 Dec 2026 12:30:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
