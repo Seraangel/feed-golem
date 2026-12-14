@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 06:26:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:05:54 GMT</lastBuildDate>
+    <item>
+      <title>Magenta AI Assistant: Telekom übersetzt Telefonate kostenlos live sogar mit alten Handys</title>
+      <link>https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html</guid>
+      <description>Die KI der Deutschen Telekom funktioniert sogar bei Anrufen ins Festnetz. Allerdings profitieren nicht alle, die das Telekom-Netz nutzen. (Telekom, Smartphone)</description>
+      <pubDate>Mon, 14 Dec 2026 07:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: KI-Governance im Unternehmen aufbauen</title>
       <link>https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-google-pixel-watch-5-mit-lte-guenstig-wie-nie-bei-amazon-2612-216123.html</guid>
       <description>Die Google Pixel Watch 5 mit Actua-360-Display, Gemini und Google-Apps gibt es in der LTE-Version zum neuen Tiefstpreis bei Amazon! (Google Pixel, Smartwatch)</description>
       <pubDate>Tue, 08 Dec 2026 10:21:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Neural Rendering: AMD arbeitet an einem Konter auf Nvidias DLSS 5</title>
-      <link>https://www.golem.de/news/neural-rendering-amd-arbeitet-an-einem-konter-auf-nvidias-dlss-5-2612-216121.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/neural-rendering-amd-arbeitet-an-einem-konter-auf-nvidias-dlss-5-2612-216121.html</guid>
-      <description>Fotorealistische Spielegrafik bei hohen Bildraten ist das Ziel von AMD. Auch Besitzer älterer Radeon-Grafikkarten sollen profitieren. (AMD, Grafikkarten)</description>
-      <pubDate>Tue, 08 Dec 2026 10:04:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
