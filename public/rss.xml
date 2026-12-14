@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 17:11:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:46:05 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Mit Ethical Hacking die eigene IT auf Schwachstellen prüfen</title>
+      <link>https://www.golem.de/news/anzeige-mit-ethical-hacking-die-eigene-it-auf-schwachstellen-pruefen-2612-216347.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ethical-hacking-die-eigene-it-auf-schwachstellen-pruefen-2612-216347.html</guid>
+      <description>Ethical Hacking hilft, Sicherheitslücken in der eigenen IT zu erkennen. Ein dreitägiger Online-Workshop vermittelt die Grundlagen professioneller Penetrationstests. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Mon, 14 Dec 2026 17:45:08 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) KI und IT-Sicherheit: Der wahre Preis der jüngsten Cyberpanik</title>
       <link>https://www.golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html</guid>
       <description>Apple hält Siri AI in der EU wegen Datenschutz und DMA zurück. Der Streit mit der EU-Kommission betrifft iPhone, iPad und Privatsphäre. (Siri, Apple)</description>
       <pubDate>Wed, 09 Dec 2026 07:49:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ransomware: Hacker fordern von Nestlé 80 Millionen Dollar Lösegeld</title>
-      <link>https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html</guid>
-      <description>Eine Ransomware-Gruppe fordert 80 Millionen US-Dollar von Nestlé. Erste Proben deuten auf interne Konten und Zahlungsprotokolle hin. (Ransomware, Microsoft)</description>
-      <pubDate>Wed, 09 Dec 2026 06:59:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
