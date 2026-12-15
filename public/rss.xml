@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 14:05:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:30:53 GMT</lastBuildDate>
+    <item>
+      <title>Outdoor: KI-Chatbots schicken Wanderer auf gefährliche Routen</title>
+      <link>https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html</guid>
+      <description>Bergretter berichten von immer mehr Einsätzen nach KI-Tourenplanung. Ein Wanderer hat sich durch Hilfe von ChatGPT lebensgefährlich verletzt. (KI, Sport)</description>
+      <pubDate>Tue, 15 Dec 2026 14:29:01 GMT</pubDate>
+    </item>
     <item>
       <title>Star Trek: HBO sucht offenbar Autoren für neue Star-Trek-Serie</title>
       <link>https://www.golem.de/news/star-trek-hbo-sucht-offenbar-autoren-fuer-neue-star-trek-serie-2612-216406.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html</guid>
       <description>Ein lokales KI-Labor für Cybersecurity braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (Golem Karrierewelt, Server-Applikationen)</description>
       <pubDate>Thu, 10 Dec 2026 06:15:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen US-Dollar</title>
-      <link>https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html</guid>
-      <description>Der Nvidia-Chef Jensen Huang kann auch ohne Boni-Zahlungen im Luxus leben: Sein Vermögen wird auf 111 Milliarden US-Dollar geschätzt. (Nvidia, KI)</description>
-      <pubDate>Thu, 10 Dec 2026 06:09:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
