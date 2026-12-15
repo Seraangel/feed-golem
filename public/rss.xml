@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 07:45:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:56:00 GMT</lastBuildDate>
+    <item>
+      <title>Mailbird Next: Malware per Update an Windows-Systeme verteilt</title>
+      <link>https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html</guid>
+      <description>Bei Mailbird Next hat es einen Sicherheitsvorfall gegeben. Die offizielle Windows-Variante des E-Mail-Programms wurde mit Malware verseucht. (Malware, Virus)</description>
+      <pubDate>Tue, 15 Dec 2026 07:52:10 GMT</pubDate>
+    </item>
     <item>
       <title>DNS-Sperren: Auch Cisco zieht OpenDNS lieber aus Belgien ab</title>
       <link>https://www.golem.de/news/dns-sperren-auch-cisco-zieht-opendns-lieber-aus-belgien-ab-2612-216377.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/suspend-to-ram-neuer-stand-by-modus-schaltet-raspberry-pi-5-schneller-ein-2612-216171.html</guid>
       <description>Der Modus Suspend to RAM soll zudem recht wenig Energie benötigen und kann bereits beim Raspberry Pi 5 ausprobiert werden. (Raspberry Pi, DIY - Do it yourself)</description>
       <pubDate>Wed, 09 Dec 2026 10:22:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Konferenzlautsprecher mit sechs Mikrofonen zum Sparpreis bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-konferenzlautsprecher-mit-sechs-mikrofonen-zum-sparpreis-bei-amazon-2612-216173.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-konferenzlautsprecher-mit-sechs-mikrofonen-zum-sparpreis-bei-amazon-2612-216173.html</guid>
-      <description>Amazon hat einen Konferenzlautsprecher von Anker mit sechs Mikrofonen und Akku im Angebot, der USB-C und Bluetooth unterstützt. (Technik/Hardware, Anker)</description>
-      <pubDate>Wed, 09 Dec 2026 10:13:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
