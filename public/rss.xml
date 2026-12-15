@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 08:10:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:25:54 GMT</lastBuildDate>
+    <item>
+      <title>Project Vellum: Auch Meta scannt und zerstört Bücher fürs KI-Training</title>
+      <link>https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html</guid>
+      <description>Internen Dokumenten zufolge hat Meta binnen weniger Monate 20 Millionen Bücher gekauft, gescannt und offenbar zerstört. (Meta, Urheberrecht)</description>
+      <pubDate>Tue, 15 Dec 2026 09:15:03 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Wenn KI-Piloten funktionieren, aber die Skalierung scheitert</title>
       <link>https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nvidia-krise-mitgehuangen-mitgefangen-2612-216138.html</guid>
       <description>Der Kursanstieg nach Jensen Huangs Rückkehr ist weitgehend verpufft. Statt Nvidias Krise zu beenden, hat Donald Trump sie bis ins Weiße Haus getragen. Ein IMHO von Tobias Költzsch (Jensen Huang, Nvidia)</description>
       <pubDate>Wed, 09 Dec 2026 11:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deutscher Entwicklerpreis: Anno 117 ist das beste deutsche Spiel 2026</title>
-      <link>https://www.golem.de/news/deutscher-entwicklerpreis-anno-117-ist-das-beste-deutsche-spiel-2026-2612-216163.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/deutscher-entwicklerpreis-anno-117-ist-das-beste-deutsche-spiel-2026-2612-216163.html</guid>
-      <description>Ubisoft Mainz gewinnt den Deutschen Entwicklerpreis. Zudem erhält Anno 117 den Preis für das beste Audiodesign. (Spiele, Aufbauspiel)</description>
-      <pubDate>Wed, 09 Dec 2026 10:51:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
