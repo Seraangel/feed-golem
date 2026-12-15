@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 10:25:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:30:53 GMT</lastBuildDate>
+    <item>
+      <title>Angriffe mit NemesIIS: Über 80 Windows-Server von US-Behörden kompromittiert</title>
+      <link>https://www.golem.de/news/angriffe-mit-nemesiis-ueber-80-windows-server-von-us-behoerden-kompromittiert-2612-216385.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/angriffe-mit-nemesiis-ueber-80-windows-server-von-us-behoerden-kompromittiert-2612-216385.html</guid>
+      <description>Windows-Systeme mit IIS-Webserver werden massenhaft mit NemesIIS-Exploits infiltriert. Mehrere Cybersicherheitsfirmen liefern nun Zahlen zum Ausmaß. (Cybercrime, Microsoft)</description>
+      <pubDate>Tue, 15 Dec 2026 10:26:06 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Eiligabend? Die 30 besten Last-Minute-Deals bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-eiligabend-die-30-besten-last-minute-deals-bei-amazon-2612-216388.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-raclette-oder-fondue-mit-diesem-kombigeraet-geht-beides-2612-216183.html</guid>
       <description>Raclette und Fondue gelten als Klassiker für die Feiertage. Ein Kombigerät erspart die Entscheidung und bereitet beides gleichzeitig zu. (Technik/Hardware)</description>
       <pubDate>Wed, 09 Dec 2026 12:38:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Softwareentwicklung: KI-Code ist schnell geschrieben, aber nicht schnell geprüft</title>
-      <link>https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html</guid>
-      <description>Wer beim Programmieren Zeit spart, kann sie bei der Fehlersuche wieder verlieren. Was aktuelle Studien Entwicklern über die Qualität von KI-Code verraten. Eine Analyse von Klaus Manhart (Softwareentwicklung, KI)</description>
-      <pubDate>Wed, 09 Dec 2026 12:30:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
