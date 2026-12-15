@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 14:30:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:30:56 GMT</lastBuildDate>
+    <item>
+      <title>Gigabitförderung: Bund gibt 1,8 Milliarden Euro für 461.000 Glasfaseranschlüsse</title>
+      <link>https://www.golem.de/news/gigabitfoerderung-bund-gibt-1-8-milliarden-euro-fuer-461-000-glasfaseranschluesse-2612-216413.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gigabitfoerderung-bund-gibt-1-8-milliarden-euro-fuer-461-000-glasfaseranschluesse-2612-216413.html</guid>
+      <description>2026 erhielten 980 Gemeinden Zuschüsse für den Ausbau des Glasfaser-Netzes. Erstmals war das neue, vereinfachte Verfahren Grundlage. (Glasfaser, Telekommunikation)</description>
+      <pubDate>Tue, 15 Dec 2026 15:24:04 GMT</pubDate>
+    </item>
     <item>
       <title>Outdoor: KI-Chatbots schicken Wanderer auf gefährliche Routen</title>
       <link>https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/vantage-data-centers-aus-fuer-milliarden-rechenzentrum-in-gross-gerau-2612-216201.html</guid>
       <description>Vantage zieht das 2,5-Milliarden-Euro-Projekt zurück. Auch Zugeständnisse bei Bauhöhe, Steuereinnahmen und Klimaschutz nutzten nichts. (Rechenzentrum, GreenIT)</description>
       <pubDate>Thu, 10 Dec 2026 06:23:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Lokales KI-Labor für Cybersecurity aufbauen</title>
-      <link>https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html</guid>
-      <description>Ein lokales KI-Labor für Cybersecurity braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Thu, 10 Dec 2026 06:15:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
