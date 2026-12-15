@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 18:11:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:20:59 GMT</lastBuildDate>
+    <item>
+      <title>Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI</title>
+      <link>https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html</guid>
+      <description>Apple erneuert Safari, Health und den Standby-Modus. Bei Siri AI und den Audio-Funktionen bleibt die EU außen vor. (iOS, Apple)</description>
+      <pubDate>Tue, 15 Dec 2026 18:18:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Star Trek - Publikumsliebling unter den neueren Serien jetzt günstiger</title>
       <link>https://www.golem.de/news/anzeige-star-trek-publikumsliebling-unter-den-neueren-serien-jetzt-guenstiger-2612-216420.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/medienpolitik-afd-regierung-will-aus-allen-rundfunkvertraegen-aussteigen-2612-216207.html</guid>
       <description>Sachsen-Anhalt will sämtliche Rundfunkstaatsverträge kündigen. Auch Privatsender und Dienste wie Youtube wären betroffen. (Politik, ARD)</description>
       <pubDate>Thu, 10 Dec 2026 08:14:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deutschland auf Platz 2: 35.000 Exchange-Server sind angreifbar</title>
-      <link>https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html</guid>
-      <description>Cyberkriminelle dringen über eine kritische Exchange-Lücke in fremde E-Mail-Postfächer ein. Auch in Deutschland sind viele Server noch ungeschützt. (Sicherheitslücke, Microsoft)</description>
-      <pubDate>Thu, 10 Dec 2026 08:08:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
