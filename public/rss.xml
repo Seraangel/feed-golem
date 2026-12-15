@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 07:16:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:25:51 GMT</lastBuildDate>
+    <item>
+      <title>Lion Swarm Autonomy: Lockheed Martin lässt koordinierten Drohnenschwarm fliegen</title>
+      <link>https://www.golem.de/news/lion-swarm-autonomy-lockheed-martin-laesst-koordinierten-drohnenschwarm-fliegen-2612-216373.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/lion-swarm-autonomy-lockheed-martin-laesst-koordinierten-drohnenschwarm-fliegen-2612-216373.html</guid>
+      <description>In North Dakota hat eine Person einen Drohnenschwarm per KI und Sprache gesteuert. Offen bleibt, wie verlässlich das System im Einsatz ist. (Drohne, Politik)</description>
+      <pubDate>Tue, 15 Dec 2026 07:21:04 GMT</pubDate>
+    </item>
     <item>
       <title>KI: Urteile mit ChatGPT bringen Richterin vor Disziplinargericht</title>
       <link>https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html</link>
@@ -202,10 +209,10 @@
       <pubDate>Mon, 14 Dec 2026 11:53:04 GMT</pubDate>
     </item>
     <item>
-      <title>AOK-Statistik: Berliner Männer zum GTA-6-Start 31 Prozent häufiger krankgeschrieben</title>
+      <title>AOK-Statistik: Junge Männer zum GTA-6-Start 31 Prozent häufiger krankgeschrieben</title>
       <link>https://www.golem.de/news/aok-statistik-junge-maenner-haben-sich-zum-gta-6-launch-31-prozent-mehr-krank-gemeldet-2612-216339.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/aok-statistik-junge-maenner-haben-sich-zum-gta-6-launch-31-prozent-mehr-krank-gemeldet-2612-216339.html</guid>
-      <description>Gerade Männer der Gen-Z freuten sich offenbar so sehr über GTA 6, dass sie spontan mit Attest arbeitsunfähig wurden. (GTA 6, Spiele)</description>
+      <description>Gerade Berliner Männer der Gen-Z freuten sich offenbar so sehr über GTA 6, dass sie spontan arbeitsunfähig wurden - mit Attest. (GTA 6, Spiele)</description>
       <pubDate>Mon, 14 Dec 2026 11:22:11 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html</guid>
       <description>Microsoft-Chef Satya Nadella fordert Unternehmen auf, KI-Systeme stärker mit Hinblick auf Kosten und nachweisbaren Ergebnissen auszuwählen. (KI, Microsoft)</description>
       <pubDate>Wed, 09 Dec 2026 09:49:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>NemesIIS: Kritische .Net-Lücke gefährdet Millionen von Windows-Systemen</title>
-      <link>https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html</guid>
-      <description>Über .Net-Anwendungen und IIS-Webserver lässt sich Schadcode auf Windows-Systeme schleusen. Erste Attacken laufen bereits. Die Angriffsfläche ist riesig. (Sicherheitslücke, Microsoft)</description>
-      <pubDate>Wed, 09 Dec 2026 09:33:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
