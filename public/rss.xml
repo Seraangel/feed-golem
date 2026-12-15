@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 06:45:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:55 GMT</lastBuildDate>
+    <item>
+      <title>KI: Urteile mit ChatGPT bringen Richterin vor Disziplinargericht</title>
+      <link>https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html</guid>
+      <description>Eine Turiner Richterin soll 27 Urteile mithilfe von KI verfasst haben. Vor dem Disziplinargericht bestreitet sie den Vorwurf. (ChatGPT, KI)</description>
+      <pubDate>Tue, 15 Dec 2026 06:58:06 GMT</pubDate>
+    </item>
     <item>
       <title>OpenAI Skydive: ChatGPT steuert jede Anwendung per Sprachbefehl</title>
       <link>https://www.golem.de/news/openai-skydive-chatgpt-steuert-jede-anwendung-per-sprachbefehl-2612-216375.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html</guid>
       <description>Über .Net-Anwendungen und IIS-Webserver lässt sich Schadcode auf Windows-Systeme schleusen. Erste Attacken laufen bereits. Die Angriffsfläche ist riesig. (Sicherheitslücke, Microsoft)</description>
       <pubDate>Wed, 09 Dec 2026 09:33:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Fritz!Repeater 3000 AX mit Wi-Fi 6 und weitere Modelle jetzt reduziert bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-fritz-repeater-3000-ax-mit-wi-fi-6-und-weitere-modelle-jetzt-reduziert-bei-amazon-2612-216170.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-fritz-repeater-3000-ax-mit-wi-fi-6-und-weitere-modelle-jetzt-reduziert-bei-amazon-2612-216170.html</guid>
-      <description>Der Fritz!Repeater 3000 AX funkt auf drei Bändern mit bis zu 4,2 GBit/s, bringt zwei Gigabit-Ports mit und ist befristet deutlich günstiger. (Technik/Hardware, Mesh)</description>
-      <pubDate>Wed, 09 Dec 2026 09:22:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
