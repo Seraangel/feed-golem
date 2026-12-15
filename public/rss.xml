@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 06:25:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:40:52 GMT</lastBuildDate>
+    <item>
+      <title>Operation Dystopia: Schlag gegen Ransomware-Gruppe Akira</title>
+      <link>https://www.golem.de/news/operation-dystopia-schlag-gegen-ransomware-gruppe-akira-2612-216369.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/operation-dystopia-schlag-gegen-ransomware-gruppe-akira-2612-216369.html</guid>
+      <description>Ermittler aus neun Ländern nahmen die Infrastruktur der Cyberkriminellen-Gruppierung Akira ins Visier. (Ransomware, Politik)</description>
+      <pubDate>Tue, 15 Dec 2026 06:35:10 GMT</pubDate>
+    </item>
     <item>
       <title>Exportkontrollen: Millisekunden-Ping soll Schmuggel mit Nvidia-Chips aufdecken</title>
       <link>https://www.golem.de/news/exportkontrollen-millisekunden-ping-soll-schmuggel-mit-nvidia-chips-aufdecken-2612-216368.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/streaming-mit-preisnachlass-neue-kombi-abos-mit-rtl-und-wow-haben-viele-nachteile-2612-216166.html</guid>
       <description>RTL bietet erstmals Kombi-Abos von RTL+ und Wow an. Die Pakete lassen sich nicht anpassen und dauerhafte Preisvorteile gibt es nicht. (RTL, Streaming)</description>
       <pubDate>Wed, 09 Dec 2026 09:17:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Probefahrt ID.Aura T6: Ein E-Auto, das VW in China wieder hoffen lässt</title>
-      <link>https://www.golem.de/news/probefahrt-id-aura-t6-ein-e-auto-das-vw-in-china-wieder-hoffen-laesst-2612-216140.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/probefahrt-id-aura-t6-ein-e-auto-das-vw-in-china-wieder-hoffen-laesst-2612-216140.html</guid>
-      <description>Ein VW lenkt uns durch das Verkehrschaos von Guangzhou. Der ID. Aura T6 zeigt, was Volkswagen in China inzwischen auch ohne Xpeng leisten kann. Ein Bericht von Dirk Kunde (VW, Elektroauto)</description>
-      <pubDate>Wed, 09 Dec 2026 08:46:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
