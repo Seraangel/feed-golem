@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 10:15:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:25:55 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Eiligabend? Die 30 besten Last-Minute-Deals bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-eiligabend-die-30-besten-last-minute-deals-bei-amazon-2612-216388.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-eiligabend-die-30-besten-last-minute-deals-bei-amazon-2612-216388.html</guid>
+      <description>30 Angebote aus Hardware, Smart Home, Haushalt, Gaming und Gadgets, die bei schneller Bestellung noch vor Weihnachten eintreffen. (Technik/Hardware)</description>
+      <pubDate>Tue, 15 Dec 2026 10:22:09 GMT</pubDate>
+    </item>
     <item>
       <title>Gearsmith: KI-generiertes Retrospiel findet Tausende Spieler auf Steam</title>
       <link>https://www.golem.de/news/gearsmith-ki-generiertes-retrospiel-findet-tausende-spieler-auf-steam-2612-216386.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html</guid>
       <description>Wer beim Programmieren Zeit spart, kann sie bei der Fehlersuche wieder verlieren. Was aktuelle Studien Entwicklern über die Qualität von KI-Code verraten. Eine Analyse von Klaus Manhart (Softwareentwicklung, KI)</description>
       <pubDate>Wed, 09 Dec 2026 12:30:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Router: Nur noch aktuelles OpenWRT bekommt Support</title>
-      <link>https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html</guid>
-      <description>Bei Routern mit OpenWRT bleibt nur noch wenig Zeit für den Wechsel auf neue Releases. Der Support für ältere Versionen soll künftig immer sofort enden. (OpenWRT, Firmware)</description>
-      <pubDate>Wed, 09 Dec 2026 12:08:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
