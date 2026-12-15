@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 12:15:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:56 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Opencode im Praxistest: Wie viel Programmierer braucht ein KI-Programmierassistent?</title>
+      <link>https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html</guid>
+      <description>Duplikate entfernen, Kundendaten sortieren: Wir stellen mehreren KI-Modellen eine einfache Aufgabe und prüfen ihre Lösungen. Ein Praxistest von Frank Hofmann und Thomas Osterried (KI, Python)</description>
+      <pubDate>Tue, 15 Dec 2026 12:31:09 GMT</pubDate>
+    </item>
     <item>
       <title>Personalausweis und Behördendokumente: Bargeld ist auf manchen deutschen Ämtern unerwünscht</title>
       <link>https://www.golem.de/news/personalausweis-und-behoerdendokumente-bargeld-ist-auf-manchen-deutschen-aemtern-unerwuenscht-2612-216395.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/tetris-effekt-wenn-der-nachbar-zur-nebenmission-in-gta-6-wird-2612-216193.html</guid>
       <description>GTA 6 beeinflusst bei manchen Spielern offenbar die Wahrnehmung des Alltags. Das Phänomen hat mitunter erfreuliche Folgen. (GTA 6, Rockstar)</description>
       <pubDate>Wed, 09 Dec 2026 15:39:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta</title>
-      <link>https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html</guid>
-      <description>Facebook und Instagram dürfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. (DSGVO, Soziales Netz)</description>
-      <pubDate>Wed, 09 Dec 2026 15:27:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
