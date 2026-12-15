@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 13:10:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:20:55 GMT</lastBuildDate>
+    <item>
+      <title>TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung</title>
+      <link>https://www.golem.de/news/tad-teslas-fahrassistent-bekommt-eu-typengenehmigung-2612-216401.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/tad-teslas-fahrassistent-bekommt-eu-typengenehmigung-2612-216401.html</guid>
+      <description>Teslas Fahrassistenzsystem hat eine EU-Typengenehmigung erhalten - ein Schritt zur EU-weiten Zulassung. (Tesla, Elektroauto)</description>
+      <pubDate>Tue, 15 Dec 2026 13:11:02 GMT</pubDate>
+    </item>
     <item>
       <title>Donald Trump: Die "verdächtig unsinnige" Fusion mit einer Fusionsfirma</title>
       <link>https://www.golem.de/news/donald-trump-die-verdaechtig-unsinnige-fusion-mit-einer-fusionsfirma-2612-216397.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-biib-multitool-kuli-mit-led-als-geschenk-jetzt-fuer-unter-14-euro-bei-amazon-2612-216189.html</guid>
       <description>Der Multitool-Kuli vereint Lampe, Glasbrecher und Flaschenöffner im Aluminiumgehäuse und ist als Weihnachtsgeschenk gerade reduziert. (Technik/Hardware, LED)</description>
       <pubDate>Wed, 09 Dec 2026 17:30:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Astronomie: Claude sucht Planet Neun und findet einen Zwergplaneten</title>
-      <link>https://www.golem.de/news/astronomie-claude-sucht-planet-neun-und-findet-einen-zwergplaneten-2612-216195.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/astronomie-claude-sucht-planet-neun-und-findet-einen-zwergplaneten-2612-216195.html</guid>
-      <description>Ein Doktorand ließ Claude nach Planet Neun suchen. Die KI fand stattdessen einen unbekannten Zwergplaneten-Kandidaten. (Astronomie, KI)</description>
-      <pubDate>Wed, 09 Dec 2026 17:14:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
