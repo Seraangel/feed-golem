@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 05:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:20:58 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: KI-Souveränität zwischen Cloud und eigener Infrastruktur</title>
+      <link>https://www.golem.de/news/anzeige-ki-souveraenitaet-zwischen-cloud-und-eigener-infrastruktur-2612-216349.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-souveraenitaet-zwischen-cloud-und-eigener-infrastruktur-2612-216349.html</guid>
+      <description>KI-Souveränität erfordert Kontrolle über Daten, Modelle und Infrastruktur. Ein Online-Workshop zeigt, wie Unternehmen technische und wirtschaftliche Alternativen bewerten. (Golem Karrierewelt, KI)</description>
+      <pubDate>Tue, 15 Dec 2026 06:15:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>Rotierende Massen: Software kann Kraftwerksturbinen ersetzen</title>
+      <link>https://www.golem.de/news/rotierende-massen-software-kann-kraftwerksturbinen-ersetzen-2612-216356.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/rotierende-massen-software-kann-kraftwerksturbinen-ersetzen-2612-216356.html</guid>
+      <description>Dem jahrzehntealten Stromnetz gehen die frequenzgebenden Turbinen aus. Simple Maßnahmen können dies kompensieren. (Energiewende, Solarenergie)</description>
+      <pubDate>Tue, 15 Dec 2026 06:15:07 GMT</pubDate>
+    </item>
     <item>
       <title>Europaparlament: Countdown zum Verbrenner-Aus und Made in Europe</title>
       <link>https://www.golem.de/news/europaparlament-countdown-zum-verbrenner-aus-und-made-in-europe-2612-216365.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/chatkontrolle-eu-verhandlungen-zur-chatkontrolle-scheitern-erneut-2612-216161.html</guid>
       <description>Die siebte Verhandlungsrunde hat am 8. Dezember ohne Ergebnis geendet. Parlament und Rat streiten weiterhin über das Scannen privater Chats. (Überwachung, Instant Messenger)</description>
       <pubDate>Wed, 09 Dec 2026 08:33:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Windows, Office, Exchange: Microsoft schließt mehr als 1.300 Sicherheitslücken</title>
-      <link>https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html</guid>
-      <description>Zwei Lücken werden bereits aktiv ausgenutzt. Microsofts Dezember-Updates sollten daher zügig eingespielt werden. (Patchday, Microsoft)</description>
-      <pubDate>Wed, 09 Dec 2026 08:03:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Huawei bringt mechanische Blutdruckmessung ans Handgelenk</title>
-      <link>https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216084.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216084.html</guid>
-      <description>Die Huawei Watch D3 kommt mit einem Mikropumpensystem, das eine verlässliche Blutdruckmessung ermöglicht - ganz ohne klassische Oberarmmanschette. (Technik/Hardware, Huawei)</description>
-      <pubDate>Wed, 09 Dec 2026 08:00:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
