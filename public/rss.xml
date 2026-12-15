@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 07:56:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:10:53 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Wenn KI-Piloten funktionieren, aber die Skalierung scheitert</title>
+      <link>https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html</guid>
+      <description>KI-Piloten überzeugen, doch im produktiven Betrieb entstehen neue Risiken. Warum Infrastruktur, Security und Datenkontrolle über den Erfolg entscheiden. (Telekom, KI)</description>
+      <pubDate>Tue, 15 Dec 2026 08:06:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>Altersvorsorgedepot: Trade Republic macht sich zum Rentenversicherer</title>
+      <link>https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html</guid>
+      <description>Der Neobroker sichert Altersvorsorgedepots künftig selbst ab. Zur Wahl stehen eine 80-Prozent-Garantie und lebenslange Rente. (Versicherung, Wirtschaft)</description>
+      <pubDate>Tue, 15 Dec 2026 08:02:11 GMT</pubDate>
+    </item>
     <item>
       <title>Mailbird Next: Malware per Update an Windows-Systeme verteilt</title>
       <link>https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/deutscher-entwicklerpreis-anno-117-ist-das-beste-deutsche-spiel-2026-2612-216163.html</guid>
       <description>Ubisoft Mainz gewinnt den Deutschen Entwicklerpreis. Zudem erhält Anno 117 den Preis für das beste Audiodesign. (Spiele, Aufbauspiel)</description>
       <pubDate>Wed, 09 Dec 2026 10:51:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rockstar Games: GTA 6 erscheint überraschend auf einer weiteren Plattform</title>
-      <link>https://www.golem.de/news/rockstar-games-gta-6-erscheint-ueberraschend-auf-einer-weiteren-plattform-2612-216172.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rockstar-games-gta-6-erscheint-ueberraschend-auf-einer-weiteren-plattform-2612-216172.html</guid>
-      <description>Auf eine PC-Version von GTA 6 müssen Interessenten warten. Dafür lässt sich GTA 6 ab sofort auf ausgewählten Fernsehern spielen. (GTA 6, Samsung)</description>
-      <pubDate>Wed, 09 Dec 2026 10:38:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Suspend to RAM: Neuer Stand-by-Modus schaltet Raspberry Pi 5 schneller ein</title>
-      <link>https://www.golem.de/news/suspend-to-ram-neuer-stand-by-modus-schaltet-raspberry-pi-5-schneller-ein-2612-216171.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/suspend-to-ram-neuer-stand-by-modus-schaltet-raspberry-pi-5-schneller-ein-2612-216171.html</guid>
-      <description>Der Modus Suspend to RAM soll zudem recht wenig Energie benötigen und kann bereits beim Raspberry Pi 5 ausprobiert werden. (Raspberry Pi, DIY - Do it yourself)</description>
-      <pubDate>Wed, 09 Dec 2026 10:22:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
