@@ -11,9 +11,16 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:46:00 GMT</lastBuildDate>
     <item>
-      <title>Einzelhandel: Cyberangriff kostet Woolworths 180 Millionen Dollar Umsatz</title>
+      <title>Raketenabwehr: Bundeswehr will Raketenstarts aus dem All erkennen</title>
+      <link>https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html</guid>
+      <description>Satelliten sollen ballistische Raketen schon beim Start erkennen. Der Haushaltsausschuss soll heute über 2,7 Milliarden Euro entscheiden. (Bundeswehr, Politik)</description>
+      <pubDate>Wed, 16 Dec 2026 07:43:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>Einzelhandel: Cyberangriff kostet Woolworths 180 Millionen australische Dollar Umsatz</title>
       <link>https://www.golem.de/news/einzelhandel-cyberangriff-kostet-woolworths-180-millionen-dollar-umsatz-2612-216432.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/einzelhandel-cyberangriff-kostet-woolworths-180-millionen-dollar-umsatz-2612-216432.html</guid>
       <description>Ein Cyberangriff hat Australiens größte Supermarktkette Woolworths rund 180 Millionen Dollar Umsatz gekostet. (Cybercrime, Security)</description>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/quality-jobs-act-eu-will-kuendigungen-durch-algorithmen-verbieten-2612-216212.html</guid>
       <description>Laut einem durchgesickerten Entwurf sollen Beschäftigte auch Entscheidungen der Software anfechten können, die ihre Arbeit steuert. (Politik, KI)</description>
       <pubDate>Thu, 10 Dec 2026 09:33:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Digitale Identität: Estland stellt Verschlüsselung für die EU-Wallet infrage</title>
-      <link>https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html</guid>
-      <description>Die digitale Brieftasche der EU ist noch nicht eingeführt, doch Estland hält die dafür vorgesehene Kryptografiemethode bereits für überholt. (EUDI-Wallet, KI)</description>
-      <pubDate>Thu, 10 Dec 2026 09:20:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
