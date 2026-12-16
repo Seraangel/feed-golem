@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 08:50:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:20:53 GMT</lastBuildDate>
+    <item>
+      <title>KI-gestützte Cyberangriffe: GPT-6 Cyber macht unterschätzte Sicherheitslücken deutlich gefährlicher</title>
+      <link>https://www.golem.de/news/ki-gestuetzte-cyberangriffe-gpt-6-cyber-macht-unterschaetzte-sicherheitsluecken-deutlich-gefaehrlicher-2612-216440.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-gestuetzte-cyberangriffe-gpt-6-cyber-macht-unterschaetzte-sicherheitsluecken-deutlich-gefaehrlicher-2612-216440.html</guid>
+      <description>Das KI-Modell wertet den aktuellen Zustand des angegriffenen Programms aus und verändert dynamisch seine Vorgehensweise. (KI, Sicherheitslücke)</description>
+      <pubDate>Wed, 16 Dec 2026 09:19:02 GMT</pubDate>
+    </item>
     <item>
       <title>Spieleentwicklung: KI-Vision von Epic führt zu Kurssturz bei Take-Two</title>
       <link>https://www.golem.de/news/spieleentwicklung-ki-vision-von-epic-fuehrt-zu-kurssturz-bei-take-two-2612-216439.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html</guid>
       <description>NemesIIS wird zum Security-Desaster: Einem Forscher zufolge werden online erreichbare Windows-Systeme mit IIS-Webserver gerade "regelrecht bombardiert". Eine Analyse von Marc Stöckel (Sicherheitslücke, Microsoft)</description>
       <pubDate>Thu, 10 Dec 2026 10:49:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Projekt Nyx: Anduril soll Wingman-Drohnen für britische Apaches bauen</title>
-      <link>https://www.golem.de/news/projekt-nyx-anduril-soll-wingman-drohnen-fuer-britische-apaches-bauen-2612-216216.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/projekt-nyx-anduril-soll-wingman-drohnen-fuer-britische-apaches-bauen-2612-216216.html</guid>
-      <description>Das US-Rüstungsunternehmen Anduril soll im britischen Projekt Nyx unbemannte Begleiter für Apache-Kampfhubschrauber entwickeln. (Drohne, Politik)</description>
-      <pubDate>Thu, 10 Dec 2026 10:37:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
