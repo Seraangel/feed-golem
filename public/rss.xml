@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 09:20:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:31:14 GMT</lastBuildDate>
+    <item>
+      <title>Hapag-Lloyds IT-Chef über Cloudumstieg: "Du kannst dir nicht erlauben, das auch nur für ein paar Stunden abzuschalten"</title>
+      <link>https://www.golem.de/news/hapag-lloyds-it-chef-ueber-cloudumstieg-du-kannst-dir-nicht-erlauben-das-auch-nur-fuer-ein-paar-stunden-abzuschalten-2612-216405.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hapag-lloyds-it-chef-ueber-cloudumstieg-du-kannst-dir-nicht-erlauben-das-auch-nur-fuer-ein-paar-stunden-abzuschalten-2612-216405.html</guid>
+      <description>Wie modernisiert eine der größten Reedereien der Welt ihre IT, ohne den laufenden Betrieb zu gefährden? Hapag-Lloyds IT-Direktor Patrick Briest erklärt sein Vorgehen bei der Cloudmigration. (Chefs von Devs, Security)</description>
+      <pubDate>Wed, 16 Dec 2026 09:30:06 GMT</pubDate>
+    </item>
     <item>
       <title>KI-gestützte Cyberangriffe: GPT-6 Cyber macht unterschätzte Sicherheitslücken deutlich gefährlicher</title>
       <link>https://www.golem.de/news/ki-gestuetzte-cyberangriffe-gpt-6-cyber-macht-unterschaetzte-sicherheitsluecken-deutlich-gefaehrlicher-2612-216440.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-smartphone-und-smartwatch-von-xiaomi-im-tarif-bei-blau-fuer-1-euro-sichern-2612-216223.html</guid>
       <description>Der Mobilfunkanbieter Blau bietet zu Weihnachten ein Xiaomi-Paket aus Smartphone und Smartwatch im Tarif für lediglich 1 Euro Anzahlung. (Blau.de, Mobilfunk)</description>
       <pubDate>Thu, 10 Dec 2026 10:55:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Angriffe auf NemesIIS: Tausende Windows-Server innerhalb von Stunden gekapert</title>
-      <link>https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html</guid>
-      <description>NemesIIS wird zum Security-Desaster: Einem Forscher zufolge werden online erreichbare Windows-Systeme mit IIS-Webserver gerade "regelrecht bombardiert". Eine Analyse von Marc Stöckel (Sicherheitslücke, Microsoft)</description>
-      <pubDate>Thu, 10 Dec 2026 10:49:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
