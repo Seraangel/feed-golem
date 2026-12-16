@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 10:20:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:35:55 GMT</lastBuildDate>
+    <item>
+      <title>Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein</title>
+      <link>https://www.golem.de/news/firmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/firmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html</guid>
+      <description>Ein saturierter 16-Bit-Zähler bei einigen SSDs verursacht drastische Leistungseinbrüche. Micron selbst hilft teils nur über Umwege. (Solid State Drive, Speichermedien)</description>
+      <pubDate>Wed, 16 Dec 2026 10:31:08 GMT</pubDate>
+    </item>
     <item>
       <title>Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten</title>
       <link>https://www.golem.de/news/microverdi-micros-elektrischer-mini-suv-pickup-buggy-soll-ab-15-000-euro-kosten-2612-216446.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/open-source-libreoffice-verzeichnet-deutlich-mehr-downloads-und-spenden-2612-216222.html</guid>
       <description>Die Document Foundation führt den Anstieg auf das wachsende Interesse an digitaler Souveränität zurück. Auch bei den Spenden gibt es einen Rekord. (Libreoffice, Microsoft)</description>
       <pubDate>Thu, 10 Dec 2026 11:41:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Windows Phone und Metro: Dokumentation erinnert sich an Microsofts größten Flop</title>
-      <link>https://www.golem.de/news/kacheln-statt-startmenue-dokumentation-erinnert-sich-an-metro-und-windows-phone-zurueck-2612-216226.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kacheln-statt-startmenue-dokumentation-erinnert-sich-an-metro-und-windows-phone-zurueck-2612-216226.html</guid>
-      <description>Die lange Doku auf Youtube erklärt den Aufstieg und den Untergang des Metro-Designs und wie es im modernen Windows verlorengegangen ist. (Windows 11, Microsoft)</description>
-      <pubDate>Thu, 10 Dec 2026 11:26:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
