@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 06:25:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:55 GMT</lastBuildDate>
+    <item>
+      <title>Einzelhandel: Cyberangriff kostet Woolworths 180 Millionen Dollar Umsatz</title>
+      <link>https://www.golem.de/news/einzelhandel-cyberangriff-kostet-woolworths-180-millionen-dollar-umsatz-2612-216432.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/einzelhandel-cyberangriff-kostet-woolworths-180-millionen-dollar-umsatz-2612-216432.html</guid>
+      <description>Ein Cyberangriff hat Australiens größte Supermarktkette Woolworths rund 180 Millionen Dollar Umsatz gekostet. (Cybercrime, Security)</description>
+      <pubDate>Wed, 16 Dec 2026 06:46:03 GMT</pubDate>
+    </item>
     <item>
       <title>Digitaler Führerschein: Autovermietungen warten auf die Eudi-Wallet</title>
       <link>https://www.golem.de/news/digitaler-fuehrerschein-autovermietungen-warten-auf-die-eudi-wallet-2612-216427.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html</guid>
       <description>Die digitale Brieftasche der EU ist noch nicht eingeführt, doch Estland hält die dafür vorgesehene Kryptografiemethode bereits für überholt. (EUDI-Wallet, KI)</description>
       <pubDate>Thu, 10 Dec 2026 09:20:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Colossus 2: Satellit misst Stickoxid-Wolke über Musks KI-Rechenzentrum</title>
-      <link>https://www.golem.de/news/colossus-2-satellit-misst-stickoxid-wolke-ueber-musks-ki-rechenzentrum-2612-216210.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/colossus-2-satellit-misst-stickoxid-wolke-ueber-musks-ki-rechenzentrum-2612-216210.html</guid>
-      <description>Gasturbinen für Musks KI-Rechenzentrum stoßen laut einer Studie rund 19-mal mehr Stickoxide aus als vorgesehen. (Rechenzentrum, Satelliten)</description>
-      <pubDate>Thu, 10 Dec 2026 08:52:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
