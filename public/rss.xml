@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 16:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:26:11 GMT</lastBuildDate>
+    <item>
+      <title>Saudi-Arabien: Electronic Arts soll in Savvy Entertainment aufgehen</title>
+      <link>https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html</guid>
+      <description>Saudi-Arabiens Staatsfonds PIF bündelt seine Spielefirmen. Neben EA gehört auch der in Köln gegründete E-Sport-Veranstalter ESL dazu. (Electronic Arts, Spiele)</description>
+      <pubDate>Wed, 16 Dec 2026 16:21:07 GMT</pubDate>
+    </item>
     <item>
       <title>Superheat I2C: Startup stellt GPU-beheizten Wasserboiler vor</title>
       <link>https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html</guid>
       <description>Erstmals sind Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur öffentlich geworden. (Telekom, Huawei)</description>
       <pubDate>Thu, 10 Dec 2026 17:52:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mit KI bestehende Software ohne Programmierung nachbauen</title>
-      <link>https://www.golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html</guid>
-      <description>Reverse Engineering mit KI ermöglicht den Nachbau von Software ohne Programmierkenntnisse. Ein Online-Workshop vermittelt die Methode anhand praktischer Übungen. (Golem Karrierewelt, Programmiersprachen)</description>
-      <pubDate>Thu, 10 Dec 2026 17:50:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
