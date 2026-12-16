@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 13:31:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:50:54 GMT</lastBuildDate>
+    <item>
+      <title>Kernfusion: Rätsel der Plasmastabilisierung in Fusionsreaktoren gelöst</title>
+      <link>https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html</guid>
+      <description>Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. (Kernfusion, Supercomputer)</description>
+      <pubDate>Wed, 16 Dec 2026 13:46:10 GMT</pubDate>
+    </item>
     <item>
       <title>Von Openoffice bis Virtualbox: Was Oracle kaufen, aber nicht kontrollieren kann</title>
       <link>https://www.golem.de/news/von-openoffice-bis-virtualbox-was-oracle-kaufen-aber-nicht-kontrollieren-kann-2612-216450.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-schnelles-internet-mit-1-000-mbit-s-bei-deutsche-glasfaser-fuer-9-99-euro-im-monat-2612-216235.html</guid>
       <description>Deutsche Glasfaser bietet einen speziellen Festtags-Deal: der DG giga mit 1.000 MBit/s kostet ein Jahr lang nur 9,99 Euro im Monat. (Deutsche Glasfaser, Glasfaser)</description>
       <pubDate>Thu, 10 Dec 2026 13:57:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Energiepaket: So wird erneuerbare Energie künftig gefördert</title>
-      <link>https://www.golem.de/news/energiepaket-so-wird-erneuerbare-energie-kuenftig-gefoerdert-2612-216234.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/energiepaket-so-wird-erneuerbare-energie-kuenftig-gefoerdert-2612-216234.html</guid>
-      <description>Gegen den Widerstand von Wirtschaftsministerin Reiche beschließt der Bundestag eine Förderung von Solaranlagen. Doch die Einspeiseleistung wird gekappt. Ein Bericht von Friedhelm Greis (Energiewende, Rechenzentrum)</description>
-      <pubDate>Thu, 10 Dec 2026 13:55:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
