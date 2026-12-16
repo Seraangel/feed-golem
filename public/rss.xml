@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 08:15:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:25:54 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt</title>
+      <link>https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html</guid>
+      <description>Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben. (Jensen Huang, Nvidia)</description>
+      <pubDate>Wed, 16 Dec 2026 08:21:10 GMT</pubDate>
+    </item>
     <item>
       <title>1 TByte in zehn Minuten: Googles KI-Agent schreibt SSDs im Rekordtempo voll</title>
       <link>https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html</guid>
       <description>Das Freiburger KI-Unternehmen Black Forest Labs soll über den Kauf von Mimic Robotics verhandeln und den Einstieg in die Robotik planen. (KI, Roboter)</description>
       <pubDate>Thu, 10 Dec 2026 10:11:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google Minis: KI-Helfer bekommen eigene E-Mail-Adressen</title>
-      <link>https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html</guid>
-      <description>Google führt Gemini-Minis für Workspace ein. Die KI-Agenten sollen Aufgaben selbstständig abarbeiten. (Gemini, Google)</description>
-      <pubDate>Thu, 10 Dec 2026 09:59:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
