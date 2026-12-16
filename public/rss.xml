@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 07:55:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:05:51 GMT</lastBuildDate>
+    <item>
+      <title>Admin-Zugriff möglich: Kritische VMware-Lücke wird aktiv ausgenutzt</title>
+      <link>https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html</guid>
+      <description>Eine kritische Sicherheitslücke gefährdet mehrere VMware-Produkte. Anfällige Systeme werden mittels KI in Sekundenschnelle infiltriert. (Sicherheitslücke, Virtualisierung)</description>
+      <pubDate>Wed, 16 Dec 2026 08:02:04 GMT</pubDate>
+    </item>
     <item>
       <title>Simsalasim: Unbegrenzte Datenflatrate für 10 Euro startet in Kürze mit Rewards</title>
       <link>https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ubisoft-tencent-steckt-weitere-448-millionen-euro-in-far-cry-co-2612-216214.html</guid>
       <description>Der chinesische Konzern baut seinen Anteil an der für Assassin's Creed, Far Cry und Rainbow Six zuständigen Tochterfirma Vantage Studios aus. (Ubisoft, Far Cry)</description>
       <pubDate>Thu, 10 Dec 2026 09:46:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Sonoff Zigbee-Temperatur- und Feuchtigkeitssensor jetzt nur rund 11 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-sonoff-zigbee-temperatur-und-feuchtigkeitssensor-jetzt-nur-rund-11-euro-bei-amazon-2612-216215.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-sonoff-zigbee-temperatur-und-feuchtigkeitssensor-jetzt-nur-rund-11-euro-bei-amazon-2612-216215.html</guid>
-      <description>Der Sonoff SNZB-02D misst Temperatur und Luftfeuchtigkeit präzise, zeigt sie auf dem Display und in der App an und ist befristet günstiger. (Technik/Hardware, Smart Home)</description>
-      <pubDate>Thu, 10 Dec 2026 09:37:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
