@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 12:25:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:31:14 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Karriere in der Softwareentwicklung: Wie man noch Seniorentwickler wird, wenn KI die Juniorarbeit übernimmt</title>
+      <link>https://www.golem.de/news/karriere-in-der-softwareentwicklung-wie-man-noch-seniorentwickler-wird-wenn-ki-die-juniorarbeit-uebernimmt-2612-216417.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/karriere-in-der-softwareentwicklung-wie-man-noch-seniorentwickler-wird-wenn-ki-die-juniorarbeit-uebernimmt-2612-216417.html</guid>
+      <description>70 Prozent weniger Einstiegsstellen in der Softwareentwicklung: Wir rechnen vor, was es kostet, Juniors auszubilden und Seniors später einzukaufen. Eine Analyse von Benedikt Matthes (KI, Server)</description>
+      <pubDate>Wed, 16 Dec 2026 12:30:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Reiserouter von GL.iNet mit Wi-Fi 7 zum Tiefpreis bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-reiserouter-von-gl-inet-mit-wi-fi-7-zum-tiefpreis-bei-amazon-2612-216453.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/space-grade-linux-die-raumfahrt-bekommt-eine-eigene-linux-plattform-2612-216232.html</guid>
       <description>Eine von der Linux Foundation gepflegte Linux-Distribution soll Wissen zusammenbringen und die Entwicklung von Raumfahrzeugen vereinfachen. (Linux Foundation, Computer)</description>
       <pubDate>Thu, 10 Dec 2026 12:47:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Smart Home: Mit einem Go-Programm die Belegung im Waschsalon prüfen</title>
-      <link>https://www.golem.de/news/smart-home-mit-einem-go-programm-die-belegung-im-waschsalon-pruefen-2612-216221.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/smart-home-mit-einem-go-programm-die-belegung-im-waschsalon-pruefen-2612-216221.html</guid>
-      <description>Bevor er Wäsche wäscht, prüft unser Autor die Aktivität im Waschsalon anhand eines Go-Programms, das einen Tapo-Bewegungsmelder abfragt. Eine Anleitung von Michael Schilli (Smart Home, Python)</description>
-      <pubDate>Thu, 10 Dec 2026 12:30:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
