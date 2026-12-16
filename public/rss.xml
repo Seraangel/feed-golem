@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 08:25:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:35:58 GMT</lastBuildDate>
+    <item>
+      <title>IT-Sicherheit in Kommunen: Spielerisch gegen den Ernstfall</title>
+      <link>https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html</guid>
+      <description>Virtuell auf den Watzmann steigen und dabei Cyberangriffe abwehren: Zwei Projekte zeigen, wie Kommunen sicherer werden. Denn noch nie mussten Kommunen so viele Cyberangriffe abwehren wie heutzutage. Ein Bericht von Gerd Mischler (Security, Phishing)</description>
+      <pubDate>Wed, 16 Dec 2026 08:30:03 GMT</pubDate>
+    </item>
     <item>
       <title>Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt</title>
       <link>https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/mel-brooks-trailer-von-spaceballs-2-macht-sich-ueber-dune-marvel-und-avatar-lustig-2612-216218.html</guid>
       <description>Mel Brooks selbst ist im kommenden Spaceballs: The New One zu sehen. Und Lord Helmchen fliegt in einem penisförmigen Raumschiff durchs All. (Star Wars, DIY - Do it yourself)</description>
       <pubDate>Thu, 10 Dec 2026 10:24:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mimic Robotics: Black Forest Labs schielt auf Roboter</title>
-      <link>https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html</guid>
-      <description>Das Freiburger KI-Unternehmen Black Forest Labs soll über den Kauf von Mimic Robotics verhandeln und den Einstieg in die Robotik planen. (KI, Roboter)</description>
-      <pubDate>Thu, 10 Dec 2026 10:11:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
