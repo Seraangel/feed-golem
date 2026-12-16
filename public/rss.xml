@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 12:31:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:45:56 GMT</lastBuildDate>
+    <item>
+      <title>G20-Gipfel: USA und China wollen bei Halbleitern kooperieren</title>
+      <link>https://www.golem.de/news/g20-gipfel-usa-und-china-wollen-bei-halbleitern-kooperieren-2612-216455.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/g20-gipfel-usa-und-china-wollen-bei-halbleitern-kooperieren-2612-216455.html</guid>
+      <description>Zuletzt verschärften die USA Beschränkungen bei Chips und Halbleiterfertigung. Trump und Xi sollen nun eine engere Zusammenarbeit vereinbart haben. (China, Nvidia)</description>
+      <pubDate>Wed, 16 Dec 2026 12:43:07 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Karriere in der Softwareentwicklung: Wie man noch Seniorentwickler wird, wenn KI die Juniorarbeit übernimmt</title>
       <link>https://www.golem.de/news/karriere-in-der-softwareentwicklung-wie-man-noch-seniorentwickler-wird-wenn-ki-die-juniorarbeit-uebernimmt-2612-216417.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-powerbank-mit-10-000-mah-45-w-kabel-zum-sparpreis-bei-amazon-2612-216233.html</guid>
       <description>Eine beliebte Powerbank von Iniu mit 10.000 mAh, 45 W drei Anschlüssen und abnehmbarem USB-C-Kabel ist bei Amazon reduziert. (Technik/Hardware)</description>
       <pubDate>Thu, 10 Dec 2026 13:28:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Space Grade Linux: Die Raumfahrt bekommt eine eigene Linux-Plattform</title>
-      <link>https://www.golem.de/news/space-grade-linux-die-raumfahrt-bekommt-eine-eigene-linux-plattform-2612-216232.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/space-grade-linux-die-raumfahrt-bekommt-eine-eigene-linux-plattform-2612-216232.html</guid>
-      <description>Eine von der Linux Foundation gepflegte Linux-Distribution soll Wissen zusammenbringen und die Entwicklung von Raumfahrzeugen vereinfachen. (Linux Foundation, Computer)</description>
-      <pubDate>Thu, 10 Dec 2026 12:47:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
