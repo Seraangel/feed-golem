@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 10:35:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:51:05 GMT</lastBuildDate>
+    <item>
+      <title>Wärmewende: Erdbecken speichert Wärme für den Winter</title>
+      <link>https://www.golem.de/news/waermewende-erdbecken-speichert-waerme-fuer-den-winter-2612-216448.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/waermewende-erdbecken-speichert-waerme-fuer-den-winter-2612-216448.html</guid>
+      <description>Einer der weltweit größten Erdbeckenspeicher wird in Kassel gebaut. Er soll nicht benötigte Wärme aus dem Sommer im Winter verfügbar machen. (Energiewende, Strom)</description>
+      <pubDate>Wed, 16 Dec 2026 10:50:10 GMT</pubDate>
+    </item>
     <item>
       <title>Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein</title>
       <link>https://www.golem.de/news/firmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-usb-ssd-stick-mit-256-gbyte-und-2-in-1-design-fuer-unter-43-euro-2612-216227.html</guid>
       <description>256 GByte Speicher, zwei USB-Anschlüsse und bis zu 560 MByte pro Sekunde: Die kompakte SP05 von Move Speed ist bei Amazon wieder reduziert. (Solid State Drive, Speichermedien)</description>
       <pubDate>Thu, 10 Dec 2026 11:43:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Open Source: Libreoffice kommt im November auf fast sechs Millionen Downloads</title>
-      <link>https://www.golem.de/news/open-source-libreoffice-verzeichnet-deutlich-mehr-downloads-und-spenden-2612-216222.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/open-source-libreoffice-verzeichnet-deutlich-mehr-downloads-und-spenden-2612-216222.html</guid>
-      <description>Die Document Foundation führt den Anstieg auf das wachsende Interesse an digitaler Souveränität zurück. Auch bei den Spenden gibt es einen Rekord. (Libreoffice, Microsoft)</description>
-      <pubDate>Thu, 10 Dec 2026 11:41:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
