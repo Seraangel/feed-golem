@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 08:05:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:15:52 GMT</lastBuildDate>
+    <item>
+      <title>1 TByte in zehn Minuten: Googles KI-Agent schreibt SSDs im Rekordtempo voll</title>
+      <link>https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html</guid>
+      <description>Ein Logging-Fehler in Googles KI-Werkzeug Antigravity schreibt Protokolle ständig komplett neu. Für die Desktop-App gibt es daher ein Update. (Google, Speichermedien)</description>
+      <pubDate>Wed, 16 Dec 2026 08:13:09 GMT</pubDate>
+    </item>
     <item>
       <title>Admin-Zugriff möglich: Kritische VMware-Lücke wird aktiv ausgenutzt</title>
       <link>https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html</guid>
       <description>Google führt Gemini-Minis für Workspace ein. Die KI-Agenten sollen Aufgaben selbstständig abarbeiten. (Gemini, Google)</description>
       <pubDate>Thu, 10 Dec 2026 09:59:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ubisoft: Tencent steckt weitere 448 Millionen Euro in Far Cry &amp; Co</title>
-      <link>https://www.golem.de/news/ubisoft-tencent-steckt-weitere-448-millionen-euro-in-far-cry-co-2612-216214.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ubisoft-tencent-steckt-weitere-448-millionen-euro-in-far-cry-co-2612-216214.html</guid>
-      <description>Der chinesische Konzern baut seinen Anteil an der für Assassin's Creed, Far Cry und Rainbow Six zuständigen Tochterfirma Vantage Studios aus. (Ubisoft, Far Cry)</description>
-      <pubDate>Thu, 10 Dec 2026 09:46:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
