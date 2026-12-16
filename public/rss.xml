@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 15:50:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:05:56 GMT</lastBuildDate>
+    <item>
+      <title>Superheat I2C: Startup stellt GPU-beheizten Wasserboiler vor</title>
+      <link>https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html</guid>
+      <description>Der Boiler soll mit der Abwärme von KI-Inferenz Wasser erhitzen. Die Ankündigung wirft allerdings einige Fragen auf, und Kunden könnten draufzahlen. (KI, Computer)</description>
+      <pubDate>Wed, 16 Dec 2026 16:04:10 GMT</pubDate>
+    </item>
     <item>
       <title>Die Jagd nach Gollum: Trailer des Herr-der-Ringe-Films zeigt neuen Schauspieler für Aragorn</title>
       <link>https://www.golem.de/news/die-jagd-nach-gollum-trailer-des-herr-der-ringe-films-zeigt-neuen-schauspieler-fuer-aragorn-2612-216470.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html</guid>
       <description>Reverse Engineering mit KI ermöglicht den Nachbau von Software ohne Programmierkenntnisse. Ein Online-Workshop vermittelt die Methode anhand praktischer Übungen. (Golem Karrierewelt, Programmiersprachen)</description>
       <pubDate>Thu, 10 Dec 2026 17:50:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Needit Drive One Pro Verkehrsassistent jetzt für unter 60 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-needit-drive-one-pro-verkehrsassistent-jetzt-fuer-unter-60-euro-bei-amazon-2612-216242.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-needit-drive-one-pro-verkehrsassistent-jetzt-fuer-unter-60-euro-bei-amazon-2612-216242.html</guid>
-      <description>Der Needit Drive One Pro warnt vor Staus, Baustellen und Gefahrenstellen, bindet sich in Carplay ein und ist zur Ferienzeit günstiger. (Technik/Hardware, Carplay)</description>
-      <pubDate>Thu, 10 Dec 2026 17:30:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
