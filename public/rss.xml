@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 09:31:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:50:56 GMT</lastBuildDate>
+    <item>
+      <title>Sandbox-Ausbruch: Zero-Day-Exploit ermöglicht App-Datenklau unter iOS</title>
+      <link>https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html</guid>
+      <description>Eine bösartige App kann unter iOS aus ihrer Sandbox ausbrechen und Daten anderer Anwendungen abgreifen. Apple weiß wohl seit Monaten davon. (Sicherheitslücke, Apple)</description>
+      <pubDate>Wed, 16 Dec 2026 09:47:03 GMT</pubDate>
+    </item>
     <item>
       <title>Hapag-Lloyds IT-Chef über Cloudumstieg: "Du kannst dir nicht erlauben, das auch nur für ein paar Stunden abzuschalten"</title>
       <link>https://www.golem.de/news/hapag-lloyds-it-chef-ueber-cloudumstieg-du-kannst-dir-nicht-erlauben-das-auch-nur-fuer-ein-paar-stunden-abzuschalten-2612-216405.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/christian-angermayer-ein-netzwerker-zwischen-tech-geld-und-politischer-macht-2612-216181.html</guid>
       <description>Der deutsche Mitbegründer der Enhanced Games investiert in psychedelische Substanzen, künstliche Intelligenz und Doping-Sport. Seine vielen Kontakte reichen bis nach Russland. Eine Kolumne von Claudia Zettel (Tech-Bro-Watchblog, Politik)</description>
       <pubDate>Thu, 10 Dec 2026 11:00:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Smartphone und Smartwatch von Xiaomi im Tarif bei Blau für 1 Euro sichern</title>
-      <link>https://www.golem.de/news/anzeige-smartphone-und-smartwatch-von-xiaomi-im-tarif-bei-blau-fuer-1-euro-sichern-2612-216223.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-smartphone-und-smartwatch-von-xiaomi-im-tarif-bei-blau-fuer-1-euro-sichern-2612-216223.html</guid>
-      <description>Der Mobilfunkanbieter Blau bietet zu Weihnachten ein Xiaomi-Paket aus Smartphone und Smartwatch im Tarif für lediglich 1 Euro Anzahlung. (Blau.de, Mobilfunk)</description>
-      <pubDate>Thu, 10 Dec 2026 10:55:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
