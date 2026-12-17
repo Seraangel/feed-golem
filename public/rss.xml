@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 15:25:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:55:55 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Flipper Zero zum Tiefstpreis bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-flipper-zero-zum-tiefstpreis-bei-amazon-2612-216509.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-flipper-zero-zum-tiefstpreis-bei-amazon-2612-216509.html</guid>
+      <description>Was normalerweise mehrere spezialisierte Geräte erfordert, erledigt der Flipper Zero im Taschenformat. Bei Amazon kostet er rund 152 Euro. (Technik/Hardware, Amazon)</description>
+      <pubDate>Thu, 17 Dec 2026 15:40:10 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Vertikale Maus mit kabelloser Verbindung für 18,69 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-vertikale-maus-mit-kabelloser-verbindung-fuer-18-69-euro-bei-amazon-2612-216514.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-begehrter-gaming-monitor-von-lenovo-reduziert-bei-amazon-2612-216287.html</guid>
       <description>Den Gaming-Monitor Lenovo Legion 27QD-10 mit 27''-IPS-Display, QHD-Auflösung, 240 Hz und HDMI 2.1 gibt es zum Aktionspreis bei Amazon. (Lenovo, Technik/Hardware)</description>
       <pubDate>Fri, 11 Dec 2026 16:05:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht</title>
-      <link>https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html</guid>
-      <description>Github ist bei seiner Spendenplattform ein extrem kurioser Fehler unterlaufen. Das Problem war seit über zwei Jahren bekannt. (Softwareentwicklung, Open Source)</description>
-      <pubDate>Fri, 11 Dec 2026 15:56:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
