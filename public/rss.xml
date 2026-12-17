@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 16:45:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:55:49 GMT</lastBuildDate>
+    <item>
+      <title>Bundesnetzagentur: Bis zu 25 GW Kraftwerksleistung fehlen bald</title>
+      <link>https://www.golem.de/news/bundesnetzagentur-bis-zu-25-gw-kraftwerksleistung-fehlen-bald-2612-216521.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bundesnetzagentur-bis-zu-25-gw-kraftwerksleistung-fehlen-bald-2612-216521.html</guid>
+      <description>Laut Bundesnetzagentur werden in wenigen Jahren enorme Kapazitäten fehlen. Allerdings sind die Prognosen sehr vorsichtig gehalten. (Energiewende, Elektromobilität)</description>
+      <pubDate>Thu, 17 Dec 2026 16:52:03 GMT</pubDate>
+    </item>
     <item>
       <title>Halbleiterfertigung: TSMC baut Fab in Texas, Intel baut Packaging aus</title>
       <link>https://www.golem.de/news/halbleiterfertigung-tsmc-baut-fab-in-texas-intel-baut-packaging-aus-2612-216520.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-beliebtes-universal-akku-ladegeraet-jetzt-fuer-unter-23-euro-bei-amazon-2612-216297.html</guid>
       <description>Das Bonai Universal-Ladegerät lädt Akkus von AAA bis D sowie 9-Volt-Blöcke, zeigt den Fortschritt pro Schacht und frischt alte Zellen auf. (Technik/Hardware)</description>
       <pubDate>Fri, 11 Dec 2026 17:15:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trace Act: US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China</title>
-      <link>https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html</guid>
-      <description>Zwei US-Abgeordnete wollen offene KI-Modelle aus China nur noch gegen Registrierung freigeben. Das träfe etwa Qwen von Alibaba. (KI, Datenschutz)</description>
-      <pubDate>Fri, 11 Dec 2026 17:00:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
