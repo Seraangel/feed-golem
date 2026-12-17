@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 17:56:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:21:06 GMT</lastBuildDate>
+    <item>
+      <title>Digitalisierung: Führerschein kommt in die i-Kfz-App</title>
+      <link>https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html</guid>
+      <description>Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. (E-Personalausweis, Bitkom)</description>
+      <pubDate>Thu, 17 Dec 2026 06:19:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Mit KI Software nachbauen - ohne Programmierkenntnisse</title>
+      <link>https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html</guid>
+      <description>Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Thu, 17 Dec 2026 06:15:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Dyson-Sauger nur noch heute reduziert, Alternative kostet befristet 133 Euro</title>
       <link>https://www.golem.de/news/anzeige-dyson-sauger-nur-noch-heute-reduziert-alternative-kostet-befristet-133-euro-2612-216472.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/chip-schmuggel-nach-china-nvidia-will-bestimmte-ki-systeme-kuenftig-nicht-mehr-verkaufen-2612-216260.html</guid>
       <description>Cloudanbieter sollen Daten zu Endkunden an Nvidia weitergeben. Nvidia will zudem Informationen an die US-Regierung weiterreichen. (Nvidia, KI)</description>
       <pubDate>Fri, 11 Dec 2026 06:44:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Personal- und Kundendaten: DHL verzeichnet unbefugten Datenzugriff</title>
-      <link>https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html</guid>
-      <description>Über zwei interne Konten haben Dritte bei DHL Daten abgerufen, darunter Informationen aus dem Geschäftskunden- und Personalbereich. (DHL, Datenschutz)</description>
-      <pubDate>Fri, 11 Dec 2026 06:29:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren</title>
-      <link>https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-216256.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-216256.html</guid>
-      <description>Die Einführung von Microsoft 365 Copilot stellt IT-Administratoren vor technische und sicherheitsbezogene Aufgaben. Ein Online-Workshop vermittelt das nötige Know-how. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Fri, 11 Dec 2026 06:15:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
