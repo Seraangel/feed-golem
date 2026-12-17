@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 07:35:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:45:45 GMT</lastBuildDate>
+    <item>
+      <title>Googlebook im Test: Google verbockt den Start der "Zukunft des Laptops"</title>
+      <link>https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html</guid>
+      <description>Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer "neuen Kategorie von Laptops". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch (Googlebook, Google)</description>
+      <pubDate>Thu, 17 Dec 2026 07:44:09 GMT</pubDate>
+    </item>
     <item>
       <title>Videotest: GPT-6.3 Astra errät iPhone-Entsperrcodes durch Handbewegungen</title>
       <link>https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/audible-amazon-streicht-browser-downloads-fuer-gekaufte-hoerbuecher-2612-216262.html</guid>
       <description>Die Folgen sind besonders deutlich, wenn Audible-Hörbücher unter Linux oder bestimmten Macs genutzt werden. Bei Kindle-E-Books ging Amazon ähnlich vor. (Audible, Urheberrecht)</description>
       <pubDate>Fri, 11 Dec 2026 07:42:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Windows 11: Microsoft will Haptik in mehr PC-Mäuse bringen</title>
-      <link>https://www.golem.de/news/windows-11-microsoft-will-haptik-in-mehr-pc-maeuse-bringen-2612-216259.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/windows-11-microsoft-will-haptik-in-mehr-pc-maeuse-bringen-2612-216259.html</guid>
-      <description>Gemeinsam mit Titan Haptics will Microsoft haptisches Feedback auf mehr Windows-Zubehör ausdehnen. (Maus, Microsoft)</description>
-      <pubDate>Fri, 11 Dec 2026 07:28:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
