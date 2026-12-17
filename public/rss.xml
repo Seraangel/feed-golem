@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 07:50:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:51 GMT</lastBuildDate>
+    <item>
+      <title>Microsoft 365: Outlook Classic darf bis 2035 bleiben</title>
+      <link>https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html</guid>
+      <description>Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. (Outlook, Microsoft)</description>
+      <pubDate>Thu, 17 Dec 2026 07:55:09 GMT</pubDate>
+    </item>
     <item>
       <title>Googlebook im Test: Google verbockt die "Zukunft des Laptops"</title>
       <link>https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/inoffizielle-pc-version-mod-bringt-ios-27-auf-das-handy-in-gta-6-2612-216263.html</guid>
       <description>Ein Video zeigt das Spielhandy der inoffiziellen PC-Version von GTA 6 mit iOS 27. Sogar Youtube läuft darauf. (Spiele, Take-Two)</description>
       <pubDate>Fri, 11 Dec 2026 07:51:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Audible: Amazon streicht Browser-Downloads für gekaufte Hörbücher</title>
-      <link>https://www.golem.de/news/audible-amazon-streicht-browser-downloads-fuer-gekaufte-hoerbuecher-2612-216262.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/audible-amazon-streicht-browser-downloads-fuer-gekaufte-hoerbuecher-2612-216262.html</guid>
-      <description>Die Folgen sind besonders deutlich, wenn Audible-Hörbücher unter Linux oder bestimmten Macs genutzt werden. Bei Kindle-E-Books ging Amazon ähnlich vor. (Audible, Urheberrecht)</description>
-      <pubDate>Fri, 11 Dec 2026 07:42:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
