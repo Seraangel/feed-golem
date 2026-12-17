@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 10:21:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:45:46 GMT</lastBuildDate>
+    <item>
+      <title>Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams</title>
+      <link>https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html</guid>
+      <description>Offenbar können sich Personen teils nicht mehr in Onedrive und Teams anmelden. Das soll nur europäische Kunden betreffen. (Microsoft 365, Microsoft)</description>
+      <pubDate>Thu, 17 Dec 2026 10:34:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Saugroboter mit Wischfunktion zum Sparpreis bei Back Market</title>
+      <link>https://www.golem.de/news/anzeige-saugroboter-mit-wischfunktion-zum-sparpreis-bei-back-market-2612-216491.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-saugroboter-mit-wischfunktion-zum-sparpreis-bei-back-market-2612-216491.html</guid>
+      <description>Saugroboter mit Wischfunktion, LiDAR-Navigation und Multifunktionsdock gibt es professionell erneuert günstig bei Back Market. (Saugroboter, Technik/Hardware)</description>
+      <pubDate>Thu, 17 Dec 2026 10:32:03 GMT</pubDate>
+    </item>
     <item>
       <title>Gemini Titanium: Googles neue Security-KI soll Astra und Fable schlagen</title>
       <link>https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html</link>
@@ -132,7 +146,7 @@
       <pubDate>Thu, 17 Dec 2026 06:48:06 GMT</pubDate>
     </item>
     <item>
-      <title>Digitalisierung: Führerschein kommt in die i-Kfz-App</title>
+      <title>Digitalisierung: So kommt der Führerschein in die i-Kfz-App</title>
       <link>https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html</guid>
       <description>Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. (E-Personalausweis, Bitkom)</description>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/netzsperren-cloudflare-schaltet-1-1-1-1-in-belgien-ab-2612-216274.html</guid>
       <description>Statt Piratenseiten per DNS zu sperren, zieht Cloudflare seinen Resolver aus Belgien ab. Andernfalls müsste das Unternehmen täglich 100.000 Euro zahlen. (Cloudflare, Urheberrecht)</description>
       <pubDate>Fri, 11 Dec 2026 10:32:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Orjson: Python-Bibliothek mit 238 Millionen Downloads pro Monat ist angreifbar</title>
-      <link>https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html</guid>
-      <description>Über die Python-Bibliothek Orjson lässt sich Schadcode in viele Anwendungen schleusen. Der zuständige Maintainer reagiert seit Monaten nicht. (Sicherheitslücke, Python)</description>
-      <pubDate>Fri, 11 Dec 2026 10:17:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Star Wars: Trailer zeigt Remake von Knights of the Old Republic</title>
-      <link>https://www.golem.de/news/star-wars-trailer-zeigt-remake-von-knights-of-the-old-republic-2612-216273.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/star-wars-trailer-zeigt-remake-von-knights-of-the-old-republic-2612-216273.html</guid>
-      <description>Lange ist es still um das Remake des Bioware-Klassikers gewesen. Im Trailer sind nun altbekannte Figuren und ein neues Kampfsystem zu sehen. (Star Wars, Bioware)</description>
-      <pubDate>Fri, 11 Dec 2026 10:02:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
