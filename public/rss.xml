@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 13:15:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:25:43 GMT</lastBuildDate>
+    <item>
+      <title>Adobe: Photoshop und Lightroom - generative KI lässt sich abschalten</title>
+      <link>https://www.golem.de/news/adobe-photoshop-und-lightroom-generative-ki-laesst-sich-abschalten-2612-216497.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/adobe-photoshop-und-lightroom-generative-ki-laesst-sich-abschalten-2612-216497.html</guid>
+      <description>Adobe hat einen zentralen Schalter eingeführt, der alle generativen KI-Werkzeuge in Photoshop und Lightroom deaktiviert. (Photoshop, KI)</description>
+      <pubDate>Thu, 17 Dec 2026 13:24:09 GMT</pubDate>
+    </item>
     <item>
       <title>KI: Ex-Mitarbeiter werfen OpenAI und Anthropic Abstriche bei der Sicherheit vor</title>
       <link>https://www.golem.de/news/ki-ex-mitarbeiter-werfen-openai-und-anthropic-abstriche-bei-der-sicherheit-vor-2612-216507.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/project-sanguis-resident-evil-erfinder-kehrt-mit-dreifachem-horror-zurueck-2612-216288.html</guid>
       <description>Shinji Mikami hat auf den Game Awards drei neue Spiele vorgestellt. Bei einem davon übernimmt der japanische Entwickler selbst die Regie. (Shinji Mikami, Spiele)</description>
       <pubDate>Fri, 11 Dec 2026 13:34:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Freestep: Maus aus dem 3D-Drucker wird mit Zehen gesteuert</title>
-      <link>https://www.golem.de/news/freestep-maus-aus-dem-3d-drucker-wird-mit-zehen-gesteuert-2612-216290.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/freestep-maus-aus-dem-3d-drucker-wird-mit-zehen-gesteuert-2612-216290.html</guid>
-      <description>Ein Bastler hat eine Maus entworfen, die sich nur mit dem Fuß bedienen lässt. Gedacht ist sie für Menschen mit eingeschränkter Handmotorik. (Barrierefreiheit, 3D-Drucker)</description>
-      <pubDate>Fri, 11 Dec 2026 13:17:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
