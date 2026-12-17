@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 17:50:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:25:56 GMT</lastBuildDate>
+    <item>
+      <title>Schwachstellensuche mit KI: Airbus zählt 65 besonders kritische Sicherheitslücken</title>
+      <link>https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html</guid>
+      <description>Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. (Security, KI)</description>
+      <pubDate>Thu, 17 Dec 2026 19:18:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Cyber Resilience Act in der Produktentwicklung umsetzen</title>
       <link>https://www.golem.de/news/anzeige-cyber-resilience-act-in-der-produktentwicklung-umsetzen-2612-216408.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html</guid>
       <description>20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Prüfen wieder auf. Was von Agentic Coding übrig bleibt, wenn der Lärm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, KI)</description>
       <pubDate>Sat, 12 Dec 2026 09:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>RCH-155 im Defense Radar: Wie der Drohnenkrieg die Artillerie verändert</title>
-      <link>https://www.golem.de/news/rch-155-im-defense-radar-wie-der-drohnenkrieg-die-artillerie-veraendert-2612-216300.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rch-155-im-defense-radar-wie-der-drohnenkrieg-die-artillerie-veraendert-2612-216300.html</guid>
-      <description>Die Bundeswehr führt eine neue Radhaubitze ein, die bereits in der Ukraine eingesetzt wird. Auch unbemannte Varianten sind denkbar, wie wir in unserem Youtube-Format Defense Radar erklären. (Militär, Politik)</description>
-      <pubDate>Sat, 12 Dec 2026 08:35:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
