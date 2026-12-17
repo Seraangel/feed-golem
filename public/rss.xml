@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 09:25:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:45:45 GMT</lastBuildDate>
+    <item>
+      <title>Schattenbibliothek: Anna's Archive stellt nach Verlust des Serverzugriffs den Betrieb ein</title>
+      <link>https://www.golem.de/news/schattenbibliothek-anna-s-archive-stellt-nach-verlust-des-serverzugriffs-den-betrieb-ein-2612-216485.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/schattenbibliothek-anna-s-archive-stellt-nach-verlust-des-serverzugriffs-den-betrieb-ein-2612-216485.html</guid>
+      <description>Die Betreiber haben zum Abschied den Quellcode veröffentlicht. Wer hinter dem Verlust des Serverzugriffs steckt, ist aber unklar. (Urheberrecht, Server)</description>
+      <pubDate>Thu, 17 Dec 2026 09:37:06 GMT</pubDate>
+    </item>
     <item>
       <title>Google-Suche: Ab Seite vier herrscht Kontozwang</title>
       <link>https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/musikverlage-gegen-anthropic-anthropic-chef-soll-libgen-torrents-abgesegnet-haben-2612-216267.html</guid>
       <description>Dario Amodei hat Musikverlagen zufolge den Torrent-Download der Piratenbibliothek Libgen gebilligt. Nun soll er persönlich haften. (Anthropic, Urheberrecht)</description>
       <pubDate>Fri, 11 Dec 2026 09:15:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI und Quantencomputer: Was Bitcoin und Ethereum wirklich gefährlich werden könnte</title>
-      <link>https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html</guid>
-      <description>KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen. (Bitcoin, KI)</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
