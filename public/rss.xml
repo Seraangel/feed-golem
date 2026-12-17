@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 09:10:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:15:51 GMT</lastBuildDate>
+    <item>
+      <title>Oracle24Shell: 24 Jahre alte Sicherheitslücke gefährdet Oracle-Datenbankserver</title>
+      <link>https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html</guid>
+      <description>Durch eine kritische Lücke in Oracle Database Server lässt sich Schadcode einschleusen. Alle seit 2002 veröffentlichten Versionen sind betroffen. (Sicherheitslücke, Datenbank)</description>
+      <pubDate>Thu, 17 Dec 2026 09:14:04 GMT</pubDate>
+    </item>
     <item>
       <title>Ohne Widerstand: Supraleitung nahe am Gefrierpunkt erzeugt</title>
       <link>https://www.golem.de/news/ohne-widerstand-supraleitung-nahe-am-gefrierpunkt-erzeugt-2612-216480.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/softwareverteilung-platform-one-des-us-militaers-nur-noch-eingeschraenkt-zugaenglich-2612-216268.html</guid>
       <description>Die US-Luftwaffe limitiert den Zugriff auf ihre Plattform zur Softwareverteilung. Ein möglicher Grund: der Fund chinesischer Programmzeilen. (Militär, Politik)</description>
       <pubDate>Fri, 11 Dec 2026 08:34:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hyundai Nexo: Wasserstoffauto fährt fast 1.470 Kilometer ohne Tankstopp</title>
-      <link>https://www.golem.de/news/hyundai-nexo-wasserstoffauto-faehrt-fast-1-470-kilometer-ohne-tankstopp-2612-216266.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hyundai-nexo-wasserstoffauto-faehrt-fast-1-470-kilometer-ohne-tankstopp-2612-216266.html</guid>
-      <description>Ein Hyundai Nexo hat in Japan einen Guinness-Rekord aufgestellt. Toyotas Mirai liegt damit mehr als 100 Kilometer zurück. (Brennstoffzellenauto, Brennstoffzelle)</description>
-      <pubDate>Fri, 11 Dec 2026 08:25:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
