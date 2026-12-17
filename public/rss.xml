@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 09:45:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:55:48 GMT</lastBuildDate>
+    <item>
+      <title>Blizzard: WoW Forever wird einfacher und gnadenloser</title>
+      <link>https://www.golem.de/news/blizzard-wow-forever-wird-einfacher-und-gnadenloser-2612-216486.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/blizzard-wow-forever-wird-einfacher-und-gnadenloser-2612-216486.html</guid>
+      <description>Blizzard entschärft zu schwierige und zu teure Schlachtzüge in WoW Forever. Ab Februar 2027 gibt es auf Wunsch dafür nur noch ein Leben. (World of Warcraft, MMORPG)</description>
+      <pubDate>Thu, 17 Dec 2026 09:52:08 GMT</pubDate>
+    </item>
     <item>
       <title>Schattenbibliothek: Anna's Archive stellt nach Verlust des Serverzugriffs den Betrieb ein</title>
       <link>https://www.golem.de/news/schattenbibliothek-anna-s-archive-stellt-nach-verlust-des-serverzugriffs-den-betrieb-ein-2612-216485.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/raumsonde-voyager-1-funkt-wieder-daten-zur-erde-2612-216269.html</guid>
       <description>Wochenlang ist von Voyager 1 nur ein Trägersignal gekommen. Nun sendet die Raumsonde wieder Telemetrie, die Ursache bleibt aber unklar. (Raumfahrt, Nasa)</description>
       <pubDate>Fri, 11 Dec 2026 09:32:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Musikverlage gegen Anthropic: Anthropic-Chef soll Libgen-Torrents abgesegnet haben</title>
-      <link>https://www.golem.de/news/musikverlage-gegen-anthropic-anthropic-chef-soll-libgen-torrents-abgesegnet-haben-2612-216267.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/musikverlage-gegen-anthropic-anthropic-chef-soll-libgen-torrents-abgesegnet-haben-2612-216267.html</guid>
-      <description>Dario Amodei hat Musikverlagen zufolge den Torrent-Download der Piratenbibliothek Libgen gebilligt. Nun soll er persönlich haften. (Anthropic, Urheberrecht)</description>
-      <pubDate>Fri, 11 Dec 2026 09:15:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
