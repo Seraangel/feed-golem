@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 08:55:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:10:51 GMT</lastBuildDate>
+    <item>
+      <title>Ohne Widerstand: Supraleitung nahe am Gefrierpunkt erzeugt</title>
+      <link>https://www.golem.de/news/ohne-widerstand-supraleitung-nahe-am-gefrierpunkt-erzeugt-2612-216480.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ohne-widerstand-supraleitung-nahe-am-gefrierpunkt-erzeugt-2612-216480.html</guid>
+      <description>Eine spezielle Legierung kann wiederholt und verlässig supraleitend werden. Das gelingt bereits bei -6 °C, allerdings mit hohem Aufwand. (Supraleiter, Kernfusion)</description>
+      <pubDate>Thu, 17 Dec 2026 09:08:02 GMT</pubDate>
+    </item>
     <item>
       <title>Star Citizens Einzelspielerkampagne: Squadron 42 kommt am 30. Juni 2027 heraus</title>
       <link>https://www.golem.de/news/star-citizens-einzelspielerkampagne-squadron-42-kommt-am-30-juni-2027-heraus-2612-216482.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/hyundai-nexo-wasserstoffauto-faehrt-fast-1-470-kilometer-ohne-tankstopp-2612-216266.html</guid>
       <description>Ein Hyundai Nexo hat in Japan einen Guinness-Rekord aufgestellt. Toyotas Mirai liegt damit mehr als 100 Kilometer zurück. (Brennstoffzellenauto, Brennstoffzelle)</description>
       <pubDate>Fri, 11 Dec 2026 08:25:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Neben NemesIIS: Weitere aktiv ausgenutzte IIS-Lücke gefährdet Windows-Server</title>
-      <link>https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html</guid>
-      <description>Microsoft warnt vor einer weiteren Lücke im IIS-Webserver, mit der sich Schadcode einschleusen lässt. Ein Notfallupdate soll es richten. (Sicherheitslücke, Microsoft)</description>
-      <pubDate>Fri, 11 Dec 2026 08:10:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
