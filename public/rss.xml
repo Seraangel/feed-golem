@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 07:25:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:35:46 GMT</lastBuildDate>
+    <item>
+      <title>Videotest: GPT-6.3 Astra errät iPhone-Entsperrcodes durch Handbewegungen</title>
+      <link>https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html</guid>
+      <description>Für fünf Versuche wurde die PIN-Eingabe am iPhone gefilmt. Trotz verdeckten Displays erriet OpenAIs neuestes Sprachmodell den Code mehrfach. (ChatGPT, iPhone)</description>
+      <pubDate>Thu, 17 Dec 2026 07:32:08 GMT</pubDate>
+    </item>
     <item>
       <title>Patches kommen: PHP Foundation warnt vor kritischen PHP-Lücken</title>
       <link>https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/windows-11-microsoft-will-haptik-in-mehr-pc-maeuse-bringen-2612-216259.html</guid>
       <description>Gemeinsam mit Titan Haptics will Microsoft haptisches Feedback auf mehr Windows-Zubehör ausdehnen. (Maus, Microsoft)</description>
       <pubDate>Fri, 11 Dec 2026 07:28:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Lightkeeper: Nach 13 Jahren meldet sich Bioshock doppelt zurück</title>
-      <link>https://www.golem.de/news/lightkeeper-nach-13-jahren-meldet-sich-bioshock-doppelt-zurueck-2612-216261.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/lightkeeper-nach-13-jahren-meldet-sich-bioshock-doppelt-zurueck-2612-216261.html</guid>
-      <description>Ein von Grund auf neu entwickeltes Remake von Bioshock führt zurück in die Unterwasserstadt Rapture. Mit Memento Mori entsteht ein ganz neuer Teil. (Bioshock, Steam)</description>
-      <pubDate>Fri, 11 Dec 2026 07:10:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
