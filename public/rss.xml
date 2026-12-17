@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 09:15:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:25:51 GMT</lastBuildDate>
+    <item>
+      <title>Google-Suche: Ab Seite vier herrscht Kontozwang</title>
+      <link>https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html</guid>
+      <description>Auf Smartphones und Tablets können wir weiterhin bei Google ohne Anmeldung mehr Suchtreffer abrufen. Am PC scheitert die Browser-Emulation. (Google, Suchmaschine)</description>
+      <pubDate>Thu, 17 Dec 2026 09:23:06 GMT</pubDate>
+    </item>
     <item>
       <title>Oracle24Shell: 24 Jahre alte Sicherheitslücke gefährdet Oracle-Datenbankserver</title>
       <link>https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html</guid>
       <description>KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen. (Bitcoin, KI)</description>
       <pubDate>Fri, 11 Dec 2026 09:00:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Softwareverteilung: Platform One des US-Militärs nur noch eingeschränkt zugänglich</title>
-      <link>https://www.golem.de/news/softwareverteilung-platform-one-des-us-militaers-nur-noch-eingeschraenkt-zugaenglich-2612-216268.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/softwareverteilung-platform-one-des-us-militaers-nur-noch-eingeschraenkt-zugaenglich-2612-216268.html</guid>
-      <description>Die US-Luftwaffe limitiert den Zugriff auf ihre Plattform zur Softwareverteilung. Ein möglicher Grund: der Fund chinesischer Programmzeilen. (Militär, Politik)</description>
-      <pubDate>Fri, 11 Dec 2026 08:34:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
