@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 07:20:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:25:45 GMT</lastBuildDate>
+    <item>
+      <title>Patches kommen: PHP Foundation warnt vor kritischen PHP-Lücken</title>
+      <link>https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html</guid>
+      <description>IT-Verantwortliche sollten sich auf das anstehende PHP-Release vorbereiten. Die PHP Foundation adressiert damit teils kritische Sicherheitslücken. (Sicherheitslücke, PHP)</description>
+      <pubDate>Thu, 17 Dec 2026 07:22:07 GMT</pubDate>
+    </item>
     <item>
       <title>Nach Sachsen-Anhalt: AfD will auch Brandenburg aus den Medienstaatsverträgen führen</title>
       <link>https://www.golem.de/news/nach-sachsen-anhalt-afd-will-auch-brandenburg-aus-den-medienstaatsvertraegen-fuehren-2612-216475.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/lightkeeper-nach-13-jahren-meldet-sich-bioshock-doppelt-zurueck-2612-216261.html</guid>
       <description>Ein von Grund auf neu entwickeltes Remake von Bioshock führt zurück in die Unterwasserstadt Rapture. Mit Memento Mori entsteht ein ganz neuer Teil. (Bioshock, Steam)</description>
       <pubDate>Fri, 11 Dec 2026 07:10:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Der Gewissenskonflikt: Seit wann ist Tampons kaufen eine Heldentat?</title>
-      <link>https://www.golem.de/news/der-gewissenskonflikt-seit-wann-ist-tampons-kaufen-eine-heldentat-2612-216062.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/der-gewissenskonflikt-seit-wann-ist-tampons-kaufen-eine-heldentat-2612-216062.html</guid>
-      <description>Ist es gerechtfertigt, GTA 6 als progressiv zu feiern, obwohl vieles daran geblieben ist wie immer? Eine Kolumne von Tim Reinboth (GTA 6, Grand Theft Auto)</description>
-      <pubDate>Fri, 11 Dec 2026 07:10:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
