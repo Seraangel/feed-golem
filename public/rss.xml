@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 12:35:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:50:44 GMT</lastBuildDate>
+    <item>
+      <title>Ghostbroker: Android-Malware verschafft sich mit Linux-Exploits Root-Zugriff</title>
+      <link>https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html</guid>
+      <description>Eine neue Android-Malware nimmt mit 133 Exploit-Profilen Smartphones verschiedener Hersteller ins Visier. Eine iOS-Variante gibt es ebenfalls. (Malware, Smartphone)</description>
+      <pubDate>Thu, 17 Dec 2026 12:48:05 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Container-Sicherheit im Praxistest: Wie Fortigate den Datenverkehr zwischen Containern absichert</title>
       <link>https://www.golem.de/news/container-sicherheit-im-praxistest-wie-fortigate-den-datenverkehr-zwischen-containern-absichert-2612-216452.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/absicherung-nach-token-diebstahl-siebeneinhalb-wochen-im-postfach-der-geschaeftsfuehrung-2612-216280.html</guid>
       <description>Was bei einem Token-Diebstahl trotz MFA passieren kann und welche Lehren Administratoren aus einem realen Sicherheitsvorfall ziehen können. Eine Analyse von Aaron Siller (Security, Web Service)</description>
       <pubDate>Fri, 11 Dec 2026 12:30:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Auch unter Android: Uralte Lücken im TCP/IP-Stack von Linux verleihen Root-Zugriff</title>
-      <link>https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html</guid>
-      <description>Zwei mindestens seit 2005 bestehende Lücken im Linux-Kernel ermöglichen Rechteausweitungen. Auch das Rooten von Android-Geräten soll damit gelingen. (Sicherheitslücke, Ubuntu)</description>
-      <pubDate>Fri, 11 Dec 2026 12:17:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
