@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 11:05:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:20:42 GMT</lastBuildDate>
+    <item>
+      <title>Forschung: Mechanischer Computer erkennt Muster über Vibrationen</title>
+      <link>https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html</guid>
+      <description>Ein Gitter aus Magneten speichert Muster mechanisch und erkennt sie über Vibrationen. Forscher sehen darin einen Schritt zu mechanischer Intelligenz. (Metamaterial, Wissenschaft)</description>
+      <pubDate>Thu, 17 Dec 2026 11:17:11 GMT</pubDate>
+    </item>
     <item>
       <title>IRL-Livestreams: Wenn die Bloßstellung von Passanten zum Geschäftsmodell wird</title>
       <link>https://www.golem.de/news/irl-livestreams-wenn-die-blossstellung-von-passanten-zum-geschaeftsmodell-wird-2612-216443.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nach-cyberangriffen-auf-us-behoerden-arbeitslosenantraege-verstorbener-stark-gestiegen-2612-216279.html</guid>
       <description>In 17 Bundesstaaten sind die Systeme der Arbeitslosenversicherung betroffen. Auffällig oft wurden Bankdaten geändert. (Cybercrime, Datenschutz)</description>
       <pubDate>Fri, 11 Dec 2026 11:18:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Was KI mit euren Jobs macht: "Mein Arbeitsalltag fühlt sich jetzt größtenteils sinnlos an"</title>
-      <link>https://www.golem.de/news/was-ki-mit-euren-jobs-macht-mein-arbeitsalltag-fuehlt-sich-jetzt-groesstenteils-sinnlos-an-2612-216241.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/was-ki-mit-euren-jobs-macht-mein-arbeitsalltag-fuehlt-sich-jetzt-groesstenteils-sinnlos-an-2612-216241.html</guid>
-      <description>Der eine schreibt seit Monaten keinen eigenen Code mehr, der andere stemmt dank KI Projekte, für die ihm bislang das Personal fehlte. Hier sind eure Beiträge zur Frage: Ersetzt KI eure Arbeit? (KI, Server)</description>
-      <pubDate>Fri, 11 Dec 2026 11:00:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
