@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 16:20:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:45:52 GMT</lastBuildDate>
+    <item>
+      <title>Halbleiterfertigung: TSMC baut Fab in Texas, Intel baut Packaging aus</title>
+      <link>https://www.golem.de/news/halbleiterfertigung-tsmc-baut-fab-in-texas-intel-baut-packaging-aus-2612-216520.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/halbleiterfertigung-tsmc-baut-fab-in-texas-intel-baut-packaging-aus-2612-216520.html</guid>
+      <description>In Texas investiert TSMC für 2-nm-Fertigung mehr als anfangs in Arizona. Intel bekommt angepasste Maschinen für EMIB. (Halbleiterfertigung, Intel)</description>
+      <pubDate>Thu, 17 Dec 2026 16:34:01 GMT</pubDate>
+    </item>
     <item>
       <title>Illegales Sport-Streaming: Google hält 8.8.8.8 in Belgien aktiv und legt gegen DNS-Sperren Berufung ein</title>
       <link>https://www.golem.de/news/illegales-sport-streaming-google-haelt-8-8-8-8-in-belgien-aktiv-und-legt-gegen-dns-sperren-berufung-ein-2612-216519.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html</guid>
       <description>Zwei US-Abgeordnete wollen offene KI-Modelle aus China nur noch gegen Registrierung freigeben. Das träfe etwa Qwen von Alibaba. (KI, Datenschutz)</description>
       <pubDate>Fri, 11 Dec 2026 17:00:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Android Auto: Google schaltet neues Android Auto für erste Fahrzeuge frei</title>
-      <link>https://www.golem.de/news/android-auto-google-schaltet-neues-android-auto-fuer-erste-fahrzeuge-frei-2612-216304.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/android-auto-google-schaltet-neues-android-auto-fuer-erste-fahrzeuge-frei-2612-216304.html</guid>
-      <description>Google verteilt das neue Design von Android Auto. Bislang taucht es aber nur in einigen Betaversionen auf. (Google, Betriebssysteme)</description>
-      <pubDate>Fri, 11 Dec 2026 16:36:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
