@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 06:21:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:50:47 GMT</lastBuildDate>
+    <item>
+      <title>Gefechtsführungssystem Delta: Kriegssoftware der Ukraine weckt Interesse der Bundeswehr</title>
+      <link>https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html</guid>
+      <description>Die ukrainische Software Delta vernetzt Drohnen, Aufklärung und Kommandostellen. Auch die Bundeswehr zeigt Interesse. (Ukrainekrieg, KI)</description>
+      <pubDate>Thu, 17 Dec 2026 06:48:06 GMT</pubDate>
+    </item>
     <item>
       <title>Digitalisierung: Führerschein kommt in die i-Kfz-App</title>
       <link>https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-chatgpt-erkennt-schlaganfallanzeichen-im-chat-2612-216257.html</guid>
       <description>Ein 60-Jähriger hat bei ChatGPT Hilfe wegen eines Computerproblems gesucht. Weil seine Nachrichten wirr wirken, riet der KI-Chatbot ihm dringend zum Notruf. (ChatGPT, KI)</description>
       <pubDate>Fri, 11 Dec 2026 07:03:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Chip-Schmuggel nach China: Nvidia will bestimmte KI-Systeme künftig nicht mehr verkaufen</title>
-      <link>https://www.golem.de/news/chip-schmuggel-nach-china-nvidia-will-bestimmte-ki-systeme-kuenftig-nicht-mehr-verkaufen-2612-216260.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/chip-schmuggel-nach-china-nvidia-will-bestimmte-ki-systeme-kuenftig-nicht-mehr-verkaufen-2612-216260.html</guid>
-      <description>Cloudanbieter sollen Daten zu Endkunden an Nvidia weitergeben. Nvidia will zudem Informationen an die US-Regierung weiterreichen. (Nvidia, KI)</description>
-      <pubDate>Fri, 11 Dec 2026 06:44:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
