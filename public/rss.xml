@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 10:45:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:55:43 GMT</lastBuildDate>
+    <item>
+      <title>Dirty Wrap: Acht Jahre alte Root-Lücke im TLS-Modul des Linux-Kernels entdeckt</title>
+      <link>https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</guid>
+      <description>Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. (Sicherheitslücke, Ubuntu)</description>
+      <pubDate>Thu, 17 Dec 2026 10:53:05 GMT</pubDate>
+    </item>
     <item>
       <title>Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams</title>
       <link>https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/raumsonde-rekordmission-mars-odyssey-endet-nach-25-jahren-2612-216278.html</guid>
       <description>Dem dienstältesten Raumfahrzeug im Mars-Orbit ist der Treibstoff ausgegangen. Seine geplante Lebenszeit überschritt der Satellit weit. (Mars, Nasa)</description>
       <pubDate>Fri, 11 Dec 2026 10:48:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Netzsperren: Cloudflare schaltet 1.1.1.1 in Belgien ab</title>
-      <link>https://www.golem.de/news/netzsperren-cloudflare-schaltet-1-1-1-1-in-belgien-ab-2612-216274.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/netzsperren-cloudflare-schaltet-1-1-1-1-in-belgien-ab-2612-216274.html</guid>
-      <description>Statt Piratenseiten per DNS zu sperren, zieht Cloudflare seinen Resolver aus Belgien ab. Andernfalls müsste das Unternehmen täglich 100.000 Euro zahlen. (Cloudflare, Urheberrecht)</description>
-      <pubDate>Fri, 11 Dec 2026 10:32:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
