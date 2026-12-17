@@ -11,7 +11,7 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 11:20:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:25:49 GMT</lastBuildDate>
     <item>
       <title>Forschung: Mechanischer Computer erkennt Muster über Vibrationen</title>
       <link>https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html</link>
@@ -27,7 +27,7 @@
       <pubDate>Thu, 17 Dec 2026 11:00:05 GMT</pubDate>
     </item>
     <item>
-      <title>Dirty Wrap: Acht Jahre alte Root-Lücke im TLS-Modul des Linux-Kernels entdeckt</title>
+      <title>Dirty Wrap: Linux-Lücke verleiht innerhalb von Sekunden Root-Zugriff</title>
       <link>https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</guid>
       <description>Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. (Sicherheitslücke, Ubuntu)</description>
