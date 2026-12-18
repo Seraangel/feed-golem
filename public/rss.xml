@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 09:35:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:45:48 GMT</lastBuildDate>
+    <item>
+      <title>Google: Googlebooks bekommen Linux-App-Store</title>
+      <link>https://www.golem.de/news/google-googlebooks-bekommen-linux-app-store-2612-216539.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/google-googlebooks-bekommen-linux-app-store-2612-216539.html</guid>
+      <description>Linux-Anwendungen lassen sich künftig einfacher auf Googles neuen Laptops installieren. Im Store finden sich Blender und Libreoffice. (Googlebook, Google)</description>
+      <pubDate>Fri, 18 Dec 2026 09:43:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Smartes Shelly 1 Gen4 WLAN-Relais im Doppelpack reduziert bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-smartes-shelly-1-gen4-wlan-relais-im-doppelpack-reduziert-bei-amazon-2612-216541.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-tschechien-nimmt-behoerdensysteme-vom-netz-2612-216319.html</guid>
       <description>Nach einem schweren Cyberangriff trennte Tschechiens Innenministerium seine Systeme vom Netz. Erste Dienste laufen wieder. (Cybercrime, Politik)</description>
       <pubDate>Sun, 13 Dec 2026 09:14:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Smart Home: Wetterdaten abholen und grafisch auswerten</title>
-      <link>https://www.golem.de/news/smart-home-wetterdaten-abholen-und-grafisch-auswerten-2612-216298.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/smart-home-wetterdaten-abholen-und-grafisch-auswerten-2612-216298.html</guid>
-      <description>Mike Schillis neue Wetterstation auf dem Hausdach liefert stetig Werte zu Sonne, Wind und Regen. Zeit für ein eigenes Auswertungsprogramm. Eine Anleitung von Michael Schilli (Smart Home, API)</description>
-      <pubDate>Sun, 13 Dec 2026 09:00:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
