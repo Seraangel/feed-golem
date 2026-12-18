@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 16:40:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:50:51 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Mit Vibe Coding und ChatGPT eigene Anwendungen entwickeln</title>
+      <link>https://www.golem.de/news/anzeige-mit-vibe-coding-und-chatgpt-eigene-anwendungen-entwickeln-2612-216419.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-vibe-coding-und-chatgpt-eigene-anwendungen-entwickeln-2612-216419.html</guid>
+      <description>Mit Vibe Coding lassen sich Anwendungen in natürlicher Sprache entwickeln. Ein Online-Workshop zeigt, wie mit ChatGPT eine eigene App für den Arbeitsalltag entsteht. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Fri, 18 Dec 2026 17:45:11 GMT</pubDate>
+    </item>
     <item>
       <title>Spectator: Ukraine zeigt Gewehrkamera für Blick um die Ecke</title>
       <link>https://www.golem.de/news/spectator-ukraine-zeigt-gewehrkamera-fuer-blick-um-die-ecke-2612-216562.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/rockstar-games-microsoft-sperrt-xbox-spieler-fuer-vulgaeren-erfolg-in-gta-6-2612-216338.html</guid>
       <description>Wer in GTA 6 das zweite Kapitel der Kampagne abschließt, riskierte auf der Xbox eine Sperre wegen vulgärer Sprache. (GTA 6, Rockstar)</description>
       <pubDate>Mon, 14 Dec 2026 10:36:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rotes Rathaus betroffen: Hack von Berliner Landes-IT größer als bisher bekannt</title>
-      <link>https://www.golem.de/news/rotes-rathaus-betroffen-hack-von-berliner-landes-it-groesser-als-bisher-bekannt-2612-216337.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rotes-rathaus-betroffen-hack-von-berliner-landes-it-groesser-als-bisher-bekannt-2612-216337.html</guid>
-      <description>Berlins Regierungszentrale ist ebenfalls vom Hack der IT-Systeme betroffen. Das digitale Postbuch des Regierenden Bürgermeisters ist abgeflossen. (Security, Cyberwar)</description>
-      <pubDate>Mon, 14 Dec 2026 10:22:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
