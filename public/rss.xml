@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 08:55:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:20:50 GMT</lastBuildDate>
+    <item>
+      <title>Verdächtige Firmware: Manche Fernseher liefern im Test bessere Bilder als zu Hause</title>
+      <link>https://www.golem.de/news/verdaechtige-firmware-manche-fernseher-liefern-im-test-bessere-bilder-als-zu-hause-2612-216537.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/verdaechtige-firmware-manche-fernseher-liefern-im-test-bessere-bilder-als-zu-hause-2612-216537.html</guid>
+      <description>Die Tester von Rtings entdeckten in der Firmware von Fernsehern von LG, Samsung, TCL und Hisense Hinweise auf die eigenen Tests. (Smart-TV, Heimkino)</description>
+      <pubDate>Fri, 18 Dec 2026 09:18:09 GMT</pubDate>
+    </item>
     <item>
       <title>OpenAI: OpenAIs neues Modell soll PINs aus Videos erraten können</title>
       <link>https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html</guid>
       <description>Mit dem Ausbau von Lieferdrohnen steigen in den USA die Lärmbeschwerden. Sensoren deuten auf häufige Flüge entlang fester Routen hin. (Drohne, Amazon)</description>
       <pubDate>Sat, 12 Dec 2026 14:58:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sicherheit: USA verschärfen Exportregeln für Quantencomputing</title>
-      <link>https://www.golem.de/news/sicherheit-usa-verschaerfen-exportregeln-fuer-quantencomputing-2612-216317.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sicherheit-usa-verschaerfen-exportregeln-fuer-quantencomputing-2612-216317.html</guid>
-      <description>Kühlsysteme, Chipdesign und Spezialsoftware für Quantencomputer stehen künftig unter weltweiter US-Genehmigungspflicht. (Quantencomputer, Politik)</description>
-      <pubDate>Sat, 12 Dec 2026 14:23:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
