@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:25:50 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Smart-Steckdose mit Matter-Unterstützung von Sonoff für unter 9 Euro</title>
+      <link>https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html</guid>
+      <description>Sonoffs smarte Steckdose misst den Stromverbrauch angeschlossener Geräte und bindet sie dank Matter in verschiedene Smart-Home-Systeme ein. Amazon verkauft sie für unter 9 Euro. (Smart Home, Amazon)</description>
+      <pubDate>Fri, 18 Dec 2026 12:21:04 GMT</pubDate>
+    </item>
     <item>
       <title>Gasspeicher: Bundesnetzagentur rät zu sparsamer Gasnutzung</title>
       <link>https://www.golem.de/news/gasspeicher-bundesnetzagentur-raet-zu-sparsamer-gasnutzung-2612-216549.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html</guid>
       <description>Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. (Golem Karrierewelt, KI)</description>
       <pubDate>Mon, 14 Dec 2026 06:15:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>LCRT: Nasa stellt Pläne für Radioteleskop auf dem Mond vor</title>
-      <link>https://www.golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html</guid>
-      <description>Ein Radioteleskop auf dem Mond soll Beobachtungen machen, die auf der Erde unmöglich sind. Ein Nasa-Forschungsteam hat eine Machbarkeitsstudie erstellt. (Innovation &amp; Forschung, Nasa)</description>
-      <pubDate>Sun, 13 Dec 2026 13:10:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
