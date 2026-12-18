@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 12:56:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:10:53 GMT</lastBuildDate>
+    <item>
+      <title>Golem-Community: Auch Führungskräfte brauchen jemanden zum Austausch</title>
+      <link>https://www.golem.de/news/golem-community-auch-fuehrungskraefte-brauchen-jemanden-zum-austausch-2612-216006.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/golem-community-auch-fuehrungskraefte-brauchen-jemanden-zum-austausch-2612-216006.html</guid>
+      <description>Was beschäftigt andere IT-Führungskräfte? Lerne sie in der Golem Community kennen. (In eigener Sache, Wirtschaft)</description>
+      <pubDate>Fri, 18 Dec 2026 13:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>Raumfahrt: Australien ebnet Weg für neuen Weltraumbahnhof</title>
       <link>https://www.golem.de/news/raumfahrt-australien-ebnet-weg-fuer-neuen-weltraumbahnhof-2612-216555.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/state-of-cms-webprofis-setzen-auf-ki-und-kehren-wordpress-den-ruecken-2612-216329.html</guid>
       <description>Fast alle Webprofis lassen KI im CMS mitarbeiten. Selbst veröffentlichen darf sie aber kaum. (CMS, Studien)</description>
       <pubDate>Mon, 14 Dec 2026 08:28:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Azure: Fehlerhafter Agent legt Microsofts Cloudspeicher lahm</title>
-      <link>https://www.golem.de/news/azure-fehlerhafter-agent-legt-microsofts-cloudspeicher-lahm-2612-216327.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/azure-fehlerhafter-agent-legt-microsofts-cloudspeicher-lahm-2612-216327.html</guid>
-      <description>Rund elf Stunden lang fielen Teile von Azure Storage aus. Auch VMs, Datenbanken und Key Vault waren betroffen. (Azure, Microsoft)</description>
-      <pubDate>Mon, 14 Dec 2026 07:39:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
