@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 12:45:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:56:12 GMT</lastBuildDate>
+    <item>
+      <title>Raumfahrt: Australien ebnet Weg für neuen Weltraumbahnhof</title>
+      <link>https://www.golem.de/news/raumfahrt-australien-ebnet-weg-fuer-neuen-weltraumbahnhof-2612-216555.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/raumfahrt-australien-ebnet-weg-fuer-neuen-weltraumbahnhof-2612-216555.html</guid>
+      <description>An Australiens Südküste soll Mitte 2027 der Bau eines Weltraumbahnhofs beginnen. Dafür wurden eigens die Naturschutzbestimmungen gelockert. (Raumfahrt, Satelliten)</description>
+      <pubDate>Fri, 18 Dec 2026 12:52:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: 1 TByte große Samsung 9100 Pro mit PCIe 5.0 unter 200 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-1-tbyte-grosse-samsung-9100-pro-mit-pcie-5-0-unter-200-euro-bei-amazon-2612-216546.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/azure-fehlerhafter-agent-legt-microsofts-cloudspeicher-lahm-2612-216327.html</guid>
       <description>Rund elf Stunden lang fielen Teile von Azure Storage aus. Auch VMs, Datenbanken und Key Vault waren betroffen. (Azure, Microsoft)</description>
       <pubDate>Mon, 14 Dec 2026 07:39:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Von 1.000 bis 5.000 Euro: Der PC zu Weihnachten wird teuer</title>
-      <link>https://www.golem.de/news/von-1-000-bis-5-000-euro-lohnt-sich-der-bau-eines-pcs-zu-weihnachten-2026-2612-216284.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/von-1-000-bis-5-000-euro-lohnt-sich-der-bau-eines-pcs-zu-weihnachten-2026-2612-216284.html</guid>
-      <description>RAM, GPUs und SSDs werden teurer, CPUs dafür günstiger. Wir zeigen vier Konfigurationen und wie sich beim PC-Bau noch sparen lässt. Von Oliver Nickel (PC, Prozessor)</description>
-      <pubDate>Mon, 14 Dec 2026 07:27:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
