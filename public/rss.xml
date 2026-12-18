@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 10:16:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:30:53 GMT</lastBuildDate>
+    <item>
+      <title>Hiroki Totoki: Sony hat es mit der Playstation 6 nicht eilig</title>
+      <link>https://www.golem.de/news/hiroki-totoki-sony-hat-es-mit-der-playstation-6-nicht-eilig-2612-216543.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hiroki-totoki-sony-hat-es-mit-der-playstation-6-nicht-eilig-2612-216543.html</guid>
+      <description>Mehr als 100 Millionen verkaufte PS5 trotz Preiserhöhungen: Sony-Chef Hiroki Totoki sieht keinen Grund, den Generationswechsel zu forcieren. (Playstation 6, Sony)</description>
+      <pubDate>Fri, 18 Dec 2026 10:28:04 GMT</pubDate>
+    </item>
     <item>
       <title>Offshore-Windpark: Schwimmende Windräder könnten Mittelmeer erschließen</title>
       <link>https://www.golem.de/news/offshore-windpark-schwimmende-windraeder-koennten-mittelmeer-erschliessen-2612-216542.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/zahlungsdienstleister-gehackt-ryanair-datenpanne-betrifft-500-000-kunden-2612-216320.html</guid>
       <description>Beim Zahlungsdienstleister von Ryanair wurden Namen, Adressen und Buchungsnummern von rund 500.000 Menschen gestohlen. (Datenleck, Datenschutz)</description>
       <pubDate>Sun, 13 Dec 2026 10:26:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</title>
-      <link>https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html</guid>
-      <description>Auch KI-Agenten können zu einer Runde Tetris oder Nethack schwer Nein sagen - wenn man ihnen dafür einen Admin-Key verspricht. (Security, KI)</description>
-      <pubDate>Sun, 13 Dec 2026 09:52:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
