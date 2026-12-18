@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 09:30:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:35:50 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Smartes Shelly 1 Gen4 WLAN-Relais im Doppelpack reduziert bei Amazon</title>
+      <link>https://www.golem.de/news/anzeige-smartes-shelly-1-gen4-wlan-relais-im-doppelpack-reduziert-bei-amazon-2612-216541.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-smartes-shelly-1-gen4-wlan-relais-im-doppelpack-reduziert-bei-amazon-2612-216541.html</guid>
+      <description>Der Shelly 1 Gen4 schaltet Licht, Garagentor oder Heizung, funkt wahlweise über WLAN, Zigbee oder Matter und ist im Doppelpack reduziert. (Technik/Hardware, WLAN)</description>
+      <pubDate>Fri, 18 Dec 2026 09:33:03 GMT</pubDate>
+    </item>
     <item>
       <title>VM-Ausbruch möglich: Broadcom warnt vor kritischen VMware-Lücken</title>
       <link>https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/smart-home-wetterdaten-abholen-und-grafisch-auswerten-2612-216298.html</guid>
       <description>Mike Schillis neue Wetterstation auf dem Hausdach liefert stetig Werte zu Sonne, Wind und Regen. Zeit für ein eigenes Auswertungsprogramm. Eine Anleitung von Michael Schilli (Smart Home, API)</description>
       <pubDate>Sun, 13 Dec 2026 09:00:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Smarte Weihnachtsbeleuchtung: Der Baum blinkt, die Kugel singt</title>
-      <link>https://www.golem.de/news/smarte-weihnachtsbeleuchtung-der-baum-blinkt-die-kugel-singt-2612-216294.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/smarte-weihnachtsbeleuchtung-der-baum-blinkt-die-kugel-singt-2612-216294.html</guid>
-      <description>Mit smarter Beleuchtung lassen sich Wohnung, Haus und Garten für die Festtagszeit verschönern. Wir zeigen, wie sich auf moderne Weise ein besinnliches Ambiente schaffen lässt. Ein Ratgebertext von Andre Reinhardt (Smart Home, Philips)</description>
-      <pubDate>Sun, 13 Dec 2026 06:30:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
