@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 07:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:25:42 GMT</lastBuildDate>
+    <item>
+      <title>KI-Training: BGH lässt EuGH über Fotos in KI-Datensätzen entscheiden</title>
+      <link>https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html</guid>
+      <description>Ein Fotograf wehrt sich gegen die Nutzung seines Bildes für KI-Trainingsdaten. Der BGH gibt die Grundsatzfragen an den EuGH ab. (Urheberrecht, KI)</description>
+      <pubDate>Fri, 18 Dec 2026 07:20:02 GMT</pubDate>
+    </item>
     <item>
       <title>Klimaschutz: EU-Staaten vertagen Entscheidung zum Verbrenner-Aus</title>
       <link>https://www.golem.de/news/klimaschutz-eu-staaten-vertagen-entscheidung-zum-verbrenner-aus-2612-216529.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html</guid>
       <description>Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch prüfen. (Datenleck, Datenschutz)</description>
       <pubDate>Sat, 12 Dec 2026 12:35:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Studie: Viele DSL-Kunden wollen Glasfaser - aber nicht mehr zahlen</title>
-      <link>https://www.golem.de/news/studie-viele-dsl-kunden-wollen-glasfaser-aber-nicht-mehr-zahlen-2612-216314.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/studie-viele-dsl-kunden-wollen-glasfaser-aber-nicht-mehr-zahlen-2612-216314.html</guid>
-      <description>Fast die Hälfte der DSL-Kunden will bis 2030 wechseln. Preisgarantien und monatliche Kündigungsmöglichkeiten sind ihnen wichtiger als Rabatte. (Glasfaser, DSL)</description>
-      <pubDate>Sat, 12 Dec 2026 11:58:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
