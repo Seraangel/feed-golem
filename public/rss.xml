@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 06:30:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:50:47 GMT</lastBuildDate>
+    <item>
+      <title>US-Gesetz gegen China-Technik: Was auf Mercedes, BMW und VW zukommt</title>
+      <link>https://www.golem.de/news/us-gesetz-gegen-china-technik-was-auf-mercedes-bmw-und-vw-zukommt-2612-216527.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/us-gesetz-gegen-china-technik-was-auf-mercedes-bmw-und-vw-zukommt-2612-216527.html</guid>
+      <description>Der US-Kongress will chinesische Autotechnik ausbremsen. Das könnte auch deutsche Hersteller und Lieferketten treffen. (China, Datenschutz)</description>
+      <pubDate>Fri, 18 Dec 2026 06:49:08 GMT</pubDate>
+    </item>
     <item>
       <title>Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen</title>
       <link>https://www.golem.de/news/joint-venture-mit-emp-foxconn-will-e-autos-in-polen-fertigen-2612-216526.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cd-projekt-red-ich-finde-lady-gaga-in-the-witcher-4-eher-gaga-als-gut-2612-216311.html</guid>
       <description>Keanu Reeves in Cyberpunk 2077 war eine geniale Besetzung. Lady Gaga in The Witcher 4 wirkt auf mich dagegen wie ein teurer Marketinggag. Ein IMHO von Peter Steinlechner (The Witcher 4, Rollenspiel)</description>
       <pubDate>Sat, 12 Dec 2026 11:12:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra: Astra hört zu und denkt länger nach</title>
-      <link>https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html</guid>
-      <description>OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. (OpenAI, KI)</description>
-      <pubDate>Sat, 12 Dec 2026 10:29:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
