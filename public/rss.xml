@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 11:05:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:45:48 GMT</lastBuildDate>
+    <item>
+      <title>Passwortmanager: 1Password durch Fake-Bewerbungsprozess gehackt</title>
+      <link>https://www.golem.de/news/passwortmanager-1password-durch-fake-bewerbungsprozess-gehackt-2612-216548.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/passwortmanager-1password-durch-fake-bewerbungsprozess-gehackt-2612-216548.html</guid>
+      <description>Ein Angreifer ist kürzlich an Nutzerdaten des Passwortmanagers 1Password gelangt. Der Zugriff erfolgte über einen Privat-PC eines Mitarbeiters. (Passwortmanager, Cyberwar)</description>
+      <pubDate>Fri, 18 Dec 2026 11:42:10 GMT</pubDate>
+    </item>
     <item>
       <title>Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto</title>
       <link>https://www.golem.de/news/probleme-mit-dem-ex60-startschwierigkeiten-bei-volvos-wichtigstem-neuen-e-auto-2612-216535.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html</guid>
       <description>Nach Zögern versucht OpenAI wohl, so schnell wie möglich auch an die Börse zu kommen. Anlass könnte der Erfolg von Anthropic sein. (OpenAI, Börse)</description>
       <pubDate>Sun, 13 Dec 2026 12:35:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Huawei-VP: China plant für 2027 KI-Modelle mit zehn Billionen Parametern</title>
-      <link>https://www.golem.de/news/huawei-vp-china-plant-fuer-2027-ki-modelle-mit-zehn-billionen-parametern-2612-216323.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/huawei-vp-china-plant-fuer-2027-ki-modelle-mit-zehn-billionen-parametern-2612-216323.html</guid>
-      <description>Auch ohne Nvidia-Hardware sollen chinesische KI-Entwickler den Anschluss zu den USA halten - mit Servern von Huawei. (KI, Nvidia)</description>
-      <pubDate>Sun, 13 Dec 2026 11:47:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
