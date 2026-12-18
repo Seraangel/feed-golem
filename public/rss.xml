@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 14:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:11:14 GMT</lastBuildDate>
+    <item>
+      <title>Internetkontrolle: Russland könnte mobiles Surfen per VPN verteuern</title>
+      <link>https://www.golem.de/news/internetkontrolle-russland-koennte-mobiles-surfen-per-vpn-verteuern-2612-216563.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/internetkontrolle-russland-koennte-mobiles-surfen-per-vpn-verteuern-2612-216563.html</guid>
+      <description>Für den internationalen mobilen Datenverkehr sind Aufpreise im Gespräch. Eine Branchenquelle nennt 50 GByte pro Monat als Grenze. (Russland, Server)</description>
+      <pubDate>Fri, 18 Dec 2026 15:05:04 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Ankers extradünne und beliebte MagSafe Powerbank für 40 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-ankers-extraduenne-und-beliebte-magsafe-powerbank-fuer-40-euro-bei-amazon-2612-216560.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html</guid>
       <description>Beide Linux-Projekte setzen auf unveränderliche Systemabbilder und Flatpak, haben aber noch einen weiten Weg vor sich. (Linux-Distribution, Ubuntu)</description>
       <pubDate>Mon, 14 Dec 2026 09:48:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel</title>
-      <link>https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html</guid>
-      <description>Gebrochen ist die Verschlüsselung für HDMI nicht. Mit einem FPGA lässt sie sich aber entschlüsseln, Gegenmaßnahmen sind schwierig. (Reverse Engineering, KI)</description>
-      <pubDate>Mon, 14 Dec 2026 09:35:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
