@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 06:15:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:20:51 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen</title>
+      <link>https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-216409.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-216409.html</guid>
+      <description>Ein lokales KI-Labor ermöglicht die Analyse von Logdateien und Skripten auf eigener Hardware. Ein Workshop zeigt den Aufbau mit Ollama und Open WebUI. (Golem Karrierewelt, KI)</description>
+      <pubDate>Fri, 18 Dec 2026 06:15:11 GMT</pubDate>
+    </item>
     <item>
       <title>Gemeinsamer Bundesausschuss: Teilkrankschreibung soll ab 2028 kommen</title>
       <link>https://www.golem.de/news/gemeinsamer-bundesausschuss-teilkrankschreibung-soll-ab-2028-kommen-2612-216525.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/jubilaeum-apple-soll-neue-luxusklasse-oberhalb-der-pro-iphones-planen-2612-216309.html</guid>
       <description>Wer das tollste iPhone möchte, muss 2027 wohl noch mehr Geld ausgeben: Apple soll zwei besonders aufwendige Jubiläumsmodelle planen. (iPhone, Smartphone)</description>
       <pubDate>Sat, 12 Dec 2026 09:43:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Govee smarte RGBIC-Deckenleuchte mit Alexa und App unter 50 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-govee-smarte-rgbic-deckenleuchte-mit-alexa-und-app-unter-50-euro-bei-amazon-2612-216286.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-govee-smarte-rgbic-deckenleuchte-mit-alexa-und-app-unter-50-euro-bei-amazon-2612-216286.html</guid>
-      <description>Die Govee Deckenleuchte kombiniert weißes Hauptlicht mit einem farbigen RGBIC-Ring und reagiert auf App, Matter und Sprachbefehle. (Technik/Hardware, Smart Home)</description>
-      <pubDate>Sat, 12 Dec 2026 09:40:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
