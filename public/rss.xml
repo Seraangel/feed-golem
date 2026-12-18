@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 09:20:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:30:53 GMT</lastBuildDate>
+    <item>
+      <title>VM-Ausbruch möglich: Broadcom warnt vor kritischen VMware-Lücken</title>
+      <link>https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html</guid>
+      <description>In mehreren VMware-Produkten klaffen 13 teils kritische Sicherheitslücken. Damit lässt sich unter anderem aus VMs ausbrechen und Schadcode ausführen. (Sicherheitslücke, Virtualisierung)</description>
+      <pubDate>Fri, 18 Dec 2026 09:27:08 GMT</pubDate>
+    </item>
     <item>
       <title>Verdächtige Firmware: Manche Fernseher liefern im Test bessere Bilder als zu Hause</title>
       <link>https://www.golem.de/news/verdaechtige-firmware-manche-fernseher-liefern-im-test-bessere-bilder-als-zu-hause-2612-216537.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/smarte-weihnachtsbeleuchtung-der-baum-blinkt-die-kugel-singt-2612-216294.html</guid>
       <description>Mit smarter Beleuchtung lassen sich Wohnung, Haus und Garten für die Festtagszeit verschönern. Wir zeigen, wie sich auf moderne Weise ein besinnliches Ambiente schaffen lässt. Ein Ratgebertext von Andre Reinhardt (Smart Home, Philips)</description>
       <pubDate>Sun, 13 Dec 2026 06:30:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>USA: Lieferdrohnen-Lärm lässt Anwohner auf die Barrikaden gehen</title>
-      <link>https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html</guid>
-      <description>Mit dem Ausbau von Lieferdrohnen steigen in den USA die Lärmbeschwerden. Sensoren deuten auf häufige Flüge entlang fester Routen hin. (Drohne, Amazon)</description>
-      <pubDate>Sat, 12 Dec 2026 14:58:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
