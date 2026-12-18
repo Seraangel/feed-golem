@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 12:25:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:40:51 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Die Bausteine künstlicher Intelligenz: Wie KI mit Tokens arbeitet</title>
+      <link>https://www.golem.de/news/die-bausteine-kuenstlicher-intelligenz-wie-ki-mit-tokens-arbeitet-2612-216040.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/die-bausteine-kuenstlicher-intelligenz-wie-ki-mit-tokens-arbeitet-2612-216040.html</guid>
+      <description>Tokens sind die Bausteine, mit der die meisten KI-Systeme rechnen. Wer versteht, wie KI-Modelle Texte und Bilder zerlegen, kann deren Schwächen besser einschätzen und gezielter prompten. Von Tim Elsner (LLM, KI)</description>
+      <pubDate>Fri, 18 Dec 2026 12:30:02 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Smart-Steckdose mit Matter-Unterstützung von Sonoff für unter 9 Euro</title>
       <link>https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html</guid>
       <description>Die KI der Deutschen Telekom funktioniert sogar bei Anrufen ins Festnetz. Allerdings profitieren nicht alle, die das Telekom-Netz nutzen. (Telekom, Smartphone)</description>
       <pubDate>Mon, 14 Dec 2026 07:00:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: KI-Governance im Unternehmen aufbauen</title>
-      <link>https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html</guid>
-      <description>Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. (Golem Karrierewelt, KI)</description>
-      <pubDate>Mon, 14 Dec 2026 06:15:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
