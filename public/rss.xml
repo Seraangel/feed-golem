@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 06:31:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:36:14 GMT</lastBuildDate>
+    <item>
+      <title>Bundestag: IP-Adressen: drei Monate auf Vorrat</title>
+      <link>https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html</guid>
+      <description>Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. (Vorratsdatenspeicherung, Datenschutz)</description>
+      <pubDate>Sat, 19 Dec 2026 08:35:07 GMT</pubDate>
+    </item>
     <item>
       <title>RC-Auto Arrma Limitless 120 im Test: Komplett absurd und schneller als ein echtes Auto</title>
       <link>https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/fuenf-jahre-energy-sharing-wie-das-stromteilen-in-oesterreich-zum-massenphaenomen-wird-2612-216330.html</guid>
       <description>Fast 18.000 Energiegemeinschaften gibt es inzwischen in Österreich. Warum ein solcher Boom in Deutschland ausbleibt. Ein Bericht von Erich Moechel (Energie &amp; Klima, Smart Grid)</description>
       <pubDate>Mon, 14 Dec 2026 11:00:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Strömungssimulation: Formel 1 erlaubt ab 2028 GPUs und Machine Learning</title>
-      <link>https://www.golem.de/news/stroemungssimulation-formel-1-erlaubt-ab-2028-gpus-und-machine-learning-2612-216341.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/stroemungssimulation-formel-1-erlaubt-ab-2028-gpus-und-machine-learning-2612-216341.html</guid>
-      <description>Statt Taktfrequenz, Kernzahl und Rechenzeit, müssen Formel-1-Teams zukünftig ein Budget zur thermischen Verlustleistung auf ihre Hardware verteilen. (Formel 1, Prozessor)</description>
-      <pubDate>Mon, 14 Dec 2026 10:48:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
