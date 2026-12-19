@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 10:51:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:35:57 GMT</lastBuildDate>
+    <item>
+      <title>GPT-Live-1.2: ChatGPT tritt in die physische Welt ein</title>
+      <link>https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html</guid>
+      <description>ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. (ChatGPT, KI)</description>
+      <pubDate>Sat, 19 Dec 2026 11:34:08 GMT</pubDate>
+    </item>
     <item>
       <title>Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel</title>
       <link>https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html</guid>
       <description>Anhand eines Bestellimports zeigen wir, wann Kestra n8n, Airflow und Cron ersetzen kann und wann sich der Einsatz mehrerer Werkzeuge weiterhin lohnt. Ein Ratgebertext von Philip Lorenz (Softwareentwicklung, API)</description>
       <pubDate>Mon, 14 Dec 2026 12:30:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Verschiedene beliebte Philips-Hue-Lampen bei Amazon im Angebot</title>
-      <link>https://www.golem.de/news/anzeige-verschiedene-beliebte-philips-hue-lampen-bei-amazon-im-angebot-2612-216345.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-verschiedene-beliebte-philips-hue-lampen-bei-amazon-im-angebot-2612-216345.html</guid>
-      <description>Philips-Hue-Lampen können der Einstieg in die Smart-Home-Welt sein - und damit ein Weihnachtsgeschenk. Einige beliebte Modelle gibt es mit Rabatt. (Hue, Amazon)</description>
-      <pubDate>Mon, 14 Dec 2026 12:06:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
