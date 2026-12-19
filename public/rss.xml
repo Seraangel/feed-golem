@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 11:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:21:12 GMT</lastBuildDate>
+    <item>
+      <title>FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor</title>
+      <link>https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html</guid>
+      <description>Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (Luftfahrt, KI)</description>
+      <pubDate>Sat, 19 Dec 2026 12:17:02 GMT</pubDate>
+    </item>
     <item>
       <title>GPT-Live-1.2: ChatGPT tritt in die physische Welt ein</title>
       <link>https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/batterieherstellung-europaeische-zellproduktion-macht-noch-nicht-souveraen-2612-216348.html</guid>
       <description>Obwohl die Hälfte der Batteriezellen in Europas Autos vor Ort gefertigt wird, gibt es kaum europäische Hersteller. Das droht sich zu verschärfen. (Elektromobilität, Fraunhofer)</description>
       <pubDate>Mon, 14 Dec 2026 12:50:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Workflow-Orchestrierung mit Kestra: Wann Kestra n8n, Airflow und Cron überflüssig macht</title>
-      <link>https://www.golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html</guid>
-      <description>Anhand eines Bestellimports zeigen wir, wann Kestra n8n, Airflow und Cron ersetzen kann und wann sich der Einsatz mehrerer Werkzeuge weiterhin lohnt. Ein Ratgebertext von Philip Lorenz (Softwareentwicklung, API)</description>
-      <pubDate>Mon, 14 Dec 2026 12:30:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
