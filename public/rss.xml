@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 08:36:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:01:13 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Smart Home mit Go: Bewegungsdaten im Pacman-Stil animieren</title>
+      <link>https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html</guid>
+      <description>Strategisch positionierte Bewegungsmelder liefern Signale, die Mike Schilli mit einer Go-Terminal-App im Pacman-Look aufpoliert, um zu sehen, wer wo im Haus entlanggelaufen ist. Eine Anleitung von Michael Schilli (Smart Home, Softwareentwicklung)</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:09 GMT</pubDate>
+    </item>
     <item>
       <title>Bundestag: IP-Adressen: drei Monate auf Vorrat</title>
       <link>https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-bestseller-dashcam-fuers-auto-mit-4k-hdr-gps-zum-tiefpreis-bei-amazon-2612-216340.html</guid>
       <description>Eine beliebte Dashcam fürs Auto mit 4K-Auflösung, HDR-Technologie, GPS und 4G-Option zur Fernüberwachung ist bei Amazon reduziert. (Technik/Hardware, GPS)</description>
       <pubDate>Mon, 14 Dec 2026 11:15:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Fünf Jahre Energy Sharing: Wie das Stromteilen in Österreich zum Massenphänomen wird</title>
-      <link>https://www.golem.de/news/fuenf-jahre-energy-sharing-wie-das-stromteilen-in-oesterreich-zum-massenphaenomen-wird-2612-216330.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/fuenf-jahre-energy-sharing-wie-das-stromteilen-in-oesterreich-zum-massenphaenomen-wird-2612-216330.html</guid>
-      <description>Fast 18.000 Energiegemeinschaften gibt es inzwischen in Österreich. Warum ein solcher Boom in Deutschland ausbleibt. Ein Bericht von Erich Moechel (Energie &amp; Klima, Smart Grid)</description>
-      <pubDate>Mon, 14 Dec 2026 11:00:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
