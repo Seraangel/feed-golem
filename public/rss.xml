@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 09:45:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:20:52 GMT</lastBuildDate>
+    <item>
+      <title>Kernspaltung: Fünfter Atomreaktor erreicht 2026 Kritikalität</title>
+      <link>https://www.golem.de/news/kernspaltung-fuenfter-atomreaktor-erreicht-2026-kritikalitaet-2612-216578.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kernspaltung-fuenfter-atomreaktor-erreicht-2026-kritikalitaet-2612-216578.html</guid>
+      <description>Ein Startup hat einen gasgekühlten Reaktor getestet. Es hat bereits Lieferverträge mit der US-Armee geschlossen. (Atomkraft, Rechenzentrum)</description>
+      <pubDate>Sun, 20 Dec 2026 10:16:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Balkonkraftwerk mit bifazialen Modulen für Golem-Leser nur 289 Euro bei Kleines Kraftwerk</title>
       <link>https://www.golem.de/news/anzeige-balkonkraftwerk-mit-bifazialen-modulen-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2612-216553.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/gasversorgung-gasspeicher-bei-45-prozent-engpass-zum-ende-des-winters-moeglich-2612-216358.html</guid>
       <description>Bleibt die Kälte, könnte Gas knapp werden. Sinkende Speicher und mögliche Importstörungen erhöhen das Risiko. (Energie, Wirtschaft)</description>
       <pubDate>Mon, 14 Dec 2026 15:10:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Langsame Genehmigungen: Rechenzentrumsbau in Deutschland dauert fast fünf Jahre</title>
-      <link>https://www.golem.de/news/langsame-genehmigungen-rechenzentrumsbau-in-deutschland-dauert-fast-fuenf-jahre-2612-216357.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/langsame-genehmigungen-rechenzentrumsbau-in-deutschland-dauert-fast-fuenf-jahre-2612-216357.html</guid>
-      <description>Die Genehmigungsverfahren für Rechenzentren dauern in Deutschland deutlich länger als in anderen Ländern. (Rechenzentrum, Studien)</description>
-      <pubDate>Mon, 14 Dec 2026 14:45:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
