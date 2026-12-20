@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 09:05:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:35:50 GMT</lastBuildDate>
+    <item>
+      <title>Kochsalzbatterie: Eisen-Zink statt Nickel für günstige Großbatterie getestet</title>
+      <link>https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html</guid>
+      <description>In einer seit Jahrzehnten etablierten Batterie ist Nickel durch Eisen ersetzt worden. Das senkt Kosten und erhöht die Verfügbarkeit. (Akku, Smart Meter)</description>
+      <pubDate>Sun, 20 Dec 2026 09:33:02 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Selfhosting im Praxiseinsatz: Was es kostet, die Kontrolle über seine Daten zurückzuholen</title>
       <link>https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-agenten-warum-lob-bei-ki-bessere-ergebnisse-bringen-kann-2612-216354.html</guid>
       <description>Ermutigende Prompts könnten KI-Agenten bei komplexen Aufgaben zu besseren Ergebnissen und mehr Ausdauer verhelfen. (LLM, KI)</description>
       <pubDate>Mon, 14 Dec 2026 14:21:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriff: Identitäten von Spielern von Eve Online offengelegt</title>
-      <link>https://www.golem.de/news/cyberangriff-identitaeten-von-spielern-von-eve-online-offengelegt-2612-216351.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-identitaeten-von-spielern-von-eve-online-offengelegt-2612-216351.html</guid>
-      <description>Der Spielentwickler Fenris Creations veröffentlicht versehentlich Anmeldedaten für ein internes System auf seiner Website. (Cybercrime, Eve Online)</description>
-      <pubDate>Mon, 14 Dec 2026 13:49:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
