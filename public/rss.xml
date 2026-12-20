@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 13:25:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:30:50 GMT</lastBuildDate>
+    <item>
+      <title>iOS und macOS: Apple-Updates müssen wegen Exploits eingespielt werden</title>
+      <link>https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html</guid>
+      <description>Apple hat zahlreiche Sicherheitslücken in iOS und MacOS geschlossen. Es gibt bereits Exploits, weshalb das Aufspielen Pflicht ist. (Apple, iPhone)</description>
+      <pubDate>Sun, 20 Dec 2026 14:25:08 GMT</pubDate>
+    </item>
     <item>
       <title>ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher</title>
       <link>https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-kopfhoerer-mit-live-uebersetzung-fuer-37-99-euro-bei-amazon-2612-216367.html</guid>
       <description>Kabellose Kopfhörer mit Live-Übersetzung, Hi-Res-Audio, LDAC und ANC für Musik und Konferenz gibt es zum Sparpreis bei Amazon. (Kopfhörer, Audio/Video)</description>
       <pubDate>Mon, 14 Dec 2026 16:31:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hohe Speicherpreise: Corsair verschickt DDR5-RAM statt RGB-Attrappen</title>
-      <link>https://www.golem.de/news/hohe-speicherpreise-corsair-verschickt-ddr5-ram-statt-rgb-attrappen-2612-216363.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hohe-speicherpreise-corsair-verschickt-ddr5-ram-statt-rgb-attrappen-2612-216363.html</guid>
-      <description>Ein Corsair-Kunde hat für 50 US-Dollar ein RGB-Set bestellt. Die Lieferung war allerdings mehr wert. (RAM, Rechenzentrum)</description>
-      <pubDate>Mon, 14 Dec 2026 15:54:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
