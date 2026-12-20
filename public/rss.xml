@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 12:40:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:25:49 GMT</lastBuildDate>
+    <item>
+      <title>ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher</title>
+      <link>https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html</guid>
+      <description>ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. (Energiewende, Akku)</description>
+      <pubDate>Sun, 20 Dec 2026 13:21:04 GMT</pubDate>
+    </item>
     <item>
       <title>Epstein-Akten: KI setzt 182 geschredderte Dokumente zusammen</title>
       <link>https://www.golem.de/news/epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen-2612-216582.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/hohe-speicherpreise-corsair-verschickt-ddr5-ram-statt-rgb-attrappen-2612-216363.html</guid>
       <description>Ein Corsair-Kunde hat für 50 US-Dollar ein RGB-Set bestellt. Die Lieferung war allerdings mehr wert. (RAM, Rechenzentrum)</description>
       <pubDate>Mon, 14 Dec 2026 15:54:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung</title>
-      <link>https://www.golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html</guid>
-      <description>Die vollelektrische M3 ist das bislang schnellste und leistungsstärkste M-Modell von BMW. Die Ladeleistung ist höher als beim i3. (Elektroauto, Akku)</description>
-      <pubDate>Mon, 14 Dec 2026 15:39:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
