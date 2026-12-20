@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 06:35:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:05:50 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Selfhosting im Praxiseinsatz: Was es kostet, die Kontrolle über seine Daten zurückzuholen</title>
+      <link>https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html</guid>
+      <description>Unser Autor betreibt seine Dienste auf einem Heimserver. Er zeigt, wie er ihn absichert und wo er Kompromisse eingehen muss. Ein Erfahrungsbericht von Alex Mansour (Souveränität, Datenschutz)</description>
+      <pubDate>Sun, 20 Dec 2026 09:00:05 GMT</pubDate>
+    </item>
     <item>
       <title>GTA 6 im Test: Grand Theft Auto zwischen ganz großer Freiheit und Quicktime</title>
       <link>https://www.golem.de/news/gta-6-im-test-grand-theft-auto-zwischen-ganz-grosser-freiheit-und-quicktime-2612-216518.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-identitaeten-von-spielern-von-eve-online-offengelegt-2612-216351.html</guid>
       <description>Der Spielentwickler Fenris Creations veröffentlicht versehentlich Anmeldedaten für ein internes System auf seiner Website. (Cybercrime, Eve Online)</description>
       <pubDate>Mon, 14 Dec 2026 13:49:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Duo-Gram: App erzeugt schwebende Bilder auf iPhone Duo</title>
-      <link>https://www.golem.de/news/duo-gram-app-erzeugt-schwebende-bilder-auf-iphone-duo-2612-216353.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/duo-gram-app-erzeugt-schwebende-bilder-auf-iphone-duo-2612-216353.html</guid>
-      <description>Duo-Gram verwendet die Kamera des iPhone Duo und den Parallaxeneffekt, um Figuren wie Hologramme erscheinen zu lassen. (iPhone Duo, Apple)</description>
-      <pubDate>Mon, 14 Dec 2026 13:36:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
