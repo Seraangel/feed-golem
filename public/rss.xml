@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 15:20:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:30:49 GMT</lastBuildDate>
+    <item>
+      <title>Fortnite: Epic wirft Palworld aus dem Store und verschenkt es an Käufer</title>
+      <link>https://www.golem.de/news/fortnite-epic-wirft-palworld-aus-dem-store-und-verschenkt-es-an-kaeufer-2612-216625.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/fortnite-epic-wirft-palworld-aus-dem-store-und-verschenkt-es-an-kaeufer-2612-216625.html</guid>
+      <description>Nur drei Tage nach der Veröffentlichung ist Palworld nicht mehr im Epic Games Store. Eine Zusammenarbeit mit Fortnite ist geplatzt. (Palworld, Epic Games)</description>
+      <pubDate>Mon, 21 Dec 2026 15:25:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Apple Airpods Pro 3 jetzt wieder unter 200 Euro bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-apple-airpods-pro-3-jetzt-wieder-unter-200-euro-bei-amazon-2612-216624.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-bonai-set-mit-24-aa-und-aaa-akkus-fuer-nur-22-49-euro-bei-amazon-2612-216396.html</guid>
       <description>Das Bonai-Set kombiniert zwölf AA- und zwölf AAA-Akkus mit geringer Selbstentladung und soll bis zu 1.200 Ladezyklen überstehen. (Technik/Hardware)</description>
       <pubDate>Tue, 15 Dec 2026 12:37:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Opencode im Praxistest: Wie viel Entwickler steckt noch in KI-generiertem Code?</title>
-      <link>https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html</guid>
-      <description>Duplikate entfernen, Kundendaten sortieren: Wir stellen mehreren KI-Modellen eine einfache Aufgabe und prüfen ihre Lösungen. Ein Praxistest von Frank Hofmann und Thomas Osterried (KI, Python)</description>
-      <pubDate>Tue, 15 Dec 2026 12:31:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
