@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 12:25:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:35:50 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Agentische App-Builder: Wenn die Fachabteilung ihre Software selbst entwickelt</title>
+      <link>https://www.golem.de/news/agentische-app-builder-wenn-die-fachabteilung-ihre-software-selbst-entwickelt-2612-216577.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/agentische-app-builder-wenn-die-fachabteilung-ihre-software-selbst-entwickelt-2612-216577.html</guid>
+      <description>Mit Replit können Fachabteilungen eigene Apps entwickeln. Unser Test zeigt, wann es weiterhin die IT braucht. Ein Praxistest von Fabian Deitelhoff (KI, API)</description>
+      <pubDate>Mon, 21 Dec 2026 12:30:09 GMT</pubDate>
+    </item>
     <item>
       <title>Kundendaten abgeflossen: Ikea warnt vor Datenpanne bei Dienstleister</title>
       <link>https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/digitale-souveraenitaet-windows-anwendungen-bremsen-den-wechsel-zu-linux-2612-216364.html</guid>
       <description>Die Niederlande setzen bei ihrem Behördenarbeitsplatz auf NixOS. Ihre Erfahrungen zeigen, warum Deutschland schon vor dem Linux-Umstieg seine betriebskritische Software auf den Prüfstand stellen sollte. Ein Bericht von Lars Lubienetzki (Souveränität, Microsoft)</description>
       <pubDate>Tue, 15 Dec 2026 11:04:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Harmony: Nach zehn Minuten reagiert die Fernbedienung auf einen Tastendruck - wegen Logitechs Cloud</title>
-      <link>https://www.golem.de/news/harmony-nach-zehn-minuten-reagiert-die-fernbedienung-auf-einen-tastendruck-wegen-logitechs-cloud-2612-216389.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/harmony-nach-zehn-minuten-reagiert-die-fernbedienung-auf-einen-tastendruck-wegen-logitechs-cloud-2612-216389.html</guid>
-      <description>Mitunter hat es zehn Minuten gedauert, bis ein Tastendruck auf der Harmony-Fernbedienung reagiert hat. Logitech schweigt zur Ursache des Ausfalls. (Logitech, Smart Home)</description>
-      <pubDate>Tue, 15 Dec 2026 10:49:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
