@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 09:26:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:40:50 GMT</lastBuildDate>
+    <item>
+      <title>Smart-Home-Hersteller: Shelly Cloud pausiert nach Cyberangriff Firmware-Updates</title>
+      <link>https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html</guid>
+      <description>Wer Shelly Cloud für die Steuerung seiner Smart-Home-Geräte nutzt, sollte zügig sein Passwort ändern. Auch E-Mail- und IP-Adressen sind abgeflossen. (Datenleck, API)</description>
+      <pubDate>Mon, 21 Dec 2026 09:37:06 GMT</pubDate>
+    </item>
     <item>
       <title>Downdetector-Ranking: Microsoft führt die Ausfall-Bilanz 2026 an</title>
       <link>https://www.golem.de/news/downdetector-ranking-microsoft-fuehrt-die-ausfall-bilanz-2026-an-2612-216591.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html</guid>
       <description>Eine Turiner Richterin soll 27 Urteile mithilfe von KI verfasst haben - sie selbst spricht von Rechtschreibkorrektur. (ChatGPT, KI)</description>
       <pubDate>Tue, 15 Dec 2026 06:58:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>OpenAI Skydive: ChatGPT steuert jede Anwendung per Sprachbefehl</title>
-      <link>https://www.golem.de/news/openai-skydive-chatgpt-steuert-jede-anwendung-per-sprachbefehl-2612-216375.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/openai-skydive-chatgpt-steuert-jede-anwendung-per-sprachbefehl-2612-216375.html</guid>
-      <description>Skydive soll Computer per Sprach- oder Textbefehl bedienen. OpenAI verspricht das Ende manueller Bedienungen von User-Interfaces. (ChatGPT, Mac)</description>
-      <pubDate>Tue, 15 Dec 2026 06:44:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
