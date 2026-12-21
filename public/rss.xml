@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 10:15:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:30:49 GMT</lastBuildDate>
+    <item>
+      <title>Enerxcube: FSP bringt ATX-Netzteile mit integrierter USV</title>
+      <link>https://www.golem.de/news/enerxcube-fsp-bringt-atx-netzteile-mit-integrierter-usv-2612-216598.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/enerxcube-fsp-bringt-atx-netzteile-mit-integrierter-usv-2612-216598.html</guid>
+      <description>Anstatt eine extra USV neben den PC zu stellen, baut FSP diese bei einer neuen Serie von Netzteilen einfach mit ein. (Netzteil, Computer)</description>
+      <pubDate>Mon, 21 Dec 2026 10:26:09 GMT</pubDate>
+    </item>
     <item>
       <title>Spieleverfilmungen: Fallout-Macher nehmen sich Warcraft vor</title>
       <link>https://www.golem.de/news/spieleverfilmungen-fallout-macher-nehmen-sich-warcraft-vor-2612-216597.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html</guid>
       <description>Der Neobroker sichert Altersvorsorgedepots künftig selbst ab. Zur Wahl stehen eine 80-Prozent-Garantie und lebenslange Rente. (Versicherung, Wirtschaft)</description>
       <pubDate>Tue, 15 Dec 2026 08:02:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mailbird Next: Malware per Update an Windows-Systeme verteilt</title>
-      <link>https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html</guid>
-      <description>Bei Mailbird Next hat es einen Sicherheitsvorfall gegeben. Die offizielle Windows-Variante des E-Mail-Programms wurde mit Malware verseucht. (Malware, Virus)</description>
-      <pubDate>Tue, 15 Dec 2026 07:52:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
