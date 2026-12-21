@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 12:15:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:25:47 GMT</lastBuildDate>
+    <item>
+      <title>Kundendaten abgeflossen: Ikea warnt vor Datenpanne bei Dienstleister</title>
+      <link>https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html</guid>
+      <description>Ein Angreifer ist bei dem Dienstleister Yotpo an Daten der Ikea-Kundschaft gelangt. Auch der Refurbished-Händler Asgoodasnew ist betroffen. (Datenleck, Cyberwar)</description>
+      <pubDate>Mon, 21 Dec 2026 12:24:02 GMT</pubDate>
+    </item>
     <item>
       <title>Microsoft: Nadella warnt vor KI-Fortschritt als Dauersteuer auf Cyberabwehr</title>
       <link>https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/harmony-nach-zehn-minuten-reagiert-die-fernbedienung-auf-einen-tastendruck-wegen-logitechs-cloud-2612-216389.html</guid>
       <description>Mitunter hat es zehn Minuten gedauert, bis ein Tastendruck auf der Harmony-Fernbedienung reagiert hat. Logitech schweigt zur Ursache des Ausfalls. (Logitech, Smart Home)</description>
       <pubDate>Tue, 15 Dec 2026 10:49:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Angriffe mit NemesIIS: Über 80 Windows-Server von US-Behörden kompromittiert</title>
-      <link>https://www.golem.de/news/angriffe-mit-nemesiis-ueber-80-windows-server-von-us-behoerden-kompromittiert-2612-216385.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/angriffe-mit-nemesiis-ueber-80-windows-server-von-us-behoerden-kompromittiert-2612-216385.html</guid>
-      <description>Windows-Systeme mit IIS-Webserver werden massenhaft mit NemesIIS-Exploits infiltriert. Mehrere Cybersicherheitsfirmen liefern nun Zahlen zum Ausmaß. (Cybercrime, Microsoft)</description>
-      <pubDate>Tue, 15 Dec 2026 10:26:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
