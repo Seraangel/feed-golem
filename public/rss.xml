@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 08:11:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:50:50 GMT</lastBuildDate>
+    <item>
+      <title>Exportkontrollen für KI-Chips: USA setzen drei japanische KI-Firmen auf schwarze Liste</title>
+      <link>https://www.golem.de/news/exportkontrollen-fuer-ki-chips-usa-setzen-drei-japanische-ki-firmen-auf-schwarze-liste-2612-216593.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-fuer-ki-chips-usa-setzen-drei-japanische-ki-firmen-auf-schwarze-liste-2612-216593.html</guid>
+      <description>Für Lieferungen ist nun eine US-Genehmigung nötig. Der Nvidia-Partner Ubitus will die Einstufung anfechten. (KI, Grafikkarten)</description>
+      <pubDate>Mon, 21 Dec 2026 08:49:04 GMT</pubDate>
+    </item>
     <item>
       <title>Datenpanne bei Schnäppchenportal: Mydealz rät nach IT-Einbruch zum Passwortwechsel</title>
       <link>https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it-einbruch-zum-passwortwechsel-2612-216590.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/operation-dystopia-schlag-gegen-ransomware-gruppe-akira-2612-216369.html</guid>
       <description>Ermittler aus neun Ländern nahmen die Infrastruktur der Cyberkriminellen-Gruppierung Akira ins Visier. (Ransomware, Politik)</description>
       <pubDate>Tue, 15 Dec 2026 06:35:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Exportkontrollen: Millisekunden-Ping soll Schmuggel mit Nvidia-Chips aufdecken</title>
-      <link>https://www.golem.de/news/exportkontrollen-millisekunden-ping-soll-schmuggel-mit-nvidia-chips-aufdecken-2612-216368.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-millisekunden-ping-soll-schmuggel-mit-nvidia-chips-aufdecken-2612-216368.html</guid>
-      <description>Der US-Kongress erwägt eine Ortungspflicht für KI-Chips. Ihre Antwortzeit auf ein Serversignal könnte zeigen, wo sie ungefähr sind. (Nvidia, Grafikkarten)</description>
-      <pubDate>Tue, 15 Dec 2026 06:24:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
