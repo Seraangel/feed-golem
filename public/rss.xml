@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 13:40:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:05:50 GMT</lastBuildDate>
+    <item>
+      <title>Valve: Steam funktioniert jetzt auch ohne Internet besser</title>
+      <link>https://www.golem.de/news/valve-steam-funktioniert-jetzt-auch-ohne-internet-besser-2612-216619.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/valve-steam-funktioniert-jetzt-auch-ohne-internet-besser-2612-216619.html</guid>
+      <description>Valve verbessert den Offlinemodus von Steam massiv. Vor allem Besitzer eines Steam Deck profitieren von den Neuerungen des Clients. (Steam, Valve)</description>
+      <pubDate>Mon, 21 Dec 2026 14:02:11 GMT</pubDate>
+    </item>
     <item>
       <title>Bahnsteigsperren geplant: Noch ein Grund mehr, seinen Zug zu verpassen</title>
       <link>https://www.golem.de/news/bahnsteigsperren-geplant-noch-ein-grund-mehr-seinen-zug-zu-verpassen-2612-216609.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/vodafone-ziggo-zahlreiche-modems-durch-cyberangriff-dauerhaft-zerstoert-2612-216393.html</guid>
       <description>Durch eine Sicherheitslücke sind in den Niederlanden Modems von Vodafone Ziggo beschädigt worden. Rund 11.000 Geräte mussten ausgetauscht werden. (Sicherheitslücke, Cyberwar)</description>
       <pubDate>Tue, 15 Dec 2026 11:39:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Videotürklingel mit Dual-Kamera und Kartenslot reduziert bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-videotuerklingel-mit-dual-kamera-und-kartenslot-reduziert-bei-amazon-2612-216392.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-videotuerklingel-mit-dual-kamera-und-kartenslot-reduziert-bei-amazon-2612-216392.html</guid>
-      <description>Eine Videotürklingel mit Dual-Kamera, 2K-Auflösung, Paketerkennung und Kartenslot gibt es zum Aktionspreis bei Amazon. (Technik/Hardware, Anker)</description>
-      <pubDate>Tue, 15 Dec 2026 11:31:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
