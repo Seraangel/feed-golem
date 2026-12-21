@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 07:35:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:55:49 GMT</lastBuildDate>
+    <item>
+      <title>Spieleentwicklung: Entwickler kapituliert nach ChatGPT-Klon seines Spiels</title>
+      <link>https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html</guid>
+      <description>Fünf Jahre steckte ein Indie-Entwickler in ein Rennspiel. Dann entstand eine KI-Kopie in nur 20 Minuten. (Spiele-Entwicklung, KI)</description>
+      <pubDate>Mon, 21 Dec 2026 07:50:10 GMT</pubDate>
+    </item>
     <item>
       <title>KI-Sicherheit: KI-Agenten schreiben Gedichte und trainieren eine "Tochter"</title>
       <link>https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-souveraenitaet-zwischen-cloud-und-eigener-infrastruktur-2612-216349.html</guid>
       <description>KI-Souveränität erfordert Kontrolle über Daten, Modelle und Infrastruktur. Ein Online-Workshop zeigt, wie Unternehmen technische und wirtschaftliche Alternativen bewerten. (Golem Karrierewelt, KI)</description>
       <pubDate>Tue, 15 Dec 2026 06:15:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rotierende Massen: Software kann Kraftwerksturbinen ersetzen</title>
-      <link>https://www.golem.de/news/rotierende-massen-software-kann-kraftwerksturbinen-ersetzen-2612-216356.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rotierende-massen-software-kann-kraftwerksturbinen-ersetzen-2612-216356.html</guid>
-      <description>Dem jahrzehntealten Stromnetz gehen die frequenzgebenden Turbinen aus. Simple Maßnahmen können dies kompensieren. (Energiewende, Solarenergie)</description>
-      <pubDate>Tue, 15 Dec 2026 06:15:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
