@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 15:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:20:49 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Microsoft 365 Copilot sicher einführen und administrieren</title>
+      <link>https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-einfuehren-und-administrieren-2612-216421.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-einfuehren-und-administrieren-2612-216421.html</guid>
+      <description>Microsoft 365 Copilot stellt neue Anforderungen an Zugriffssteuerung und Datenschutz. Ein Online-Workshop vermittelt die technische Vorbereitung und Administration. (Golem Karrierewelt, KI)</description>
+      <pubDate>Mon, 21 Dec 2026 06:15:03 GMT</pubDate>
+    </item>
     <item>
       <title>Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone</title>
       <link>https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ethical-hacking-die-eigene-it-auf-schwachstellen-pruefen-2612-216347.html</guid>
       <description>Ethical Hacking hilft, Sicherheitslücken in der eigenen IT zu erkennen. Ein dreitägiger Online-Workshop vermittelt die Grundlagen professioneller Penetrationstests. (Golem Karrierewelt, Server-Applikationen)</description>
       <pubDate>Mon, 14 Dec 2026 17:45:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) KI und IT-Sicherheit: Der wahre Preis der jüngsten Cyberpanik</title>
-      <link>https://www.golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html</guid>
-      <description>Zwischen Alarmismus und Verharmlosung: Die Financial Times erklärt, was uns das Jahr-2000-Problem für die KI-Ära lehrt. Von Richard Waters (KI, Bruce Schneier)</description>
-      <pubDate>Mon, 14 Dec 2026 17:00:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
