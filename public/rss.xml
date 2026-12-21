@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 10:40:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:51:06 GMT</lastBuildDate>
+    <item>
+      <title>Gamedev: Bioshock-Erfinder hält erst GTA 6 für echtes Next Gen</title>
+      <link>https://www.golem.de/news/gamedev-bioshock-erfinder-haelt-erst-gta-6-fuer-echtes-next-gen-2612-216599.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gamedev-bioshock-erfinder-haelt-erst-gta-6-fuer-echtes-next-gen-2612-216599.html</guid>
+      <description>Hohe Entwicklungskosten bremsen laut Ken Levine die Spielebranche. Rockstar Games habe mit GTA 6 gezeigt, was trotzdem möglich ist. (GTA 6, Take-Two)</description>
+      <pubDate>Mon, 21 Dec 2026 10:49:10 GMT</pubDate>
+    </item>
     <item>
       <title>Industriesteuerungen: Python-Malware manipuliert Hunderte Industriesteuerungen</title>
       <link>https://www.golem.de/news/industriesteuerungen-python-malware-manipuliert-hunderte-industriesteuerungen-2612-216600.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html</guid>
       <description>Internen Dokumenten zufolge hat Meta binnen weniger Monate 20 Millionen Bücher gekauft, gescannt und offenbar zerstört. (Meta, Urheberrecht)</description>
       <pubDate>Tue, 15 Dec 2026 09:15:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Wenn KI-Piloten funktionieren, aber die Skalierung scheitert</title>
-      <link>https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html</guid>
-      <description>KI-Piloten überzeugen, doch im produktiven Betrieb entstehen neue Risiken. Warum Infrastruktur, Security und Datenkontrolle über den Erfolg entscheiden. (Telekom, KI)</description>
-      <pubDate>Tue, 15 Dec 2026 08:06:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
