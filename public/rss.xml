@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 09:40:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:50:50 GMT</lastBuildDate>
+    <item>
+      <title>Exportkontrollen: US-Handelsminister will geschmuggelte KI-Chips abschalten lassen</title>
+      <link>https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html</guid>
+      <description>Howard Lutnick will erreichen, dass exportbeschränkte Chips einen Kill-Switch erhalten. Gelangen sie China, sollen sie deaktiviert werden. (Nvidia, Grafikkarten)</description>
+      <pubDate>Mon, 21 Dec 2026 09:49:04 GMT</pubDate>
+    </item>
     <item>
       <title>Smart-Home-Hersteller: Shelly Cloud pausiert nach Cyberangriff Firmware-Updates</title>
       <link>https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/lion-swarm-autonomy-lockheed-martin-laesst-koordinierten-drohnenschwarm-fliegen-2612-216373.html</guid>
       <description>In North Dakota hat eine Person einen Drohnenschwarm per KI und Sprache gesteuert. Offen bleibt, wie verlässlich das System im Einsatz ist. (Drohne, Politik)</description>
       <pubDate>Tue, 15 Dec 2026 07:21:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI: Urteile mit ChatGPT bringen Richterin vor Disziplinargericht</title>
-      <link>https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-urteile-mit-chatgpt-bringen-richterin-vor-disziplinargericht-2612-216374.html</guid>
-      <description>Eine Turiner Richterin soll 27 Urteile mithilfe von KI verfasst haben - sie selbst spricht von Rechtschreibkorrektur. (ChatGPT, KI)</description>
-      <pubDate>Tue, 15 Dec 2026 06:58:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
