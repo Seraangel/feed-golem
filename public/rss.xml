@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 07:55:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:48 GMT</lastBuildDate>
+    <item>
+      <title>Datenpanne bei Schnäppchenportal: Mydealz rät nach IT-Einbruch zum Passwortwechsel</title>
+      <link>https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it-einbruch-zum-passwortwechsel-2612-216590.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it-einbruch-zum-passwortwechsel-2612-216590.html</guid>
+      <description>Ein Unbefugter ist an eine Nutzerdatenbank von Mydealz gelangt. Er hat unter anderem E-Mail-Adressen und Passwort-Hashes erbeutet. (Datenleck, Cyberwar)</description>
+      <pubDate>Mon, 21 Dec 2026 07:57:02 GMT</pubDate>
+    </item>
     <item>
       <title>Spieleentwicklung: Entwickler kapituliert nach ChatGPT-Klon seines Spiels</title>
       <link>https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-millisekunden-ping-soll-schmuggel-mit-nvidia-chips-aufdecken-2612-216368.html</guid>
       <description>Der US-Kongress erwägt eine Ortungspflicht für KI-Chips. Ihre Antwortzeit auf ein Serversignal könnte zeigen, wo sie ungefähr sind. (Nvidia, Grafikkarten)</description>
       <pubDate>Tue, 15 Dec 2026 06:24:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: KI-Souveränität zwischen Cloud und eigener Infrastruktur</title>
-      <link>https://www.golem.de/news/anzeige-ki-souveraenitaet-zwischen-cloud-und-eigener-infrastruktur-2612-216349.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-souveraenitaet-zwischen-cloud-und-eigener-infrastruktur-2612-216349.html</guid>
-      <description>KI-Souveränität erfordert Kontrolle über Daten, Modelle und Infrastruktur. Ein Online-Workshop zeigt, wie Unternehmen technische und wirtschaftliche Alternativen bewerten. (Golem Karrierewelt, KI)</description>
-      <pubDate>Tue, 15 Dec 2026 06:15:13 GMT</pubDate>
     </item>
   </channel>
 </rss>
