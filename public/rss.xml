@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 10:30:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:40:49 GMT</lastBuildDate>
+    <item>
+      <title>Industriesteuerungen: Python-Malware manipuliert Hunderte Industriesteuerungen</title>
+      <link>https://www.golem.de/news/industriesteuerungen-python-malware-manipuliert-hunderte-industriesteuerungen-2612-216600.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/industriesteuerungen-python-malware-manipuliert-hunderte-industriesteuerungen-2612-216600.html</guid>
+      <description>Angreifer haben Hunderte Industriesteuerungen manipuliert, auch bei US-Wasserversorgern. Dafür reichten zwei Python-Skripte. (Malware, Virus)</description>
+      <pubDate>Mon, 21 Dec 2026 10:37:02 GMT</pubDate>
+    </item>
     <item>
       <title>Enerxcube: FSP bringt ATX-Netzteile mit integrierter USV</title>
       <link>https://www.golem.de/news/enerxcube-fsp-bringt-atx-netzteile-mit-integrierter-usv-2612-216598.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html</guid>
       <description>KI-Piloten überzeugen, doch im produktiven Betrieb entstehen neue Risiken. Warum Infrastruktur, Security und Datenkontrolle über den Erfolg entscheiden. (Telekom, KI)</description>
       <pubDate>Tue, 15 Dec 2026 08:06:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Altersvorsorgedepot: Trade Republic macht sich zum Rentenversicherer</title>
-      <link>https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html</guid>
-      <description>Der Neobroker sichert Altersvorsorgedepots künftig selbst ab. Zur Wahl stehen eine 80-Prozent-Garantie und lebenslange Rente. (Versicherung, Wirtschaft)</description>
-      <pubDate>Tue, 15 Dec 2026 08:02:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
