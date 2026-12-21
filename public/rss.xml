@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 06:20:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:26:12 GMT</lastBuildDate>
+    <item>
+      <title>Deutsche Bahn: Bilger will Ticketschranken an Bahnhöfen testen</title>
+      <link>https://www.golem.de/news/deutsche-bahn-bilger-will-ticketschranken-an-bahnhoefen-testen-2612-216587.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/deutsche-bahn-bilger-will-ticketschranken-an-bahnhoefen-testen-2612-216587.html</guid>
+      <description>Der Verkehrsminister will an einzelnen Bahnhöfen ausprobieren, ob Fahrkartenkontrollen schon am Zugang zum Bahnsteig sinnvoll sind. (Deutsche Bahn, Politik)</description>
+      <pubDate>Mon, 21 Dec 2026 06:24:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Microsoft 365 Copilot sicher einführen und administrieren</title>
       <link>https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-einfuehren-und-administrieren-2612-216421.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/europaparlament-countdown-zum-verbrenner-aus-und-made-in-europe-2612-216365.html</guid>
       <description>Das Europaparlament stimmt heute über das Verbrenner-Aus und Made in Europe ab. Es geht um CO2-Ziele, Biokraftstoffe und darum, wer dazugehört. Ein Bericht von Franz W. Rother (Verbrennerverbot, Auto)</description>
       <pubDate>Tue, 15 Dec 2026 05:00:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mit Ethical Hacking die eigene IT auf Schwachstellen prüfen</title>
-      <link>https://www.golem.de/news/anzeige-mit-ethical-hacking-die-eigene-it-auf-schwachstellen-pruefen-2612-216347.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ethical-hacking-die-eigene-it-auf-schwachstellen-pruefen-2612-216347.html</guid>
-      <description>Ethical Hacking hilft, Sicherheitslücken in der eigenen IT zu erkennen. Ein dreitägiger Online-Workshop vermittelt die Grundlagen professioneller Penetrationstests. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Mon, 14 Dec 2026 17:45:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
