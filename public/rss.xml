@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 16:10:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:20:50 GMT</lastBuildDate>
+    <item>
+      <title>FSD Supervised: Tesla führt Assisted Driving in Deutschland ein</title>
+      <link>https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html</guid>
+      <description>Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. (Tesla, Elektroauto)</description>
+      <pubDate>Tue, 22 Dec 2026 16:15:05 GMT</pubDate>
+    </item>
     <item>
       <title>Nurflügler im Selbstbau: 290 Gramm leichter Langstreckenflieger fliegt 20 km weit</title>
       <link>https://www.golem.de/news/nurfluegler-im-selbstbau-290-gramm-leichter-langstreckenflieger-fliegt-20-km-weit-2612-216671.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/g20-gipfel-usa-und-china-wollen-bei-halbleitern-kooperieren-2612-216455.html</guid>
       <description>Zuletzt verschärften die USA Beschränkungen bei Chips und Halbleiterfertigung. Trump und Xi sollen nun eine engere Zusammenarbeit vereinbart haben. (China, Nvidia)</description>
       <pubDate>Wed, 16 Dec 2026 12:43:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Karriere in der Softwareentwicklung: Wie man noch Seniorentwickler wird, wenn KI die Juniorarbeit übernimmt</title>
-      <link>https://www.golem.de/news/karriere-in-der-softwareentwicklung-wie-man-noch-seniorentwickler-wird-wenn-ki-die-juniorarbeit-uebernimmt-2612-216417.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/karriere-in-der-softwareentwicklung-wie-man-noch-seniorentwickler-wird-wenn-ki-die-juniorarbeit-uebernimmt-2612-216417.html</guid>
-      <description>70 Prozent weniger Einstiegsstellen in der Softwareentwicklung: Wir rechnen vor, was es kostet, Juniors auszubilden und Seniors später einzukaufen. Eine Analyse von Benedikt Matthes (KI, Server)</description>
-      <pubDate>Wed, 16 Dec 2026 12:30:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
