@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 10:15:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:40:51 GMT</lastBuildDate>
+    <item>
+      <title>Authentifizierung: Lücke in Nextcloud Server erlaubt Umgehung der 2FA</title>
+      <link>https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html</guid>
+      <description>Mit nur einem NUL-Byte lässt sich die Zwei-Faktor-Authentifizierung von Nextcloud Server aushebeln. Instanzen sollten dringend abgesichert werden. (Sicherheitslücke, Server)</description>
+      <pubDate>Tue, 22 Dec 2026 10:35:08 GMT</pubDate>
+    </item>
     <item>
       <title>GPS-Spoofing: Ukraine lässt russische Drohnen glauben, sie seien in Peru</title>
       <link>https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html</guid>
       <description>Eine kritische Sicherheitslücke gefährdet mehrere VMware-Produkte. Anfällige Systeme werden mittels KI in Sekundenschnelle infiltriert. (Sicherheitslücke, Virtualisierung)</description>
       <pubDate>Wed, 16 Dec 2026 08:02:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Simsalasim: Unbegrenzte Datenflatrate für 10 Euro startet in Kürze mit Rewards</title>
-      <link>https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html</guid>
-      <description>Wer den Simsalasim-Tarif buchen möchte, sollte sich besser werben lassen. Mit dem Prämienprogramm sind mehrere Gratismonate möglich. (Simsalasim, Mobilfunk)</description>
-      <pubDate>Wed, 16 Dec 2026 07:54:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
