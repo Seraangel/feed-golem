@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 11:35:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:45:51 GMT</lastBuildDate>
+    <item>
+      <title>Sorge vor KI-Angriffen: Signal Iduna nimmt zum Jahreswechsel Kundenportal offline</title>
+      <link>https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html</guid>
+      <description>Die Lage um KI-gestützte Cyberangriffe könnte sich über die Feiertage weiter verschärfen. Die Versicherung Signal Iduna schaltet vorsorglich ab. (Cybercrime, KI)</description>
+      <pubDate>Tue, 22 Dec 2026 11:43:03 GMT</pubDate>
+    </item>
     <item>
       <title>LPDIMM: Longsys kündigt LPDDR auf steckbarem Modul an</title>
       <link>https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spieleentwicklung-ki-vision-von-epic-fuehrt-zu-kurssturz-bei-take-two-2612-216439.html</guid>
       <description>Die Führungsspitze von Epic Games hält die Entwicklung eines Spiels wie GTA 6 mithilfe von KI in wenigen Monaten für möglich. (GTA 6, KI)</description>
       <pubDate>Wed, 16 Dec 2026 08:48:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>IT-Sicherheit in Kommunen: Spielerisch gegen den Ernstfall</title>
-      <link>https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html</guid>
-      <description>Virtuell auf den Watzmann steigen und dabei Cyberangriffe abwehren: Zwei Projekte zeigen, wie Kommunen sicherer werden. Denn noch nie mussten Kommunen so viele Cyberangriffe abwehren wie heutzutage. Ein Bericht von Gerd Mischler (Security, Phishing)</description>
-      <pubDate>Wed, 16 Dec 2026 08:30:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
