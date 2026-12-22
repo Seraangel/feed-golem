@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 16:41:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:00:56 GMT</lastBuildDate>
+    <item>
+      <title>Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt</title>
+      <link>https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html</guid>
+      <description>Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit übermäßigem Datenschutz erschweren. (Bundesbeauftragter für Datenschutz und I, Soziales Netz)</description>
+      <pubDate>Tue, 22 Dec 2026 16:56:05 GMT</pubDate>
+    </item>
     <item>
       <title>Vorhersageplattformen: USA beschließt Gesetz gegen Wetten auf Kriege und Todesfälle</title>
       <link>https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html</guid>
       <description>Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. (Kernfusion, Supercomputer)</description>
       <pubDate>Wed, 16 Dec 2026 13:46:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Von Openoffice bis Virtualbox: Was Oracle kaufen, aber nicht kontrollieren kann</title>
-      <link>https://www.golem.de/news/von-openoffice-bis-virtualbox-was-oracle-kaufen-aber-nicht-kontrollieren-kann-2612-216450.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/von-openoffice-bis-virtualbox-was-oracle-kaufen-aber-nicht-kontrollieren-kann-2612-216450.html</guid>
-      <description>MySQL, Java, Openoffice und andere Projekte nahmen unter Oracle sehr unterschiedliche Wege. Nicht alle blieben beim Konzern. Von Mike Faust (Open Source, MySQL)</description>
-      <pubDate>Wed, 16 Dec 2026 13:30:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
