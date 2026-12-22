@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 10:56:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:01:07 GMT</lastBuildDate>
+    <item>
+      <title>Indiegames: Auch im Schatten von GTA 6 entstehen Millionenhits</title>
+      <link>https://www.golem.de/news/indiegames-auch-im-schatten-von-gta-6-entstehen-millionenhits-2612-216037.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/indiegames-auch-im-schatten-von-gta-6-entstehen-millionenhits-2612-216037.html</guid>
+      <description>Während GTA 6 die Schlagzeilen beherrscht, feiern kleine Entwickler große Erfolge. Sechs Indiegames, die sich zu entdecken lohnen. Von Rainer Sigl (Indiegames, Steam)</description>
+      <pubDate>Tue, 22 Dec 2026 11:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>KI Unternehmensplanung: SAP will in Milliardenübernahme Pigment kaufen</title>
       <link>https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html</guid>
       <description>Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben. (Jensen Huang, Nvidia)</description>
       <pubDate>Wed, 16 Dec 2026 08:21:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>1 TByte in zehn Minuten: Googles KI-Agent schreibt SSDs im Rekordtempo voll</title>
-      <link>https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html</guid>
-      <description>Ein Logging-Fehler in Googles KI-Werkzeug Antigravity schreibt Protokolle ständig komplett neu. Für die Desktop-App gibt es daher ein Update. (Google, Speichermedien)</description>
-      <pubDate>Wed, 16 Dec 2026 08:13:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
