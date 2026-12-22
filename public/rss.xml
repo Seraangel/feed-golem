@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 11:01:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:35:51 GMT</lastBuildDate>
+    <item>
+      <title>LPDIMM: Longsys kündigt LPDDR auf steckbarem Modul an</title>
+      <link>https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html</guid>
+      <description>LPDDR5 ist sparsamer und schneller als DDR5-RAM, wird aber bislang meist verlötet. LPDIMM soll eine kostengünstige Alternative zu LPCAMM werden. (RAM, Notebook)</description>
+      <pubDate>Tue, 22 Dec 2026 11:31:04 GMT</pubDate>
+    </item>
     <item>
       <title>Indiegames: Auch im Schatten von GTA 6 entstehen Millionenhits</title>
       <link>https://www.golem.de/news/indiegames-auch-im-schatten-von-gta-6-entstehen-millionenhits-2612-216037.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html</guid>
       <description>Virtuell auf den Watzmann steigen und dabei Cyberangriffe abwehren: Zwei Projekte zeigen, wie Kommunen sicherer werden. Denn noch nie mussten Kommunen so viele Cyberangriffe abwehren wie heutzutage. Ein Bericht von Gerd Mischler (Security, Phishing)</description>
       <pubDate>Wed, 16 Dec 2026 08:30:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt</title>
-      <link>https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html</guid>
-      <description>Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben. (Jensen Huang, Nvidia)</description>
-      <pubDate>Wed, 16 Dec 2026 08:21:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
