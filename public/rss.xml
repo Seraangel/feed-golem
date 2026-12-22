@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 09:15:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:20:52 GMT</lastBuildDate>
+    <item>
+      <title>Cybercrime-Gruppe Shinyhunters: Breachforums-Betreiber sollen Daten von über 60 Firmen gestohlen haben</title>
+      <link>https://www.golem.de/news/cybercrime-gruppe-shinyhunters-breachforums-betreiber-sollen-daten-von-ueber-60-firmen-gestohlen-haben-2612-216640.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/cybercrime-gruppe-shinyhunters-breachforums-betreiber-sollen-daten-von-ueber-60-firmen-gestohlen-haben-2612-216640.html</guid>
+      <description>Laut US-Anklage soll einer der Männer durch Erpressung über 6,9 Millionen US-Dollar erhalten haben. (Cybercrime, Datenschutz)</description>
+      <pubDate>Tue, 22 Dec 2026 09:19:01 GMT</pubDate>
+    </item>
     <item>
       <title>Schnellzüge: Datenleck betrifft Fahrgäste von Eurostar</title>
       <link>https://www.golem.de/news/schnellzuege-datenleck-betrifft-fahrgaeste-von-eurostar-2612-216639.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-microsoft-purview-sensible-unternehmensdaten-schuetzen-2612-216371.html</guid>
       <description>Microsoft Purview verbindet Datenklassifizierung und Schutz vor Datenverlust. Ein Online-Workshop zeigt, wie Administratoren abgestufte Schutzrichtlinien entwickeln. (Golem Karrierewelt, Server-Applikationen)</description>
       <pubDate>Wed, 16 Dec 2026 06:15:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI</title>
-      <link>https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html</guid>
-      <description>Apple erneuert Safari, Health und den Standby-Modus. Bei Siri AI und den Audio-Funktionen bleibt die EU außen vor. (iOS, Apple)</description>
-      <pubDate>Tue, 15 Dec 2026 18:18:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
