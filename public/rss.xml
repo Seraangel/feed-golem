@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 07:35:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:40:46 GMT</lastBuildDate>
+    <item>
+      <title>Apple warnt: Aktiv ausgenutzte iOS-Lücke gefährdet iPhones</title>
+      <link>https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html</guid>
+      <description>Eine gefährliche Sicherheitslücke in iOS wird bereits aktiv ausgenutzt. Apple verteilt schützende Updates, aber nicht nur für das iPhone. (Sicherheitslücke, Apple)</description>
+      <pubDate>Tue, 22 Dec 2026 07:37:04 GMT</pubDate>
+    </item>
     <item>
       <title>Interne Schätzungen: Anthropic rechnet bis Sommer mit selbstverbessernder KI</title>
       <link>https://www.golem.de/news/interne-schaetzungen-anthropic-rechnet-bis-sommer-mit-selbstverbessernder-ki-2612-216634.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/strompreise-schweden-redet-ueber-kernkraft-und-vergisst-energieausbau-2612-216416.html</guid>
       <description>In Schweden steigen die Strompreise und das Land sieht die Schuld im deutschen Atomausstieg. Die tatsächlichen Gründe sind vertraut. (Strom, Rechenzentrum)</description>
       <pubDate>Tue, 15 Dec 2026 16:06:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI im US-Verteidigungsministerium: IT-Chefin des Pentagon hält Anthropic-Aktien</title>
-      <link>https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html</guid>
-      <description>Zuvor half Kirsten Davies, Anthropic im Pentagon zu verbieten. Die Aktien sollen verkauft werden, falls sie als Cyberdirektorin der USA bestätigt wird. (KI, Politik)</description>
-      <pubDate>Tue, 15 Dec 2026 15:42:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
