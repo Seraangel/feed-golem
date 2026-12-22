@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 14:30:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:55:48 GMT</lastBuildDate>
+    <item>
+      <title>Sicherheitsvorfall beim Bewertungsdienst: Caseking-Kundendaten bei Dienstleister Yotpo entwendet</title>
+      <link>https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html</guid>
+      <description>Caseking hat die Zusammenarbeit mit Yotpo nach eigenen Angaben beendet und die Löschung der dort verbliebenen Kundendaten veranlasst. (Datenleck, Sicherheitslücke)</description>
+      <pubDate>Tue, 22 Dec 2026 14:49:03 GMT</pubDate>
+    </item>
     <item>
       <title>Playstation: Sony will die Controller-Latenz mit KI austricksen</title>
       <link>https://www.golem.de/news/playstation-sony-will-die-controller-latenz-mit-ki-austricksen-2612-216663.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/lidl-plus-lidl-begrenzt-das-einloesen-von-sammelpunkten-und-macht-es-schwer-das-zu-erfahren-2612-216449.html</guid>
       <description>Selbst im Lidl-Markt konnte man uns nicht weiterhelfen. Wer viele Punkte über Lidl Plus gesammelt hat, sollte noch vor Jahresende handeln. (Lidl, Wirtschaft)</description>
       <pubDate>Wed, 16 Dec 2026 11:07:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wärmewende: Erdbecken speichert Wärme für den Winter</title>
-      <link>https://www.golem.de/news/waermewende-erdbecken-speichert-waerme-fuer-den-winter-2612-216448.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/waermewende-erdbecken-speichert-waerme-fuer-den-winter-2612-216448.html</guid>
-      <description>Einer der weltweit größten Erdbeckenspeicher wird in Kassel gebaut. Er soll nicht benötigte Wärme aus dem Sommer im Winter verfügbar machen. (Energiewende, Strom)</description>
-      <pubDate>Wed, 16 Dec 2026 10:50:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
