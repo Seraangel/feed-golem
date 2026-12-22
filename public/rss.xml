@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 08:55:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:15:50 GMT</lastBuildDate>
+    <item>
+      <title>Schnellzüge: Datenleck betrifft Fahrgäste von Eurostar</title>
+      <link>https://www.golem.de/news/schnellzuege-datenleck-betrifft-fahrgaeste-von-eurostar-2612-216639.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/schnellzuege-datenleck-betrifft-fahrgaeste-von-eurostar-2612-216639.html</guid>
+      <description>Bei einem Zulieferer sind Daten von Eurostar-Fahrgästen abgeflossen. Auch E-Mail-Adressen und Rufnummern sind dabei. Es drohen Phishingangriffe. (Datenleck, Phishing)</description>
+      <pubDate>Tue, 22 Dec 2026 09:11:11 GMT</pubDate>
+    </item>
     <item>
       <title>Elektroflugzeug: Dieser Flieger soll 400 Kilometer ohne Kerosin schaffen</title>
       <link>https://www.golem.de/news/elektroflugzeug-dieser-flieger-soll-400-kilometer-ohne-kerosin-schaffen-2612-216636.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html</guid>
       <description>Apple erneuert Safari, Health und den Standby-Modus. Bei Siri AI und den Audio-Funktionen bleibt die EU außen vor. (iOS, Apple)</description>
       <pubDate>Tue, 15 Dec 2026 18:18:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Star Trek - Publikumsliebling unter den neueren Serien jetzt günstiger</title>
-      <link>https://www.golem.de/news/anzeige-star-trek-publikumsliebling-unter-den-neueren-serien-jetzt-guenstiger-2612-216420.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-star-trek-publikumsliebling-unter-den-neueren-serien-jetzt-guenstiger-2612-216420.html</guid>
-      <description>Lower Decks mauserte sich zum Fanliebling unter den modernen Star-Trek-Serien. Nun gibt es die Serie befristet unter Vergleichspreis. (Star Trek, Technik/Hardware)</description>
-      <pubDate>Tue, 15 Dec 2026 17:52:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
