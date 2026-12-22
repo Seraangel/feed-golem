@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 08:45:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:55:50 GMT</lastBuildDate>
+    <item>
+      <title>Elektroflugzeug: Dieser Flieger soll 400 Kilometer ohne Kerosin schaffen</title>
+      <link>https://www.golem.de/news/elektroflugzeug-dieser-flieger-soll-400-kilometer-ohne-kerosin-schaffen-2612-216636.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/elektroflugzeug-dieser-flieger-soll-400-kilometer-ohne-kerosin-schaffen-2612-216636.html</guid>
+      <description>Ein Münchner Startup will Regionalflüge elektrisch machen. Tickets sollen etwa so viel kosten wie die 1. Klasse im ICE. (Flugzeug, Wirtschaft)</description>
+      <pubDate>Tue, 22 Dec 2026 08:53:07 GMT</pubDate>
+    </item>
     <item>
       <title>Exportkontrollen für KI-Chips: Europa soll bei neuen US-Chipkontrollen mitmachen</title>
       <link>https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-star-trek-publikumsliebling-unter-den-neueren-serien-jetzt-guenstiger-2612-216420.html</guid>
       <description>Lower Decks mauserte sich zum Fanliebling unter den modernen Star-Trek-Serien. Nun gibt es die Serie befristet unter Vergleichspreis. (Star Trek, Technik/Hardware)</description>
       <pubDate>Tue, 15 Dec 2026 17:52:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Microsoft 365 sicher administrieren und Daten schützen</title>
-      <link>https://www.golem.de/news/anzeige-microsoft-365-sicher-administrieren-und-daten-schuetzen-2612-216370.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-sicher-administrieren-und-daten-schuetzen-2612-216370.html</guid>
-      <description>Microsoft 365 Security umfasst den Schutz von Identitäten, Endgeräten und Daten. Ein dreitägiger Online-Workshop vermittelt die Konfiguration der Sicherheitsdienste. (Golem Karrierewelt, Verschlüsselung)</description>
-      <pubDate>Tue, 15 Dec 2026 17:45:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
