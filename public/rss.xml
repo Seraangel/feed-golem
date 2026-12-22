@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 09:46:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:00:56 GMT</lastBuildDate>
+    <item>
+      <title>Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support</title>
+      <link>https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html</guid>
+      <description>Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. (Linux, Apple)</description>
+      <pubDate>Tue, 22 Dec 2026 09:56:07 GMT</pubDate>
+    </item>
     <item>
       <title>Technische Probleme: Kühlkreislauf auf der ISS ausgefallen</title>
       <link>https://www.golem.de/news/technische-probleme-kuehlkreislauf-auf-der-iss-ausgefallen-2612-216643.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html</guid>
       <description>Satelliten sollen ballistische Raketen schon beim Start erkennen. Der Haushaltsausschuss soll heute über 2,7 Milliarden Euro entscheiden. (Bundeswehr, Politik)</description>
       <pubDate>Wed, 16 Dec 2026 07:43:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Einzelhandel: Cyberangriff kostet Woolworths 180 Millionen australische Dollar Umsatz</title>
-      <link>https://www.golem.de/news/einzelhandel-cyberangriff-kostet-woolworths-180-millionen-dollar-umsatz-2612-216432.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/einzelhandel-cyberangriff-kostet-woolworths-180-millionen-dollar-umsatz-2612-216432.html</guid>
-      <description>Ein Cyberangriff hat Australiens größte Supermarktkette Woolworths rund 180 Millionen Dollar Umsatz gekostet. (Cybercrime, Security)</description>
-      <pubDate>Wed, 16 Dec 2026 06:46:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
