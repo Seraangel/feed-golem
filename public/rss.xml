@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 12:50:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:00:50 GMT</lastBuildDate>
+    <item>
+      <title>Debatte: Sollten Sicherheitsupdates für alle zur Pflicht werden?</title>
+      <link>https://www.golem.de/news/debatte-sollten-sicherheitsupdates-fuer-alle-zur-pflicht-werden-2612-216655.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/debatte-sollten-sicherheitsupdates-fuer-alle-zur-pflicht-werden-2612-216655.html</guid>
+      <description>Veraltete Software kann nicht nur die eigenen Geräte gefährden. Trotzdem gibt es für Privatpersonen aktuell keine Pflicht, Sicherheitsupdates zu installieren. Ist es Zeit, das zu ändern? Eine Analyse von Michael Linden (Updates &amp; Patches, Verbraucherschutz)</description>
+      <pubDate>Tue, 22 Dec 2026 12:50:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: 4K-Monitor von LG mit 27 Zoll und USB-Hub günstig wie nie bei Amazon</title>
       <link>https://www.golem.de/news/anzeige-4k-monitor-von-lg-mit-27-zoll-und-usb-hub-guenstig-wie-nie-bei-amazon-2612-216657.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-govee-rgbic-led-strip-20m-mit-app-und-music-sync-unter-20-euro-bei-amazon-2612-216445.html</guid>
       <description>Der Govee RGBIC-Streifen zeigt mehrere Farben gleichzeitig, pulsiert zur Musik und ist in der Version mit 20 Metern am günstigsten. (Technik/Hardware, Smart Home)</description>
       <pubDate>Wed, 16 Dec 2026 09:57:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sandbox-Ausbruch: Zero-Day-Exploit ermöglicht App-Datenklau unter iOS</title>
-      <link>https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html</guid>
-      <description>Eine bösartige App kann unter iOS aus ihrer Sandbox ausbrechen und Daten anderer Anwendungen abgreifen. Apple weiß wohl seit Monaten davon. (Sicherheitslücke, Apple)</description>
-      <pubDate>Wed, 16 Dec 2026 09:47:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
