@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 17:30:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:50:52 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Linux-Systeme mit Bash, systemd und SSH administrieren</title>
+      <link>https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html</guid>
+      <description>Die Linux-Systemadministration reicht von der Benutzerverwaltung bis zur Fernwartung. Ein fünftägiger Workshop vermittelt die Grundlagen für mehrere Distributionen. (Golem Karrierewelt, Suse)</description>
+      <pubDate>Wed, 23 Dec 2026 17:45:09 GMT</pubDate>
+    </item>
     <item>
       <title>MRSS: 6G kann auf altem Mobilfunkmastennetz laufen</title>
       <link>https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/irl-livestreams-wenn-die-blossstellung-von-passanten-zum-geschaeftsmodell-wird-2612-216443.html</guid>
       <description>Auf der Twitchcon signalisieren Umhängebänder, wer nicht gefilmt werden will. Doch was hilft gegen ungewollte Aufnahmen auf der Straße? Ein Bericht von Lars Lubienetzki (Datenschutz, Soziales Netz)</description>
       <pubDate>Thu, 17 Dec 2026 11:00:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dirty Wrap: Linux-Lücke verleiht innerhalb von Sekunden Root-Zugriff</title>
-      <link>https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</guid>
-      <description>Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. (Sicherheitslücke, Ubuntu)</description>
-      <pubDate>Thu, 17 Dec 2026 10:53:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
