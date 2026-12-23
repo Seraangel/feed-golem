@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 10:00:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:35:49 GMT</lastBuildDate>
+    <item>
+      <title>Arbeit an Cyberabwehr: Hoster All-inkl.com warnt vor möglichen Ausfällen</title>
+      <link>https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html</guid>
+      <description>All-inkl.com implementiert aufgrund der angespannten Cyberbedrohungslage neue Schutzmaßnahmen. Die Kundschaft muss mit Einschränkungen rechnen. (Cloud-Dienste, KI)</description>
+      <pubDate>Wed, 23 Dec 2026 10:32:10 GMT</pubDate>
+    </item>
     <item>
       <title>Nvidia: Jensen Huang will keinen designierten Nachfolger benennen</title>
       <link>https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html</guid>
       <description>IT-Verantwortliche sollten sich auf das anstehende PHP-Release vorbereiten. Die PHP Foundation adressiert damit teils kritische Sicherheitslücken. (Sicherheitslücke, PHP)</description>
       <pubDate>Thu, 17 Dec 2026 07:22:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nach Sachsen-Anhalt: AfD will auch Brandenburg aus den Medienstaatsverträgen führen</title>
-      <link>https://www.golem.de/news/nach-sachsen-anhalt-afd-will-auch-brandenburg-aus-den-medienstaatsvertraegen-fuehren-2612-216475.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nach-sachsen-anhalt-afd-will-auch-brandenburg-aus-den-medienstaatsvertraegen-fuehren-2612-216475.html</guid>
-      <description>Die AfD setzt auf Unterstützung durch das BSW. Es ist weniger wahrscheinlich, dass in Brandenburg gelingt, was in Sachsen-Anhalt passiert ist. (ARD, Politik)</description>
-      <pubDate>Thu, 17 Dec 2026 07:17:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
