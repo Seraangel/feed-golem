@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 14:45:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:05:51 GMT</lastBuildDate>
+    <item>
+      <title>Kinderschutz: US-Verbraucherschutzbehörde verklagt Roblox und den Firmenchef</title>
+      <link>https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html</guid>
+      <description>Die FTC wirft der Plattform irreführende Sicherheitsversprechen vor. Roblox weist die Vorwürfe zurück. (Roblox, Jugendschutz)</description>
+      <pubDate>Wed, 23 Dec 2026 14:59:03 GMT</pubDate>
+    </item>
     <item>
       <title>Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz</title>
       <link>https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/schattenbibliothek-anna-s-archive-stellt-nach-verlust-des-serverzugriffs-den-betrieb-ein-2612-216485.html</guid>
       <description>Die Betreiber haben zum Abschied den Quellcode veröffentlicht. Wer hinter dem Verlust des Serverzugriffs steckt, ist aber unklar. (Urheberrecht, Server)</description>
       <pubDate>Thu, 17 Dec 2026 09:37:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google-Suche: Ab Seite vier herrscht Kontozwang</title>
-      <link>https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html</guid>
-      <description>Auf Smartphones und Tablets können wir weiterhin bei Google ohne Anmeldung mehr Suchtreffer abrufen. Am PC scheitert die Browser-Emulation. Von Ingo Pakalski (Google, Suchmaschine)</description>
-      <pubDate>Thu, 17 Dec 2026 09:23:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
