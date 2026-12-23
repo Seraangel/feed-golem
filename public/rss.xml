@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 08:20:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:35:51 GMT</lastBuildDate>
+    <item>
+      <title>Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen</title>
+      <link>https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html</guid>
+      <description>Auch Kontroll-KIs geben teils bewusst falsche Antworten: Eine Prüfung hat ergeben, dass Anthropic seine Agenten nicht vollständig kontrollieren kann. (Anthropic, KI)</description>
+      <pubDate>Wed, 23 Dec 2026 08:32:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>HP Z8 Fury G6i im Test: Die Workstation, die wir einem Mercedes vorziehen würden</title>
+      <link>https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html</guid>
+      <description>HPs neue High-End-Workstation kombiniert einen leistungsfähigen Xeon 600 mit Blackwell-GPUs. Dank durchdachtem Design bleibt sie angenehm ruhig. Ein Test von Johannes Hiltscher (Test, Prozessor)</description>
+      <pubDate>Wed, 23 Dec 2026 08:30:10 GMT</pubDate>
+    </item>
     <item>
       <title>Cyberangriff: Gestohlene Ivanti-Zugänge umgehen Mehrfaktorschutz</title>
       <link>https://www.golem.de/news/cyberangriff-gestohlene-ivanti-zugaenge-umgehen-mehrfaktorschutz-2612-216683.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html</guid>
       <description>Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. (Golem Karrierewelt, Programmiersprachen)</description>
       <pubDate>Thu, 17 Dec 2026 06:15:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Dyson-Sauger nur noch heute reduziert, Alternative kostet befristet 133 Euro</title>
-      <link>https://www.golem.de/news/anzeige-dyson-sauger-nur-noch-heute-reduziert-alternative-kostet-befristet-133-euro-2612-216472.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-dyson-sauger-nur-noch-heute-reduziert-alternative-kostet-befristet-133-euro-2612-216472.html</guid>
-      <description>Ein beliebter Akustaubsauger mit 650-Watt-Motor kostet bei Amazon 132,99 Euro. Auch der Dyson Cyclone V10 ist reduziert - der aber nur heute. (Technik/Hardware)</description>
-      <pubDate>Wed, 16 Dec 2026 17:54:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mit Power Automate Arbeitsabläufe in Microsoft 365 automatisieren</title>
-      <link>https://www.golem.de/news/anzeige-mit-power-automate-arbeitsablaeufe-in-microsoft-365-automatisieren-2612-216372.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-power-automate-arbeitsablaeufe-in-microsoft-365-automatisieren-2612-216372.html</guid>
-      <description>Mit Microsoft Power Automate lassen sich wiederkehrende Aufgaben ohne Programmierung automatisieren. Ein zweitägiger Workshop vermittelt den Aufbau eigener Workflows. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Wed, 16 Dec 2026 17:45:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
