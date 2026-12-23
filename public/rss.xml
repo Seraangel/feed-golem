@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 07:45:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:51:03 GMT</lastBuildDate>
+    <item>
+      <title>Cyberangriff: W3C über öffentlichen HTML-Validator gehackt</title>
+      <link>https://www.golem.de/news/cyberangriff-w3c-ueber-oeffentlichen-html-validator-gehackt-2612-216681.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-w3c-ueber-oeffentlichen-html-validator-gehackt-2612-216681.html</guid>
+      <description>Durch eine Lücke im HTML-Validator ist ein Angreifer in die IT des W3C eingedrungen. Er hatte unter anderem Zugriff auf Passwort-Hashes. (Cybercrime, Server)</description>
+      <pubDate>Wed, 23 Dec 2026 07:48:03 GMT</pubDate>
+    </item>
     <item>
       <title>Autonomes Fahren: Hamburg erlaubt 100 Robotaxis</title>
       <link>https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html</guid>
       <description>Saudi-Arabiens Staatsfonds PIF bündelt seine Spielefirmen. Neben EA gehört auch der in Köln gegründete E-Sport-Veranstalter ESL dazu. (Electronic Arts, Spiele)</description>
       <pubDate>Wed, 16 Dec 2026 16:21:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Superheat I2C: Startup stellt GPU-beheizten Wasserboiler vor</title>
-      <link>https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html</guid>
-      <description>Der Boiler soll mit der Abwärme von KI-Inferenz Wasser erhitzen. Die Ankündigung wirft allerdings einige Fragen auf, und Kunden könnten draufzahlen. (KI, Computer)</description>
-      <pubDate>Wed, 16 Dec 2026 16:04:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
