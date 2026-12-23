@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 14:26:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:45:50 GMT</lastBuildDate>
+    <item>
+      <title>Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz</title>
+      <link>https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html</guid>
+      <description>Zahlen aus aller Welt zeigen eine rasante Zunahme von Großspeichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. (Akku, Solarenergie)</description>
+      <pubDate>Wed, 23 Dec 2026 14:44:10 GMT</pubDate>
+    </item>
     <item>
       <title>Sporttechnik: Garmin plant offenbar neue Sensoren für Kraftsportler</title>
       <link>https://www.golem.de/news/sporttechnik-garmin-plant-offenbar-neue-sensoren-fuer-kraftsportler-2612-216697.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html</guid>
       <description>Auf Smartphones und Tablets können wir weiterhin bei Google ohne Anmeldung mehr Suchtreffer abrufen. Am PC scheitert die Browser-Emulation. Von Ingo Pakalski (Google, Suchmaschine)</description>
       <pubDate>Thu, 17 Dec 2026 09:23:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Oracle24Shell: 24 Jahre alte Sicherheitslücke gefährdet Oracle-Datenbankserver</title>
-      <link>https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html</guid>
-      <description>Durch eine kritische Lücke in Oracle Database Server lässt sich Schadcode einschleusen. Alle seit 2002 veröffentlichten Versionen sind betroffen. (Sicherheitslücke, Datenbank)</description>
-      <pubDate>Thu, 17 Dec 2026 09:14:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
