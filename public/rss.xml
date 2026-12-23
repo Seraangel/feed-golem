@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 07:20:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:45:52 GMT</lastBuildDate>
+    <item>
+      <title>Autonomes Fahren: Hamburg erlaubt 100 Robotaxis</title>
+      <link>https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html</guid>
+      <description>Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. (Elektroauto, Tesla)</description>
+      <pubDate>Wed, 23 Dec 2026 07:39:04 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten</title>
       <link>https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html</guid>
       <description>Der Boiler soll mit der Abwärme von KI-Inferenz Wasser erhitzen. Die Ankündigung wirft allerdings einige Fragen auf, und Kunden könnten draufzahlen. (KI, Computer)</description>
       <pubDate>Wed, 16 Dec 2026 16:04:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Die Jagd nach Gollum: Trailer des Herr-der-Ringe-Films zeigt neuen Schauspieler für Aragorn</title>
-      <link>https://www.golem.de/news/die-jagd-nach-gollum-trailer-des-herr-der-ringe-films-zeigt-neuen-schauspieler-fuer-aragorn-2612-216470.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/die-jagd-nach-gollum-trailer-des-herr-der-ringe-films-zeigt-neuen-schauspieler-fuer-aragorn-2612-216470.html</guid>
-      <description>Zwar wird Aragorn in Die Jagd nach Gollum neu besetzt, es kehren aber Gandalf, Frodo und Smeagol mit ihren bekannten Gesichtern zurück. (Der Herr der Ringe, Unterhaltung &amp; Hobby)</description>
-      <pubDate>Wed, 16 Dec 2026 15:49:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
