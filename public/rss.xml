@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 11:40:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:40:49 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Licht statt Kupfer: Wenn die Datenübertragung zum Flaschenhals der Rechenleistung wird</title>
+      <link>https://www.golem.de/news/licht-statt-kupfer-wenn-die-datenuebertragung-zum-flaschenhals-der-rechenleistung-wird-2612-216608.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/licht-statt-kupfer-wenn-die-datenuebertragung-zum-flaschenhals-der-rechenleistung-wird-2612-216608.html</guid>
+      <description>Immer schnellere Prozessoren brauchen neue Verbindungen. Dabei wird Licht zum Schlüssel für die nächste Generation von Chips. Eine Analyse von Klaus Manhart (Post-Silicon, Prozessor)</description>
+      <pubDate>Wed, 23 Dec 2026 12:30:10 GMT</pubDate>
+    </item>
     <item>
       <title>Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen</title>
       <link>https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html</guid>
       <description>Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. (Outlook, Microsoft)</description>
       <pubDate>Thu, 17 Dec 2026 07:55:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Googlebook im Test: Google verbockt die "Zukunft des Laptops"</title>
-      <link>https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html</guid>
-      <description>Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer "neuen Kategorie von Laptops". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch (Googlebook, Google)</description>
-      <pubDate>Thu, 17 Dec 2026 07:44:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
