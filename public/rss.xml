@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 10:35:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:06:13 GMT</lastBuildDate>
+    <item>
+      <title>Bite Size Town angespielt: OpenAI lässt die KI bauen und uns zubeißen</title>
+      <link>https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html</guid>
+      <description>In zwei Wochen hat OpenAI mit GPT-Ada und Epic Games ein 3D-Spiel entwickelt. Wir haben uns durch die erstaunlich schöne Spielwelt gefressen. Ein Hands-on von Peter Steinlechner (Spiele-Entwicklung, KI)</description>
+      <pubDate>Wed, 23 Dec 2026 11:02:02 GMT</pubDate>
+    </item>
     <item>
       <title>Arbeit an Cyberabwehr: Hoster All-inkl.com warnt vor möglichen Ausfällen</title>
       <link>https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html</guid>
       <description>Für fünf Versuche wurde die PIN-Eingabe am iPhone gefilmt. Trotz verdeckten Displays erriet OpenAIs neuestes Sprachmodell den Code mehrfach. (ChatGPT, iPhone)</description>
       <pubDate>Thu, 17 Dec 2026 07:32:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Patches kommen: PHP Foundation warnt vor kritischen PHP-Lücken</title>
-      <link>https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html</guid>
-      <description>IT-Verantwortliche sollten sich auf das anstehende PHP-Release vorbereiten. Die PHP Foundation adressiert damit teils kritische Sicherheitslücken. (Sicherheitslücke, PHP)</description>
-      <pubDate>Thu, 17 Dec 2026 07:22:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
