@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 12:40:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:00:53 GMT</lastBuildDate>
+    <item>
+      <title>MQ-25A Stingray: Tankdrohne der US-Marine fliegt autonom 1.400 Kilometer weit</title>
+      <link>https://www.golem.de/news/mq-25a-stingray-tankdrohne-der-us-marine-fliegt-autonom-1-400-km-weit-2612-216691.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mq-25a-stingray-tankdrohne-der-us-marine-fliegt-autonom-1-400-km-weit-2612-216691.html</guid>
+      <description>Die unbemannte Tankdrohne der US-Marine hat ihren ersten Überführungsflug geschafft und ist geradewegs 1.400 km geflogen. (Luftfahrt, Mobilität)</description>
+      <pubDate>Wed, 23 Dec 2026 12:56:02 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Licht statt Kupfer: Wenn die Datenübertragung zum Flaschenhals der Rechenleistung wird</title>
       <link>https://www.golem.de/news/licht-statt-kupfer-wenn-die-datenuebertragung-zum-flaschenhals-der-rechenleistung-wird-2612-216608.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/gemini-fuer-kinder-google-zahlt-1-milliarde-us-dollar-rekordstrafe-2612-216479.html</guid>
       <description>Google soll Gemini für Kinder unter 13 Jahren ungefragt freigeschaltet haben. Die FTC setzt eine Rekordstrafe durch. (Google, KI)</description>
       <pubDate>Thu, 17 Dec 2026 08:14:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Microsoft 365: Outlook Classic darf bis 2035 bleiben</title>
-      <link>https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html</guid>
-      <description>Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. (Outlook, Microsoft)</description>
-      <pubDate>Thu, 17 Dec 2026 07:55:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
