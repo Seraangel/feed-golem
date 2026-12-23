@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 11:06:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:40:54 GMT</lastBuildDate>
+    <item>
+      <title>Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen</title>
+      <link>https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html</guid>
+      <description>Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzufügen. (Smartphone, KI)</description>
+      <pubDate>Wed, 23 Dec 2026 11:39:07 GMT</pubDate>
+    </item>
     <item>
       <title>Bite Size Town angespielt: OpenAI lässt die KI bauen und uns zubeißen</title>
       <link>https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html</guid>
       <description>Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer "neuen Kategorie von Laptops". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch (Googlebook, Google)</description>
       <pubDate>Thu, 17 Dec 2026 07:44:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Videotest: GPT-6.3 Astra errät iPhone-Entsperrcodes durch Handbewegungen</title>
-      <link>https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html</guid>
-      <description>Für fünf Versuche wurde die PIN-Eingabe am iPhone gefilmt. Trotz verdeckten Displays erriet OpenAIs neuestes Sprachmodell den Code mehrfach. (ChatGPT, iPhone)</description>
-      <pubDate>Thu, 17 Dec 2026 07:32:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
