@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 16:10:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:50:49 GMT</lastBuildDate>
+    <item>
+      <title>KNR Systems: Roboter Super Humanoid soll 600 Kilogramm heben</title>
+      <link>https://www.golem.de/news/knr-systems-roboter-super-humanoid-soll-600-kilogramm-heben-2612-216698.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/knr-systems-roboter-super-humanoid-soll-600-kilogramm-heben-2612-216698.html</guid>
+      <description>KNR hat einen riesigen Industrieroboter vorgestellt. Er soll schwere Arbeiten an gefährlichen Orten übernehmen. (Roboter, Industrieanlage)</description>
+      <pubDate>Wed, 23 Dec 2026 16:46:09 GMT</pubDate>
+    </item>
     <item>
       <title>Satellitenmobilfunk: US-Netzbetreiber setzen gegen Starlink auf neuen Partner</title>
       <link>https://www.golem.de/news/satellitenmobilfunk-us-netzbetreiber-setzen-gegen-starlink-auf-neuen-partner-2612-216709.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-saugroboter-mit-wischfunktion-zum-sparpreis-bei-back-market-2612-216491.html</guid>
       <description>Saugroboter mit Wischfunktion, LiDAR-Navigation und Multifunktionsdock gibt es professionell erneuert günstig bei Back Market. (Saugroboter, Technik/Hardware)</description>
       <pubDate>Thu, 17 Dec 2026 10:32:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini Titanium: Googles neue Security-KI soll Astra und Fable schlagen</title>
-      <link>https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html</guid>
-      <description>Titanium ist Googles Gemini-4-Variante für Sicherheitsforscher. In einem 48-Stunden-Test wurden mehr als 100 Zero-Day-Exploits gefunden. (KI, Google)</description>
-      <pubDate>Thu, 17 Dec 2026 10:19:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
