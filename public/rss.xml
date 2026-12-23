@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 05:15:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:20:51 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten</title>
+      <link>https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html</guid>
+      <description>Der Elastic Stack verbindet die Erfassung, Verarbeitung und Visualisierung von Daten. Ein dreitägiger Workshop vermittelt die Einrichtung und den Betrieb der Komponenten. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Wed, 23 Dec 2026 06:15:07 GMT</pubDate>
+    </item>
     <item>
       <title>Stellenabbau bei BMW: Wie man ein Abfindungsprogramm vergeigt</title>
       <link>https://www.golem.de/news/stellenabbau-bei-bmw-wie-man-ein-abfindungsprogramm-vergeigt-2612-216668.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/die-jagd-nach-gollum-trailer-des-herr-der-ringe-films-zeigt-neuen-schauspieler-fuer-aragorn-2612-216470.html</guid>
       <description>Zwar wird Aragorn in Die Jagd nach Gollum neu besetzt, es kehren aber Gandalf, Frodo und Smeagol mit ihren bekannten Gesichtern zurück. (Der Herr der Ringe, Unterhaltung &amp; Hobby)</description>
       <pubDate>Wed, 16 Dec 2026 15:49:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Multifunktionsdrucker von Canon für nur 37,81 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-multifunktionsdrucker-von-canon-fuer-nur-37-81-euro-bei-amazon-2612-216468.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-multifunktionsdrucker-von-canon-fuer-nur-37-81-euro-bei-amazon-2612-216468.html</guid>
-      <description>Der Multifunktionsdrucker Canon Pixma TS4150I mit WLAN, Apple Airprint und automatischem Duplexdruck ist bei Amazon reduziert. (Drucker, Canon)</description>
-      <pubDate>Wed, 16 Dec 2026 15:43:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
