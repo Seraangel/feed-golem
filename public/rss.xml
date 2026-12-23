@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 08:35:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:35:50 GMT</lastBuildDate>
+    <item>
+      <title>Skimmer eingeschleust: Datenklau über offiziellen Digicert-Shop</title>
+      <link>https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html</guid>
+      <description>Cyberkriminelle greifen über zahlreiche Onlineshops heimlich Bezahlkartendaten ab. Auch den Shop von Digicert hat es wohl kürzlich erwischt. (Cybercrime, Onlineshop)</description>
+      <pubDate>Wed, 23 Dec 2026 09:30:06 GMT</pubDate>
+    </item>
     <item>
       <title>Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen</title>
       <link>https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html</guid>
       <description>Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. (E-Personalausweis, Bitkom)</description>
       <pubDate>Thu, 17 Dec 2026 06:19:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mit KI Software nachbauen - ohne Programmierkenntnisse</title>
-      <link>https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html</guid>
-      <description>Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. (Golem Karrierewelt, Programmiersprachen)</description>
-      <pubDate>Thu, 17 Dec 2026 06:15:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
