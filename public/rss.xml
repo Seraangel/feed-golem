@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 14:00:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:26:04 GMT</lastBuildDate>
+    <item>
+      <title>Sporttechnik: Garmin plant offenbar neue Sensoren für Kraftsportler</title>
+      <link>https://www.golem.de/news/sporttechnik-garmin-plant-offenbar-neue-sensoren-fuer-kraftsportler-2612-216697.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sporttechnik-garmin-plant-offenbar-neue-sensoren-fuer-kraftsportler-2612-216697.html</guid>
+      <description>Garmin soll an Sensoren für Langhanteln und Sprinttraining arbeiten. Die Messung der Sauerstoffsättigung in den Muskeln könnte hinzukommen. (Garmin, UWB)</description>
+      <pubDate>Wed, 23 Dec 2026 14:23:08 GMT</pubDate>
+    </item>
     <item>
       <title>AI Mode und AI Overviews: Googles KI-Suche drückt aufs Werbegeschäft</title>
       <link>https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html</guid>
       <description>Durch eine kritische Lücke in Oracle Database Server lässt sich Schadcode einschleusen. Alle seit 2002 veröffentlichten Versionen sind betroffen. (Sicherheitslücke, Datenbank)</description>
       <pubDate>Thu, 17 Dec 2026 09:14:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ohne Widerstand: Supraleitung nahe am Gefrierpunkt erzeugt</title>
-      <link>https://www.golem.de/news/ohne-widerstand-supraleitung-nahe-am-gefrierpunkt-erzeugt-2612-216480.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ohne-widerstand-supraleitung-nahe-am-gefrierpunkt-erzeugt-2612-216480.html</guid>
-      <description>Eine spezielle Legierung kann wiederholt und verlässig supraleitend werden. Das gelingt bereits bei -6 °C, allerdings mit hohem Aufwand. (Supraleiter, Kernfusion)</description>
-      <pubDate>Thu, 17 Dec 2026 09:08:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
