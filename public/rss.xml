@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 17:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:20:52 GMT</lastBuildDate>
+    <item>
+      <title>MRSS: 6G kann auf alten Mobilfunkmasten laufen</title>
+      <link>https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html</guid>
+      <description>Bis 2035 soll der weltweite Umsatz mit 6G-Zugangsnetzen auf fast 30 Milliarden US-Dollar steigen. Laut Dell'Oro Group bleiben die Netzbetreiber aber vorsichtig. (6G, Mobilfunk)</description>
+      <pubDate>Wed, 23 Dec 2026 17:19:01 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Anthropic-Gründer: Wie die Amodeis zu den mächtigsten Menschen der KI-Branche wurden</title>
       <link>https://www.golem.de/news/anthropic-gruender-wie-die-amodeis-zu-den-maechtigsten-menschen-der-ki-branche-wurden-2612-216702.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html</guid>
       <description>Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. (Sicherheitslücke, Ubuntu)</description>
       <pubDate>Thu, 17 Dec 2026 10:53:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams</title>
-      <link>https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html</guid>
-      <description>Offenbar können sich Personen teils nicht mehr in Onedrive und Teams anmelden. Das soll nur europäische Kunden betreffen. (Microsoft 365, Microsoft)</description>
-      <pubDate>Thu, 17 Dec 2026 10:34:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
