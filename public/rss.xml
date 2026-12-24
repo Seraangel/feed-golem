@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 09:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:06:11 GMT</lastBuildDate>
+    <item>
+      <title>Minister: Wildberger baut Space Invaders mit KI nach</title>
+      <link>https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html</guid>
+      <description>Digitalminister Karsten Wildberger nutzt KI auch in seiner Freizeit und baute das Spiel Space Invaders in 3D nach. (Karsten Wildberger, KI)</description>
+      <pubDate>Thu, 24 Dec 2026 10:02:06 GMT</pubDate>
+    </item>
     <item>
       <title>Luftraumverletzung: Finnische Luftwaffe schießt Flugobjekt aus Richtung Russland ab</title>
       <link>https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html</guid>
       <description>Eine neue Android-Malware nutzt bekannte Root-Lücken im Linux-Kernel aus und macht sich damit zum Geräteadmin. Eine iOS-Variante gibt es ebenfalls. (Malware, Smartphone)</description>
       <pubDate>Thu, 17 Dec 2026 12:48:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Container-Sicherheit im Praxistest: Wie Fortigate den Datenverkehr zwischen Containern absichert</title>
-      <link>https://www.golem.de/news/container-sicherheit-im-praxistest-wie-fortigate-den-datenverkehr-zwischen-containern-absichert-2612-216452.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/container-sicherheit-im-praxistest-wie-fortigate-den-datenverkehr-zwischen-containern-absichert-2612-216452.html</guid>
-      <description>Wir testen, wie Fortigate den Verkehr zwischen Containern auf Schadsoftware prüft und wo sich der Einsatz lohnt. Ein Ratgebertext von Konstantin Agouros (Security, Virtualisierung)</description>
-      <pubDate>Thu, 17 Dec 2026 12:30:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
