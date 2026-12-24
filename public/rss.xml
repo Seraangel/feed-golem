@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 12:35:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:50:49 GMT</lastBuildDate>
+    <item>
+      <title>Verkehr: Berlin wird Testfeld für Robotaxis</title>
+      <link>https://www.golem.de/news/verkehr-berlin-wird-testfeld-fuer-robotaxis-2612-216712.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/verkehr-berlin-wird-testfeld-fuer-robotaxis-2612-216712.html</guid>
+      <description>In Berlin sollen autonome Fahrzeuge getestet werden. Derweil werden erst einmal Straßen kartiert. (Berlin, Mobilitätskonzepte)</description>
+      <pubDate>Thu, 24 Dec 2026 12:46:03 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Nachwuchs in der Softwareentwicklung: Wie Junior-Entwickler trotz KI ihr Handwerk lernen</title>
       <link>https://www.golem.de/news/nachwuchs-in-der-softwareentwicklung-wie-junior-entwickler-trotz-ki-ihr-handwerk-lernen-2612-216642.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/universitaetsabschluss-erhalten-entwickler-laesst-ki-agenten-22-online-hochschulkurse-bestehen-2612-216510.html</guid>
       <description>Der Agent baute mit Absicht Fehler ein und simulierte mit Pausen menschliches Verhalten. Auch in mündlichen Prüfungen gelang die Täuschung. (KI, Wissenschaft)</description>
       <pubDate>Thu, 17 Dec 2026 14:41:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vergünstigte Tarife: Hamburg schafft kostenloses Parken für E-Autos ab</title>
-      <link>https://www.golem.de/news/verguenstigte-tarife-hamburg-schafft-kostenloses-parken-fuer-e-autos-ab-2612-216495.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/verguenstigte-tarife-hamburg-schafft-kostenloses-parken-fuer-e-autos-ab-2612-216495.html</guid>
-      <description>Nach rund zehn Jahren endet in Hamburg das kostenlose Parken mit E-Kennzeichen. Ab dem 1. Januar 2027 gilt ein reduzierter Stundentarif. (Elektroauto, Politik)</description>
-      <pubDate>Thu, 17 Dec 2026 14:09:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
