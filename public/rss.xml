@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 12:50:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:35:46 GMT</lastBuildDate>
+    <item>
+      <title>Weihnachtsgeschenke: Wie viel die Geschenke kosten dürfen, hängt von der Umfrage ab</title>
+      <link>https://www.golem.de/news/weihnachtsgeschenke-wie-viel-die-geschenke-kosten-duerfen-haengt-von-der-umfrage-ab-2612-216704.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/weihnachtsgeschenke-wie-viel-die-geschenke-kosten-duerfen-haengt-von-der-umfrage-ab-2612-216704.html</guid>
+      <description>Wie viel Geld die Deutschen für Geschenke ausgeben, dient schnell als Indikator für die Zufriedenheit im Land. Je nach Umfrage ist es darum anders bestellt. (Wissen, Bildung)</description>
+      <pubDate>Thu, 24 Dec 2026 13:30:05 GMT</pubDate>
+    </item>
     <item>
       <title>Verkehr: Berlin wird Testfeld für Robotaxis</title>
       <link>https://www.golem.de/news/verkehr-berlin-wird-testfeld-fuer-robotaxis-2612-216712.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-neuer-echo-dot-max-mit-smart-home-hub-zum-amazon-tiefpreis-unter-55-euro-2612-216512.html</guid>
       <description>Der Echo Dot Max kombiniert Hoch- und Tieftöner mit einem Hub für Zigbee, Thread und Matter und kostet weniger als zum Black Friday. (Technik/Hardware)</description>
       <pubDate>Thu, 17 Dec 2026 14:55:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Universitätsabschluss erhalten: Entwickler lässt KI-Agenten 22 Online-Hochschulkurse bestehen</title>
-      <link>https://www.golem.de/news/universitaetsabschluss-erhalten-entwickler-laesst-ki-agenten-22-online-hochschulkurse-bestehen-2612-216510.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/universitaetsabschluss-erhalten-entwickler-laesst-ki-agenten-22-online-hochschulkurse-bestehen-2612-216510.html</guid>
-      <description>Der Agent baute mit Absicht Fehler ein und simulierte mit Pausen menschliches Verhalten. Auch in mündlichen Prüfungen gelang die Täuschung. (KI, Wissenschaft)</description>
-      <pubDate>Thu, 17 Dec 2026 14:41:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
