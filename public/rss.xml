@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 10:06:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:25:49 GMT</lastBuildDate>
+    <item>
+      <title>Satelliteninternet im Ukraine-Krieg: SpaceX erklärt Starlink-Drosselung mit Drohnennutzung</title>
+      <link>https://www.golem.de/news/satelliteninternet-im-ukraine-krieg-spacex-erklaert-starlink-drosselung-mit-drohnennutzung-2612-216718.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/satelliteninternet-im-ukraine-krieg-spacex-erklaert-starlink-drosselung-mit-drohnennutzung-2612-216718.html</guid>
+      <description>Laut SpaceX wurden für die Steuerung von Drohnen kommerzielle statt der autorisierten militärischen Starlink-Terminals eingesetzt. (Ukrainekrieg, Politik)</description>
+      <pubDate>Thu, 24 Dec 2026 10:23:10 GMT</pubDate>
+    </item>
     <item>
       <title>Minister: Wildberger baut Space Invaders mit KI nach</title>
       <link>https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-kindle-e-reader-mit-16-gb-zum-tiefpreis-unter-125-euro-bei-amazon-2612-216506.html</guid>
       <description>Der neue Kindle ist dünner, leichter und schneller als sein Vorgänger, bringt einen wechselbaren Akku mit und ist auf Tiefpreis-Niveau. (Technik/Hardware)</description>
       <pubDate>Thu, 17 Dec 2026 12:54:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mit Linux-Exploits: Android-Malware macht sich heimlich selbst zum Admin</title>
-      <link>https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html</guid>
-      <description>Eine neue Android-Malware nutzt bekannte Root-Lücken im Linux-Kernel aus und macht sich damit zum Geräteadmin. Eine iOS-Variante gibt es ebenfalls. (Malware, Smartphone)</description>
-      <pubDate>Thu, 17 Dec 2026 12:48:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
