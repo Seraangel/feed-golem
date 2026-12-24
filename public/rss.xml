@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 06:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:35:46 GMT</lastBuildDate>
+    <item>
+      <title>Elektroauto: Unsere Lieblingsautos 2026</title>
+      <link>https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html</guid>
+      <description>Im Jahr 2026 haben wir bei Golem von Alfa Romeo bis Xpeng mehr als 30 Elektroautos getestet - das sind die Favoriten unserer drei Autoren. Von Tobias Költzsch, Friedhelm Greis und Dirk Kunde (Elektroauto, PS Vita)</description>
+      <pubDate>Thu, 24 Dec 2026 07:30:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Microsoft 365 datenschutzkonform konfigurieren und betreiben</title>
       <link>https://www.golem.de/news/anzeige-microsoft-365-datenschutzkonform-konfigurieren-und-betreiben-2612-216429.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/social-media-eu-verlangt-umbau-von-tiktok-und-verhaengt-1-9-milliarden-euro-strafe-2612-216498.html</guid>
       <description>Endlos scrollen bis tief in die Nacht: Die EU-Kommission hält Tiktok vor allem für Kinder für gesundheitsgefährdend und verlangt Änderungen. (Tiktok, Soziales Netz)</description>
       <pubDate>Thu, 17 Dec 2026 11:26:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Forschung: Mechanischer Computer erkennt Muster über Vibrationen</title>
-      <link>https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html</guid>
-      <description>Ein Gitter aus Magneten speichert Muster mechanisch und erkennt sie über Vibrationen. Forscher sehen darin einen Schritt zu mechanischer Intelligenz. (Metamaterial, Wissenschaft)</description>
-      <pubDate>Thu, 17 Dec 2026 11:17:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
