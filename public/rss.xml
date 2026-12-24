@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 23:01:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:21:00 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Microsoft 365 datenschutzkonform konfigurieren und betreiben</title>
+      <link>https://www.golem.de/news/anzeige-microsoft-365-datenschutzkonform-konfigurieren-und-betreiben-2612-216429.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-datenschutzkonform-konfigurieren-und-betreiben-2612-216429.html</guid>
+      <description>Wer Microsoft 365 DSGVO-konform betreiben will, muss Datenresidenz und Drittlandtransfers prüfen. Ein Workshop zeigt, welche technischen Möglichkeiten dafür bestehen. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Thu, 24 Dec 2026 06:15:10 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Linux-Systeme mit Bash, systemd und SSH administrieren</title>
       <link>https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html</guid>
       <description>Ein Gitter aus Magneten speichert Muster mechanisch und erkennt sie über Vibrationen. Forscher sehen darin einen Schritt zu mechanischer Intelligenz. (Metamaterial, Wissenschaft)</description>
       <pubDate>Thu, 17 Dec 2026 11:17:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>IRL-Livestreams: Wenn die Bloßstellung von Passanten zum Geschäftsmodell wird</title>
-      <link>https://www.golem.de/news/irl-livestreams-wenn-die-blossstellung-von-passanten-zum-geschaeftsmodell-wird-2612-216443.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/irl-livestreams-wenn-die-blossstellung-von-passanten-zum-geschaeftsmodell-wird-2612-216443.html</guid>
-      <description>Auf der Twitchcon signalisieren Umhängebänder, wer nicht gefilmt werden will. Doch was hilft gegen ungewollte Aufnahmen auf der Straße? Ein Bericht von Lars Lubienetzki (Datenschutz, Soziales Netz)</description>
-      <pubDate>Thu, 17 Dec 2026 11:00:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
