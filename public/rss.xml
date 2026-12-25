@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 25 Dec 2026 14:30:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:35:58 GMT</lastBuildDate>
+    <item>
+      <title>Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus</title>
+      <link>https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html</guid>
+      <description>Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. (Supercomputer, Computer)</description>
+      <pubDate>Fri, 25 Dec 2026 15:34:10 GMT</pubDate>
+    </item>
     <item>
       <title>Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern</title>
       <link>https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html</guid>
       <description>Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. (Security, KI)</description>
       <pubDate>Thu, 17 Dec 2026 19:18:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Cyber Resilience Act in der Produktentwicklung umsetzen</title>
-      <link>https://www.golem.de/news/anzeige-cyber-resilience-act-in-der-produktentwicklung-umsetzen-2612-216408.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-cyber-resilience-act-in-der-produktentwicklung-umsetzen-2612-216408.html</guid>
-      <description>Der Cyber Resilience Act stellt Hersteller vor technische Herausforderungen. Ein zweitägiger Workshop zeigt, wie sich Sicherheitsanforderungen in die Produktentwicklung integrieren lassen. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Thu, 17 Dec 2026 17:45:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
