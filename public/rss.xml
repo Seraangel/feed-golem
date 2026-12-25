@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 25 Dec 2026 08:06:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:05:57 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC</title>
+      <link>https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html</guid>
+      <description>Der Mini-PC mit SteamOS ist leise und sparsam, schafft Spiele in Full HD und WQHD, kostet aber mehr als 1.000 Euro. Ein Test von Marius Quabeck (Steam Machine, Steam)</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Huawei bringt mechanische Blutdruckmessung ans Handgelenk</title>
       <link>https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216620.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/halbleiterfertigung-tsmc-baut-fab-in-texas-intel-baut-packaging-aus-2612-216520.html</guid>
       <description>In Texas investiert TSMC für 2-nm-Fertigung mehr als anfangs in Arizona. Intel bekommt angepasste Maschinen für EMIB. (Halbleiterfertigung, Intel)</description>
       <pubDate>Thu, 17 Dec 2026 16:34:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Illegales Sport-Streaming: Google hält 8.8.8.8 in Belgien aktiv und legt gegen DNS-Sperren Berufung ein</title>
-      <link>https://www.golem.de/news/illegales-sport-streaming-google-haelt-8-8-8-8-in-belgien-aktiv-und-legt-gegen-dns-sperren-berufung-ein-2612-216519.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/illegales-sport-streaming-google-haelt-8-8-8-8-in-belgien-aktiv-und-legt-gegen-dns-sperren-berufung-ein-2612-216519.html</guid>
-      <description>Cloudflare verschiebt seine komplette DNS-Sperre nach Gesprächen mit Dazn auf Anfang Januar. (Streaming, Google)</description>
-      <pubDate>Thu, 17 Dec 2026 16:18:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
