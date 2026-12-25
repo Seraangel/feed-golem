@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 25 Dec 2026 15:35:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:05:54 GMT</lastBuildDate>
+    <item>
+      <title>Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben</title>
+      <link>https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html</guid>
+      <description>US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. (Nvidia, Server)</description>
+      <pubDate>Fri, 25 Dec 2026 16:04:09 GMT</pubDate>
+    </item>
     <item>
       <title>Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus</title>
       <link>https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/gemeinsamer-bundesausschuss-teilkrankschreibung-soll-ab-2028-kommen-2612-216525.html</guid>
       <description>Wer länger krank ist, soll ab Juli 2028 freiwillig 25, 50 oder 75 Prozent der bisherigen Arbeitszeit arbeiten können. (Arbeit, Politik)</description>
       <pubDate>Fri, 18 Dec 2026 06:14:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schwachstellensuche mit KI: Airbus zählt 65 besonders kritische Sicherheitslücken</title>
-      <link>https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html</guid>
-      <description>Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. (Security, KI)</description>
-      <pubDate>Thu, 17 Dec 2026 19:18:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
