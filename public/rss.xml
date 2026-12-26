@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 09:56:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:11:10 GMT</lastBuildDate>
+    <item>
+      <title>BDI: Lage der Indstrie spitzt sich zu, Produktion nimmt weiterhin ab</title>
+      <link>https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html</guid>
+      <description>Monatlich gehen laut BDI 15.000 Industriejobs verloren. Große Chancen für neues Wachstum sieht der Verband in Physical AI. (Wirtschaft, KI)</description>
+      <pubDate>Sat, 26 Dec 2026 10:09:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird</title>
       <link>https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/filialabholung-bei-media-markt-bestellt-und-ploetzlich-unter-zeitdruck-2612-216503.html</guid>
       <description>Media Markt macht widersprüchliche Angaben zur Abholfrist. Gerade über Weihnachten kann aber ein Tag entscheidend sein. Ein Erfahrungsbericht von Ingo Pakalski (Media Markt, Wirtschaft)</description>
       <pubDate>Fri, 18 Dec 2026 07:40:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nach Update-Panne: Microsoft rät zur Neuinstallation von Windows 11</title>
-      <link>https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html</guid>
-      <description>Das Dezember-Update für Windows 11 bricht häufig mit dem Fehlercode 0x800f081f ab. Microsoft verteilt nun einen Fix. Der hilft aber nicht immer. (Windows 11, Microsoft)</description>
-      <pubDate>Fri, 18 Dec 2026 07:35:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
