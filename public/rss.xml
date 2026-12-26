@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 10:36:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:41:10 GMT</lastBuildDate>
+    <item>
+      <title>Kickstarter: Neue Cartridge macht den Game Boy zum Musikplayer</title>
+      <link>https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html</guid>
+      <description>Eine neue Cartridge macht den Game Boy zum Musikplayer und bringt MP3, Flac sowie Albumcover auf das Handheld. (Game Boy, Spiele)</description>
+      <pubDate>Sat, 26 Dec 2026 11:40:03 GMT</pubDate>
+    </item>
     <item>
       <title>Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern</title>
       <link>https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html</guid>
       <description>In viralen Clips liest GPT-6.3 Astra Lippen und errät Passwörter. Tests zeigen, wie gut das tatsächlich funktioniert. (OpenAI, KI)</description>
       <pubDate>Fri, 18 Dec 2026 08:52:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Preview: Mistral 5 Nano und Flash glänzen bei Preis und Leistung</title>
-      <link>https://www.golem.de/news/preview-mistral-5-nano-und-flash-glaenzen-bei-preis-und-leistung-2612-216534.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/preview-mistral-5-nano-und-flash-glaenzen-bei-preis-und-leistung-2612-216534.html</guid>
-      <description>Die zwei neuen KI-Modelle von Mistral sollen nicht nur besonders leistungsfähig, sondern auch günstig sein. Am Training war Nvidia beteiligt. (Mistral, Nvidia)</description>
-      <pubDate>Fri, 18 Dec 2026 08:13:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
