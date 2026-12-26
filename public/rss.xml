@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 06:31:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:01:08 GMT</lastBuildDate>
+    <item>
+      <title>(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird</title>
+      <link>https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html</guid>
+      <description>GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner (Datenschutz, Grafikkarten)</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:10 GMT</pubDate>
+    </item>
     <item>
       <title>70 Jahre Metaluna IV antwortet nicht: Ein großes Gehirn und zwei ziemlich unpraktische Klauen</title>
       <link>https://www.golem.de/news/70-jahre-metaluna-iv-antwortet-nicht-ein-grosses-gehirn-und-zwei-ziemlich-unpraktische-klauen-2612-216569.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html</guid>
       <description>Ein Fotograf wehrt sich gegen die Nutzung seines Bildes für KI-Trainingsdaten. Der BGH gibt die Grundsatzfragen an den EuGH ab. (Urheberrecht, KI)</description>
       <pubDate>Fri, 18 Dec 2026 07:20:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Klimaschutz: EU-Staaten vertagen Entscheidung zum Verbrenner-Aus</title>
-      <link>https://www.golem.de/news/klimaschutz-eu-staaten-vertagen-entscheidung-zum-verbrenner-aus-2612-216529.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/klimaschutz-eu-staaten-vertagen-entscheidung-zum-verbrenner-aus-2612-216529.html</guid>
-      <description>Die EU-Staaten sind bei der Zulassung neuer Verbrenner nach 2035 weiter uneins. Offen ist etwa, wie flexibel die CO2-Vorgaben sein sollen. (Verbrennerverbot, GreenIT)</description>
-      <pubDate>Fri, 18 Dec 2026 07:00:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
