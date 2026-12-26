@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 14:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:21:10 GMT</lastBuildDate>
+    <item>
+      <title>Datenpanne: Newsletter-Versender CleverReach gehackt</title>
+      <link>https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html</guid>
+      <description>Dritte haben kurzzeitig auf Teile der CleverReach-Systeme zugegriffen, wobei bei dem Newsletter-Versender auch personenbezogene Daten abflossen. (Datenschutz, Spam)</description>
+      <pubDate>Sat, 26 Dec 2026 16:16:08 GMT</pubDate>
+    </item>
     <item>
       <title>Kickstarter: Neue Cartridge macht den Game Boy zum Musikplayer</title>
       <link>https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/verdaechtige-firmware-manche-fernseher-liefern-im-test-bessere-bilder-als-zu-hause-2612-216537.html</guid>
       <description>Die Tester von Rtings entdeckten in der Firmware von Fernsehern von LG, Samsung, TCL und Hisense Hinweise auf die eigenen Tests. (Smart-TV, Heimkino)</description>
       <pubDate>Fri, 18 Dec 2026 09:18:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>OpenAI: OpenAIs neues Modell soll PINs aus Videos erraten können</title>
-      <link>https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html</guid>
-      <description>In viralen Clips liest GPT-6.3 Astra Lippen und errät Passwörter. Tests zeigen, wie gut das tatsächlich funktioniert. (OpenAI, KI)</description>
-      <pubDate>Fri, 18 Dec 2026 08:52:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
