@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 16:46:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:01:12 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Automatisierte Vernehmungsprotokolle: KI-Transkription erweist sich im britischen Polizeialltag als Zeitfresser</title>
+      <link>https://www.golem.de/news/automatisierte-vernehmungsprotokolle-ki-transkription-erweist-sich-im-britischen-polizeialltag-als-zeitfresser-2612-216706.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/automatisierte-vernehmungsprotokolle-ki-transkription-erweist-sich-im-britischen-polizeialltag-als-zeitfresser-2612-216706.html</guid>
+      <description>PoliceAI-Direktor Alex Murray erklärt der Financial Times, warum seine Organisation manchen KI-Tools die Freigabe verweigert. Unsere heutige Leseempfehlung. Von Robert Wright (KI, Software)</description>
+      <pubDate>Sat, 26 Dec 2026 17:00:08 GMT</pubDate>
+    </item>
     <item>
       <title>Datenpanne: Newsletter-Versender CleverReach gehackt</title>
       <link>https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html</guid>
       <description>In mehreren VMware-Produkten klaffen 13 teils kritische Sicherheitslücken. Damit lässt sich unter anderem aus VMs ausbrechen und Schadcode ausführen. (Sicherheitslücke, Virtualisierung)</description>
       <pubDate>Fri, 18 Dec 2026 09:27:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Verdächtige Firmware: Manche Fernseher liefern im Test bessere Bilder als zu Hause</title>
-      <link>https://www.golem.de/news/verdaechtige-firmware-manche-fernseher-liefern-im-test-bessere-bilder-als-zu-hause-2612-216537.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/verdaechtige-firmware-manche-fernseher-liefern-im-test-bessere-bilder-als-zu-hause-2612-216537.html</guid>
-      <description>Die Tester von Rtings entdeckten in der Firmware von Fernsehern von LG, Samsung, TCL und Hisense Hinweise auf die eigenen Tests. (Smart-TV, Heimkino)</description>
-      <pubDate>Fri, 18 Dec 2026 09:18:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
