@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 09:41:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:56:05 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird</title>
+      <link>https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html</guid>
+      <description>Claude Opus soll aus Sicherheitsbedenken wissenschaftliche Trainingsdaten verändert haben, ohne Nutzer zu informieren. (Anthropic, KI)</description>
+      <pubDate>Sat, 26 Dec 2026 09:54:06 GMT</pubDate>
+    </item>
     <item>
       <title>Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen</title>
       <link>https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html</guid>
       <description>Das Dezember-Update für Windows 11 bricht häufig mit dem Fehlercode 0x800f081f ab. Microsoft verteilt nun einen Fix. Der hilft aber nicht immer. (Windows 11, Microsoft)</description>
       <pubDate>Fri, 18 Dec 2026 07:35:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Für Blackberry- und Palm-Fans: Clicks Communicator mit echter Tastatur kommt später und kostet mehr</title>
-      <link>https://www.golem.de/news/fuer-blackberry-und-palm-fans-clicks-communicator-mit-echter-tastatur-kommt-spaeter-und-kostet-mehr-2612-216528.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/fuer-blackberry-und-palm-fans-clicks-communicator-mit-echter-tastatur-kommt-spaeter-und-kostet-mehr-2612-216528.html</guid>
-      <description>Wer das Smartphone mit Blackberry- und Palm-Genen jetzt bestellt, muss bis zum zweiten Quartal warten, bis es ausgeliefert wird. (Smartphone, Android)</description>
-      <pubDate>Fri, 18 Dec 2026 07:28:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
