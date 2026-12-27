@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 27 Dec 2026 10:41:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:01:07 GMT</lastBuildDate>
+    <item>
+      <title>Hackintosh 2.0: Projekt bringt MacOS 27 auf Raspberry Pi 5 und Ampere-CPU</title>
+      <link>https://www.golem.de/news/hackintosh-2-0-projekt-bringt-macos-27-auf-raspberry-pi-5-und-ampere-cpu-2612-216742.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hackintosh-2-0-projekt-bringt-macos-27-auf-raspberry-pi-5-und-ampere-cpu-2612-216742.html</guid>
+      <description>Der Hackintosh ist doch nicht tot: Mit KI bringen Entwickler Apples Betriebssystem auf den Raspberry Pi 5 sowie weitere ARM-Plattformen. (MacOS, Apple)</description>
+      <pubDate>Sun, 27 Dec 2026 10:58:03 GMT</pubDate>
+    </item>
     <item>
       <title>Versicherungsschutz fehlt oft: Luxusyachten im Visier von Hackern</title>
       <link>https://www.golem.de/news/versicherungsschutz-fehlt-oft-luxusyachten-im-visier-von-hackern-2612-216738.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/vertrauliche-beweismittel-und-ki-gericht-untersagt-codex-zugriff-auf-airbnb-akten-2612-216544.html</guid>
       <description>Auch wer einem KI-Agenten lediglich Zugriff auf einen lokalen Ordner gewährt, kann damit gegen Geheimhaltungsvorschriften verstoßen. (KI, Datenschutz)</description>
       <pubDate>Fri, 18 Dec 2026 10:46:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hiroki Totoki: Sony hat es mit der Playstation 6 nicht eilig</title>
-      <link>https://www.golem.de/news/hiroki-totoki-sony-hat-es-mit-der-playstation-6-nicht-eilig-2612-216543.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hiroki-totoki-sony-hat-es-mit-der-playstation-6-nicht-eilig-2612-216543.html</guid>
-      <description>Mehr als 100 Millionen verkaufte PS5 trotz Preiserhöhungen: Sony-Chef Hiroki Totoki sieht keinen Grund, den Generationswechsel zu forcieren. (Playstation 6, Sony)</description>
-      <pubDate>Fri, 18 Dec 2026 10:28:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
