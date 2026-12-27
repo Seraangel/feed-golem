@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 17:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:31:12 GMT</lastBuildDate>
+    <item>
+      <title>Widerstand in Wenzenbach: Wie sich ein Dorf gegen ein KI-Rechenzentrum wehrte</title>
+      <link>https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html</guid>
+      <description>In Wenzenbach ist ein 300-Megawatt-Rechenzentrum vorerst gescheitert. Warum der Protest in Deutschland immer lauter wird und welche Rolle die Bürgerinitiative in Wenzenbach spielte. Ein Bericht von Markus Feilner (Rechenzentrum, Web Service)</description>
+      <pubDate>Sun, 27 Dec 2026 06:30:09 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Automatisierte Vernehmungsprotokolle: KI-Transkription erweist sich im britischen Polizeialltag als Zeitfresser</title>
       <link>https://www.golem.de/news/automatisierte-vernehmungsprotokolle-ki-transkription-erweist-sich-im-britischen-polizeialltag-als-zeitfresser-2612-216706.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-smartes-shelly-1-gen4-wlan-relais-im-doppelpack-reduziert-bei-amazon-2612-216541.html</guid>
       <description>Der Shelly 1 Gen4 schaltet Licht, Garagentor oder Heizung, funkt wahlweise über WLAN, Zigbee oder Matter und ist im Doppelpack reduziert. (Technik/Hardware, WLAN)</description>
       <pubDate>Fri, 18 Dec 2026 09:33:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Broadcom warnt: Kritische VMware-Lücken ermöglichen VM-Ausbruch</title>
-      <link>https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html</guid>
-      <description>In mehreren VMware-Produkten klaffen 13 teils kritische Sicherheitslücken. Damit lässt sich unter anderem aus VMs ausbrechen und Schadcode ausführen. (Sicherheitslücke, Virtualisierung)</description>
-      <pubDate>Fri, 18 Dec 2026 09:27:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
