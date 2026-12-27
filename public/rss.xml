@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 27 Dec 2026 12:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:46:20 GMT</lastBuildDate>
+    <item>
+      <title>Jira und Confluence: Cyberangriff auf Adesso</title>
+      <link>https://www.golem.de/news/jira-und-confluence-cyberangriff-auf-adesso-2612-216747.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/jira-und-confluence-cyberangriff-auf-adesso-2612-216747.html</guid>
+      <description>Adesso hat mehrere Projekt-Tools nach einem Cyberangriff abgeschaltet. Ob und in welchem Umfang Daten abgeflossen sind, wird noch untersucht. (Cybercrime, Security)</description>
+      <pubDate>Sun, 27 Dec 2026 13:43:09 GMT</pubDate>
+    </item>
     <item>
       <title>Arbeitswelt: Wenn KI die Arbeit anstrengender macht - was Betriebsräte tun können</title>
       <link>https://www.golem.de/news/arbeitswelt-wenn-ki-die-arbeit-anstrengender-macht-was-betriebsraete-tun-koennen-2612-216748.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html</guid>
       <description>Sonoffs smarte Steckdose misst den Stromverbrauch angeschlossener Geräte und bindet sie dank Matter in verschiedene Smart-Home-Systeme ein. Amazon verkauft sie für unter 9 Euro. (Smart Home, Amazon)</description>
       <pubDate>Fri, 18 Dec 2026 12:21:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gasspeicher: Bundesnetzagentur rät zu sparsamer Gasnutzung</title>
-      <link>https://www.golem.de/news/gasspeicher-bundesnetzagentur-raet-zu-sparsamer-gasnutzung-2612-216549.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gasspeicher-bundesnetzagentur-raet-zu-sparsamer-gasnutzung-2612-216549.html</guid>
-      <description>So leer wie jetzt waren die deutschen Gasspeicher im Dezember noch nie seit der Datenerfassung. Grund zur Sorge gibt es nicht, außer im Süden. (Infrastruktur, Bundesnetzagentur)</description>
-      <pubDate>Fri, 18 Dec 2026 11:58:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
