@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 27 Dec 2026 11:56:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:26:04 GMT</lastBuildDate>
+    <item>
+      <title>Industrieroboter: Kawasaki-Chef bremst den Hype um Humanoide</title>
+      <link>https://www.golem.de/news/industrieroboter-kawasaki-chef-bremst-den-hype-um-humanoide-2612-216745.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/industrieroboter-kawasaki-chef-bremst-den-hype-um-humanoide-2612-216745.html</guid>
+      <description>Kawasaki-Chef Hashimoto zweifelt am Fabriknutzen humanoider Roboter und setzt vorerst auf Spezialmaschinen mit klaren Aufgaben. (Kawasaki, Roboter)</description>
+      <pubDate>Sun, 27 Dec 2026 12:24:06 GMT</pubDate>
+    </item>
     <item>
       <title>Weltraum: Curiosity nun längste Mission auf fremdem Planeten</title>
       <link>https://www.golem.de/news/weltraum-curiosity-nun-laengste-mission-auf-fremdem-planeten-2612-216744.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-tefal-dual-easy-fry-heissluftfritteuse-mit-zwei-kammern-unter-100-euro-bei-amazon-2612-216551.html</guid>
       <description>Die Tefal Dual Easy Fry gart in zwei getrennten Schubladen Hauptgericht und Beilage gleichzeitig und ist bei Amazon gerade stark reduziert. (Technik/Hardware)</description>
       <pubDate>Fri, 18 Dec 2026 11:47:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Passwortmanager: 1Password durch Fake-Bewerbungsprozess gehackt</title>
-      <link>https://www.golem.de/news/passwortmanager-1password-durch-fake-bewerbungsprozess-gehackt-2612-216548.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/passwortmanager-1password-durch-fake-bewerbungsprozess-gehackt-2612-216548.html</guid>
-      <description>Ein Angreifer ist kürzlich an Nutzerdaten des Passwortmanagers 1Password gelangt. Der Zugriff erfolgte über einen Privat-PC eines Mitarbeiters. (Passwortmanager, Cyberwar)</description>
-      <pubDate>Fri, 18 Dec 2026 11:42:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
