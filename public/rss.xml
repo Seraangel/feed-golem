@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 27 Dec 2026 09:01:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:41:09 GMT</lastBuildDate>
+    <item>
+      <title>Universitäten: China setzt auf KI-Studiengänge statt auf Geisteswissenschaften</title>
+      <link>https://www.golem.de/news/universitaeten-china-setzt-auf-ki-studiengaenge-statt-auf-geisteswissenschaften-2612-216741.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/universitaeten-china-setzt-auf-ki-studiengaenge-statt-auf-geisteswissenschaften-2612-216741.html</guid>
+      <description>Chinas Führung will bei Technik an den USA vorbeiziehen. Um das zu ermöglichen, sollen die Absolventenzahlen technischer Studiengänge steigen. (Bildung, Roboter)</description>
+      <pubDate>Sun, 27 Dec 2026 09:39:03 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Digitale Souveränität: Libreoffice überall, Linux fast nirgends</title>
       <link>https://www.golem.de/news/digitale-souveraenitaet-libreoffice-ueberall-linux-fast-nirgends-2612-216696.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spieleentwicklung-epic-manager-haelt-gta-in-vier-monaten-fuer-machbar-2612-216538.html</guid>
       <description>Ein kleines Entwicklerteam könnte laut dem COO von Epic Games mithilfe von KI innerhalb weniger Monate ein Open-World-Spiel fertigstellen. (Epic Games, KI)</description>
       <pubDate>Fri, 18 Dec 2026 09:58:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google: Googlebooks bekommen Linux-App-Store</title>
-      <link>https://www.golem.de/news/google-googlebooks-bekommen-linux-app-store-2612-216539.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/google-googlebooks-bekommen-linux-app-store-2612-216539.html</guid>
-      <description>Linux-Anwendungen lassen sich künftig einfacher auf Googles neuen Laptops installieren. Im Store finden sich Blender und Libreoffice. (Googlebook, Google)</description>
-      <pubDate>Fri, 18 Dec 2026 09:43:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
