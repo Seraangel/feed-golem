@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sun, 27 Dec 2026 13:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:16:08 GMT</lastBuildDate>
+    <item>
+      <title>Jailbreak: Neue PS5-Firmware nach nur neun Tagen geknackt</title>
+      <link>https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html</guid>
+      <description>Jailbreaks sind schon immer ein Katz-und-Maus-Spiel gewesen. Sony versucht sie mit mehr Updates zu verhindern - wegen KI mit mäßigem Erfolg. (Playstation 5, Sony)</description>
+      <pubDate>Sun, 27 Dec 2026 14:12:11 GMT</pubDate>
+    </item>
     <item>
       <title>Jira und Confluence: Cyberangriff auf Adesso</title>
       <link>https://www.golem.de/news/jira-und-confluence-cyberangriff-auf-adesso-2612-216747.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/die-bausteine-kuenstlicher-intelligenz-wie-ki-mit-tokens-arbeitet-2612-216040.html</guid>
       <description>Tokens sind die Bausteine, mit der die meisten KI-Systeme rechnen. Wer versteht, wie KI-Modelle Texte und Bilder zerlegen, kann deren Schwächen besser einschätzen und gezielter prompten. Von Tim Elsner (LLM, KI)</description>
       <pubDate>Fri, 18 Dec 2026 12:30:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Smart-Steckdose mit Matter-Unterstützung von Sonoff für unter 9 Euro</title>
-      <link>https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html</guid>
-      <description>Sonoffs smarte Steckdose misst den Stromverbrauch angeschlossener Geräte und bindet sie dank Matter in verschiedene Smart-Home-Systeme ein. Amazon verkauft sie für unter 9 Euro. (Smart Home, Amazon)</description>
-      <pubDate>Fri, 18 Dec 2026 12:21:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
