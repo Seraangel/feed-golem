@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 06:31:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:11:26 GMT</lastBuildDate>
+    <item>
+      <title>Hacking: KI-Angriffe setzen Banken unter Druck</title>
+      <link>https://www.golem.de/news/hacking-ki-angriffe-setzen-banken-unter-druck-2612-216751.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hacking-ki-angriffe-setzen-banken-unter-druck-2612-216751.html</guid>
+      <description>KI macht Cyberangriffe leichter und schneller. Banken stocken ihre Abwehr auf, doch Sicherheitsteams kommen offenbar kaum noch hinterher. (Hacker, KI)</description>
+      <pubDate>Mon, 28 Dec 2026 07:10:03 GMT</pubDate>
+    </item>
     <item>
       <title>11.700 Bauprojekte: Vodafone mit wenig Zuwachs beim Datenverkehr im Kabelnetz</title>
       <link>https://www.golem.de/news/11-700-bauprojekte-vodafone-mit-wenig-zuwachs-beim-datenverkehr-im-kabelnetz-2612-216676.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-ankers-extraduenne-und-beliebte-magsafe-powerbank-fuer-40-euro-bei-amazon-2612-216560.html</guid>
       <description>Die Anker Nano-MagSafe-Powerbank ist besonders dünn und leicht. Sie lädt den Smartphone-Akku zügig auf und ist gerade im Preis reduziert. (Anker, Amazon)</description>
       <pubDate>Fri, 18 Dec 2026 14:00:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Lego-2-x-4-Steine: Kombinationsmöglichkeiten für elf Legosteine ausgerechnet</title>
-      <link>https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html</guid>
-      <description>Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (Lego, KI)</description>
-      <pubDate>Fri, 18 Dec 2026 13:51:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
