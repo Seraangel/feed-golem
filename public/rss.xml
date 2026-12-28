@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 14:51:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:21:10 GMT</lastBuildDate>
+    <item>
+      <title>6G-Technik ISAC: Der Mobilfunkmast als Auge des Mordor</title>
+      <link>https://www.golem.de/news/6g-technik-isac-der-mobilfunkmast-als-auge-des-mordor-2612-216777.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/6g-technik-isac-der-mobilfunkmast-als-auge-des-mordor-2612-216777.html</guid>
+      <description>Der neue Mobilfunkstandard 6G kann Radartechnik zur Ortung von Objekten und Menschen nutzen. Das könnte eine bislang ungeahnte Überwachung ermöglichen. Ein Bericht von Friedhelm Greis (6G, Datenschutz)</description>
+      <pubDate>Mon, 28 Dec 2026 15:17:09 GMT</pubDate>
+    </item>
     <item>
       <title>Gefälschte Rezensionen: Amazons Kampf gegen Fake-Bewertungen</title>
       <link>https://www.golem.de/news/gefaelschte-rezensionen-amazons-kampf-gegen-fake-bewertungen-2612-216776.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html</guid>
       <description>Immer mehr Batteriespeicher an Rechenzentren und Umspannwerken dürften in den kommenden fünf Jahren zusammen fast eine Terawattstunde erreichen. (Energiewende, Rechenzentrum)</description>
       <pubDate>Sun, 20 Dec 2026 11:52:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-Sicherheit: Anthropic bremst Claude aus</title>
-      <link>https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html</guid>
-      <description>Aus Sorge vor dem Entstehen neuer, mächtiger KI von Dritten sperrt Anthropic Claude für Teile der KI-Forschung aus. (Anthropic, Google)</description>
-      <pubDate>Sun, 20 Dec 2026 11:04:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
