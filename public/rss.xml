@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 06:16:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:31:28 GMT</lastBuildDate>
+    <item>
+      <title>11.700 Bauprojekte: Vodafone mit wenig Zuwachs beim Datenverkehr im Kabelnetz</title>
+      <link>https://www.golem.de/news/11-700-bauprojekte-vodafone-mit-wenig-zuwachs-beim-datenverkehr-im-kabelnetz-2612-216676.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/11-700-bauprojekte-vodafone-mit-wenig-zuwachs-beim-datenverkehr-im-kabelnetz-2612-216676.html</guid>
+      <description>Um 28 Prozent ist die übertragene Datenmenge im Vodafone-Mobilfunk gewachsen, im Kabelnetz nur um 8 Prozent. Beim Glasfaserausbau bleibt die Lücke groß. (Vodafone, Glasfaser)</description>
+      <pubDate>Mon, 28 Dec 2026 06:30:08 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Mit Keycloak Anmeldungen und Zugriffsrechte zentral verwalten</title>
       <link>https://www.golem.de/news/anzeige-mit-keycloak-anmeldungen-und-zugriffsrechte-zentral-verwalten-2612-216430.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html</guid>
       <description>Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (Lego, KI)</description>
       <pubDate>Fri, 18 Dec 2026 13:51:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Steam: PC-Spieler verbringen nur 10 Prozent ihrer Spielzeit mit Neuerscheinungen</title>
-      <link>https://www.golem.de/news/steam-pc-spieler-verbringen-nur-10-prozent-ihrer-spielzeit-mit-neuerscheinungen-2612-216557.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/steam-pc-spieler-verbringen-nur-10-prozent-ihrer-spielzeit-mit-neuerscheinungen-2612-216557.html</guid>
-      <description>Während die Zahl der Neuerscheinungen auf Steam massiv steigt, verbringen PC-Spieler immer mehr Zeit mit älteren Titeln. (Spiele, Steam)</description>
-      <pubDate>Fri, 18 Dec 2026 13:34:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
