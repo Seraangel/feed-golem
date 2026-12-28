@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 08:36:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:21:08 GMT</lastBuildDate>
+    <item>
+      <title>Peer-to-Peer: Freenet 1.0 soll eine Alternative zum Internet ohne DNS sein</title>
+      <link>https://www.golem.de/news/peer-to-peer-freenet-1-0-soll-eine-alternative-zum-internet-ohne-dns-sein-2612-216759.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/peer-to-peer-freenet-1-0-soll-eine-alternative-zum-internet-ohne-dns-sein-2612-216759.html</guid>
+      <description>Seit mehr als 25 Jahren arbeitet ein Team am dezentralen Freenet. Nun kann das Netzwerk in der Version 1.0 genutzt werden. (Freenet, P2P)</description>
+      <pubDate>Mon, 28 Dec 2026 09:16:10 GMT</pubDate>
+    </item>
     <item>
       <title>Schweiz: Neue AKW sind laut Deloitte ohne Staat nicht finanzierbar</title>
       <link>https://www.golem.de/news/schweiz-neue-akw-sind-laut-deloitte-ohne-staat-nicht-finanzierbar-2612-216757.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html</guid>
       <description>Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. (BYD, Elektroauto)</description>
       <pubDate>Sat, 19 Dec 2026 09:34:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Smart Home mit Go: Bewegungsdaten im Pacman-Stil animieren</title>
-      <link>https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html</guid>
-      <description>Strategisch positionierte Bewegungsmelder liefern Signale, die Mike Schilli mit einer Go-Terminal-App im Pacman-Look aufpoliert, um zu sehen, wer wo im Haus entlanggelaufen ist. Eine Anleitung von Michael Schilli (Smart Home, Softwareentwicklung)</description>
-      <pubDate>Sat, 19 Dec 2026 09:00:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
