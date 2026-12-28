@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 16:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:26:09 GMT</lastBuildDate>
+    <item>
+      <title>AI Slop: Französische Stadt geht gegen KI-Plakate vor</title>
+      <link>https://www.golem.de/news/ai-slop-franzoesische-stadt-geht-gegen-ki-plakate-vor-2612-216781.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ai-slop-franzoesische-stadt-geht-gegen-ki-plakate-vor-2612-216781.html</guid>
+      <description>Vereine im südfranzösischen Sète können KI-generierte Plakate nicht mehr kostenlos von der städtischen Druckerei anfertigen lassen. (KI, Software)</description>
+      <pubDate>Mon, 28 Dec 2026 16:24:03 GMT</pubDate>
+    </item>
     <item>
       <title>Jamming: Mit 95 Zeilen Python-Code auf GPS-Satellitenjagd</title>
       <link>https://www.golem.de/news/jamming-mit-95-zeilen-python-code-auf-gps-satellitenjagd-2612-216780.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html</guid>
       <description>Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant. (Gigafactory Berlin, Elektroauto)</description>
       <pubDate>Sun, 20 Dec 2026 14:33:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>iOS und MacOS: Apple-Updates müssen wegen Exploits eingespielt werden</title>
-      <link>https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html</guid>
-      <description>Apple hat zahlreiche Sicherheitslücken in iOS und MacOS geschlossen. Es gibt bereits Exploits, weshalb das Aufspielen Pflicht ist. (Apple, iPhone)</description>
-      <pubDate>Sun, 20 Dec 2026 14:25:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
