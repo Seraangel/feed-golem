@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 17:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:46:07 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Mit Ansible die Verwaltung von Linux-Systemen automatisieren</title>
+      <link>https://www.golem.de/news/anzeige-mit-ansible-die-verwaltung-von-linux-systemen-automatisieren-2612-216431.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-ansible-die-verwaltung-von-linux-systemen-automatisieren-2612-216431.html</guid>
+      <description>Mit Ansible lassen sich Linux-Systeme zentral verwalten und Anwendungen automatisiert bereitstellen. Ein viertägiger Workshop vermittelt den Einsatz von Playbooks und Rollen. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Mon, 28 Dec 2026 17:45:02 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Angestrebte Billionenbewertung: OpenAIs schwieriger Weg an die Börse</title>
       <link>https://www.golem.de/news/angestrebte-billionenbewertung-openais-schwieriger-weg-an-die-boerse-2612-216779.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-einfuehren-und-administrieren-2612-216421.html</guid>
       <description>Microsoft 365 Copilot stellt neue Anforderungen an Zugriffssteuerung und Datenschutz. Ein Online-Workshop vermittelt die technische Vorbereitung und Administration. (Golem Karrierewelt, KI)</description>
       <pubDate>Mon, 21 Dec 2026 06:15:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone</title>
-      <link>https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html</guid>
-      <description>Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. (Siri, Apple)</description>
-      <pubDate>Sun, 20 Dec 2026 15:03:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
