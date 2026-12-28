@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 12:46:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:06:06 GMT</lastBuildDate>
+    <item>
+      <title>Hintertür in Debian und Ubuntu: Google findet ein Jahr alte Lücke in Anacron</title>
+      <link>https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html</guid>
+      <description>Den Schadcode für die Hintertür schleust ein Unbekannter über eine angebliche Fehlerkorrektur in den Quellcode von Anacron ein. (Backdoor, Ubuntu)</description>
+      <pubDate>Mon, 28 Dec 2026 13:01:04 GMT</pubDate>
+    </item>
     <item>
       <title>KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden</title>
       <link>https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-balkonkraftwerk-mit-bifazialen-modulen-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2612-216553.html</guid>
       <description>Mit einem Balkonkraftwerk lassen sich die Stromkosten reduzieren. Golem-Leser profitieren bei Kleines Kraftwerk jetzt von 70 Euro Exklusiv-Rabatt. (Balkonkraftwerk, Solarenergie)</description>
       <pubDate>Sun, 20 Dec 2026 09:40:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kochsalzbatterie: Eisen-Zink statt Nickel für günstige Großbatterie getestet</title>
-      <link>https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html</guid>
-      <description>In einer seit Jahrzehnten etablierten Batterie ist Nickel durch Eisen ersetzt worden. Das senkt Kosten und erhöht die Verfügbarkeit. (Akku, Smart Meter)</description>
-      <pubDate>Sun, 20 Dec 2026 09:33:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
