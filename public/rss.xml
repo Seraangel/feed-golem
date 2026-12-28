@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 12:21:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:31:10 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Codeberg, Grok und Github im Vergleich: Drei Plattformen, drei Strategien für die KI-Integration</title>
+      <link>https://www.golem.de/news/codeberg-grok-und-github-im-vergleich-drei-plattformen-drei-strategien-fuer-die-ki-integration-2612-216767.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/codeberg-grok-und-github-im-vergleich-drei-plattformen-drei-strategien-fuer-die-ki-integration-2612-216767.html</guid>
+      <description>Clevere Coding-Agenten schreiben und warten Software fast im Alleingang. Wir vergleichen, wie drei beliebte Entwicklungsplattformen KI integrieren. Eine Analyse von Tim Schürmann (Softwareentwicklung, KI)</description>
+      <pubDate>Mon, 28 Dec 2026 12:30:09 GMT</pubDate>
+    </item>
     <item>
       <title>Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft</title>
       <link>https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html</guid>
       <description>Unser Autor betreibt seine Dienste auf einem Heimserver. Er zeigt, wie er ihn absichert und wo er Kompromisse eingehen muss. Ein Erfahrungsbericht von Alex Mansour (Souveränität, Datenschutz)</description>
       <pubDate>Sun, 20 Dec 2026 09:00:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>GTA 6 im Test: Grand Theft Auto zwischen ganz großer Freiheit und Quicktime</title>
-      <link>https://www.golem.de/news/gta-6-im-test-grand-theft-auto-zwischen-ganz-grosser-freiheit-und-quicktime-2612-216518.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gta-6-im-test-grand-theft-auto-zwischen-ganz-grosser-freiheit-und-quicktime-2612-216518.html</guid>
-      <description>Rockstar Games hat mit GTA 6 eine sensationelle Spielwelt geschaffen. Schade nur, dass uns die Entwickler darin so wenig zutrauen. Ein Test von Peter Steinlechner (GTA 6, Spieletest)</description>
-      <pubDate>Sun, 20 Dec 2026 06:30:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
