@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 01:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:16:09 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Mit Keycloak Anmeldungen und Zugriffsrechte zentral verwalten</title>
+      <link>https://www.golem.de/news/anzeige-mit-keycloak-anmeldungen-und-zugriffsrechte-zentral-verwalten-2612-216430.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-keycloak-anmeldungen-und-zugriffsrechte-zentral-verwalten-2612-216430.html</guid>
+      <description>Keycloak ermöglicht die zentrale Verwaltung von Identitäten und Zugriffsrechten. Ein dreitägiger Workshop zeigt, wie Administratoren Single Sign-on und MFA einrichten. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Mon, 28 Dec 2026 06:15:01 GMT</pubDate>
+    </item>
     <item>
       <title>Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen</title>
       <link>https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/steam-pc-spieler-verbringen-nur-10-prozent-ihrer-spielzeit-mit-neuerscheinungen-2612-216557.html</guid>
       <description>Während die Zahl der Neuerscheinungen auf Steam massiv steigt, verbringen PC-Spieler immer mehr Zeit mit älteren Titeln. (Spiele, Steam)</description>
       <pubDate>Fri, 18 Dec 2026 13:34:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-Exportkontrollen: Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden</title>
-      <link>https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html</guid>
-      <description>Nach Jensen Huang und dem US-Handelsminister soll sich auch der Verwaltungsrat von Nvidia zum Chipschmuggel äußern. (Nvidia, KI)</description>
-      <pubDate>Fri, 18 Dec 2026 13:14:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
