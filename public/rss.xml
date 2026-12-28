@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 15:51:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:06:07 GMT</lastBuildDate>
+    <item>
+      <title>Jamming: Mit 95 Zeilen Python-Code auf GPS-Satellitenjagd</title>
+      <link>https://www.golem.de/news/jamming-mit-95-zeilen-python-code-auf-gps-satellitenjagd-2612-216780.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/jamming-mit-95-zeilen-python-code-auf-gps-satellitenjagd-2612-216780.html</guid>
+      <description>Mit Hardware für weniger als 50 US-Dollar lassen sich extrem schwache Satellitensignale aufspüren und Angriffe auf das Navigationssystem erkennen. (GPS, Python)</description>
+      <pubDate>Mon, 28 Dec 2026 16:02:02 GMT</pubDate>
+    </item>
     <item>
       <title>Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen</title>
       <link>https://www.golem.de/news/geothermie-im-pazifik-tonga-will-einen-vulkan-unter-dem-meer-anzapfen-2612-216760.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ios-und-macos-apple-updates-muessen-wegen-exploits-eingespielt-werden-2612-216586.html</guid>
       <description>Apple hat zahlreiche Sicherheitslücken in iOS und MacOS geschlossen. Es gibt bereits Exploits, weshalb das Aufspielen Pflicht ist. (Apple, iPhone)</description>
       <pubDate>Sun, 20 Dec 2026 14:25:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher</title>
-      <link>https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html</guid>
-      <description>ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. (Energiewende, Akku)</description>
-      <pubDate>Sun, 20 Dec 2026 13:21:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
