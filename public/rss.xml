@@ -11,7 +11,21 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 10:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:16:07 GMT</lastBuildDate>
+    <item>
+      <title>Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben</title>
+      <link>https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html</guid>
+      <description>Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test. (Anthropic, Virus)</description>
+      <pubDate>Mon, 28 Dec 2026 10:15:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anzeige: Fire TV Sticks noch kurze Zeit zum Jahresbestpreis bei Amazon im Angebot</title>
+      <link>https://www.golem.de/news/anzeige-fire-tv-sticks-noch-kurze-zeit-zum-jahresbestpreis-bei-amazon-im-angebot-2612-216764.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-fire-tv-sticks-noch-kurze-zeit-zum-jahresbestpreis-bei-amazon-im-angebot-2612-216764.html</guid>
+      <description>Schnell zugreifen: Wer noch ein externes Streamiggerät für den kleinen Taler sucht, wird bei Amazons Fire-TV-Produkten fündig. (Fire TV, Amazon)</description>
+      <pubDate>Mon, 28 Dec 2026 10:11:05 GMT</pubDate>
+    </item>
     <item>
       <title>Rockstar Games: Start von GTA 6 führt zu fast zwei Exabyte an Downloadverkehr</title>
       <link>https://www.golem.de/news/rockstar-games-start-von-gta-6-fuehrt-zu-fast-zwei-exabyte-an-downloadverkehr-2612-216763.html</link>
@@ -1397,20 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html</guid>
       <description>Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (Luftfahrt, KI)</description>
       <pubDate>Sat, 19 Dec 2026 12:17:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-Live-1.2: ChatGPT tritt in die physische Welt ein</title>
-      <link>https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html</guid>
-      <description>ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. (ChatGPT, KI)</description>
-      <pubDate>Sat, 19 Dec 2026 11:34:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel</title>
-      <link>https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html</guid>
-      <description>Der Streik hat drei französische Standorte erfasst: Gefordert werden ein 200 Euro höherer Monatslohn und Hitzezuschlag. (Streik, KI)</description>
-      <pubDate>Sat, 19 Dec 2026 10:47:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
