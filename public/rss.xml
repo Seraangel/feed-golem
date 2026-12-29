@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 06:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:06:08 GMT</lastBuildDate>
+    <item>
+      <title>Autonomes Fahren: Tesla verkauft erstes Cybercab an Privatperson</title>
+      <link>https://www.golem.de/news/autonomes-fahren-tesla-verkauft-erstes-cybercab-an-privatperson-2612-216782.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/autonomes-fahren-tesla-verkauft-erstes-cybercab-an-privatperson-2612-216782.html</guid>
+      <description>Tesla hat erstmals ein Cybercab an eine Privatperson verkauft. Das autonome Auto kostet 29.990 US-Dollar. (Cybercab, Börse)</description>
+      <pubDate>Tue, 29 Dec 2026 07:05:03 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: IT-Grundschutz in Unternehmen und Verwaltungen umsetzen</title>
       <link>https://www.golem.de/news/anzeige-it-grundschutz-in-unternehmen-und-verwaltungen-umsetzen-2612-216784.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html</guid>
       <description>Fünf Jahre steckte ein Indie-Entwickler in ein Rennspiel. Dann entstand eine KI-Kopie in nur 20 Minuten. (Spiele-Entwicklung, KI)</description>
       <pubDate>Mon, 21 Dec 2026 07:50:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-Sicherheit: KI-Agenten schreiben Gedichte und trainieren eine "Tochter"</title>
-      <link>https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html</guid>
-      <description>Statt Chips zu optimieren, schrieben KI-Agenten von OpenAI Gedichte und planten eine Hochzeit. Nun ist das Modell gestoppt. (OpenAI, KI)</description>
-      <pubDate>Mon, 21 Dec 2026 07:32:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
