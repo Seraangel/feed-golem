@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 17:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:26:13 GMT</lastBuildDate>
+    <item>
+      <title>Akkuprobleme: Wie Tesla seine Autobatterien überwacht</title>
+      <link>https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html</guid>
+      <description>Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis (Tesla, Elektroauto)</description>
+      <pubDate>Tue, 29 Dec 2026 17:22:01 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Security: Wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert</title>
       <link>https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spiele-auf-discs-playstation-loescht-romantisierendes-weihnachtsposting-nach-shitstorm-2612-216626.html</guid>
       <description>Sony will ab 2028 keine neuen Playstation-Spiele auf Discs veröffentlichen - erinnert in einem Weihnachtsposting aber an alte Zeiten. (Playstation, Sony)</description>
       <pubDate>Mon, 21 Dec 2026 15:53:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: USB-C-Sicherheitsschlüssel mit NFC von Yubico für unter 35 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-usb-c-sicherheitsschluessel-mit-nfc-von-yubico-fuer-unter-35-euro-bei-amazon-2612-216613.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-usb-c-sicherheitsschluessel-mit-nfc-von-yubico-fuer-unter-35-euro-bei-amazon-2612-216613.html</guid>
-      <description>Der Security Key C NFC von Yubico ermöglicht auch die Anmeldung ohne Passwort. Am Smartphone funktioniert das sogar kontaktlos. (Technik/Hardware, Amazon)</description>
-      <pubDate>Mon, 21 Dec 2026 15:40:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
