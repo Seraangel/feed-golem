@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 08:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:36:09 GMT</lastBuildDate>
+    <item>
+      <title>Apple: Update-Schleife bei Airpods Pro 3 füllt iPhone-Speicher</title>
+      <link>https://www.golem.de/news/apple-update-schleife-bei-airpods-pro-3-fuellt-iphone-speicher-2612-216788.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/apple-update-schleife-bei-airpods-pro-3-fuellt-iphone-speicher-2612-216788.html</guid>
+      <description>Wegen eines Update-Bugs können Apples Airpods Pro 3 den iPhone-Speicher mit Gigabyte an Daten füllen. Entkoppeln hilft vorläufig. (Airpods, Apple)</description>
+      <pubDate>Tue, 29 Dec 2026 08:34:08 GMT</pubDate>
+    </item>
     <item>
       <title>Cloudsouveränität und Migration: Rack &amp; Stack 2027 zeigt praxisnahe Wege aus Cloudabhängigkeiten</title>
       <link>https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html</guid>
       <description>Howard Lutnick will erreichen, dass exportbeschränkte Chips einen Kill-Switch erhalten. Gelangen sie nach China, sollen sie deaktiviert werden. (Nvidia, Grafikkarten)</description>
       <pubDate>Mon, 21 Dec 2026 09:49:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Smart-Home-Hersteller: Shelly Cloud pausiert nach Cyberangriff Firmware-Updates</title>
-      <link>https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/smart-home-hersteller-shelly-cloud-pausiert-nach-cyberangriff-firmware-updates-2612-216594.html</guid>
-      <description>Wer Shelly Cloud für die Steuerung seiner Smart-Home-Geräte nutzt, sollte zügig sein Passwort ändern. Auch E-Mail- und IP-Adressen sind abgeflossen. (Datenleck, API)</description>
-      <pubDate>Mon, 21 Dec 2026 09:37:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
