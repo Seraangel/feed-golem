@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 07:06:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:16:21 GMT</lastBuildDate>
+    <item>
+      <title>Sicherheitslücke im Texteditor: Vim-Bug - Textdatei kann Befehle ausführen</title>
+      <link>https://www.golem.de/news/sicherheitsluecke-im-texteditor-vim-bug-textdatei-kann-befehle-ausfuehren-2612-216785.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsluecke-im-texteditor-vim-bug-textdatei-kann-befehle-ausfuehren-2612-216785.html</guid>
+      <description>Eine Sicherheitslücke in Vim kann beim Öffnen einer präparierten Textdatei Systembefehle ausführen. Es gibt ein Update. (Sicherheitslücke, Debian)</description>
+      <pubDate>Tue, 29 Dec 2026 07:14:06 GMT</pubDate>
+    </item>
     <item>
       <title>Autonomes Fahren: Tesla verkauft erstes Cybercab an Privatperson</title>
       <link>https://www.golem.de/news/autonomes-fahren-tesla-verkauft-erstes-cybercab-an-privatperson-2612-216782.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it-einbruch-zum-passwortwechsel-2612-216590.html</guid>
       <description>Ein Unbefugter ist an eine Nutzerdatenbank von Mydealz gelangt. Er hat unter anderem E-Mail-Adressen und Passwort-Hashes erbeutet. (Datenleck, Cyberwar)</description>
       <pubDate>Mon, 21 Dec 2026 07:57:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Spieleentwicklung: Entwickler kapituliert nach ChatGPT-Klon seines Spiels</title>
-      <link>https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html</guid>
-      <description>Fünf Jahre steckte ein Indie-Entwickler in ein Rennspiel. Dann entstand eine KI-Kopie in nur 20 Minuten. (Spiele-Entwicklung, KI)</description>
-      <pubDate>Mon, 21 Dec 2026 07:50:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
