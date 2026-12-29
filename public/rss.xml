@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 12:06:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:31:08 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Softwareentwicklung: Diese neuen Pflichtskills müssen Devs haben, wenn KI den Code schreibt</title>
+      <link>https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html</guid>
+      <description>Von besseren Prompts bis zum Code-Review: Mit konkreten Beispielen zeigen wir, was Entwickler im Alltag trainieren können. Ein Ratgebertext von Klaus Manhart (Stirbt das Coding?, KI)</description>
+      <pubDate>Tue, 29 Dec 2026 12:30:11 GMT</pubDate>
+    </item>
     <item>
       <title>Datensicherheit: Wie der Bund aus normalen iPhones sichere Diensthandys macht</title>
       <link>https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html</guid>
       <description>Ein Angreifer ist bei dem Dienstleister Yotpo an Daten der Ikea-Kundschaft gelangt. Auch der Refurbished-Händler Asgoodasnew ist betroffen. (Datenleck, Cyberwar)</description>
       <pubDate>Mon, 21 Dec 2026 12:24:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Microsoft: Nadella warnt vor KI-Fortschritt als Dauersteuer auf Cyberabwehr</title>
-      <link>https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html</guid>
-      <description>Jeder KI-Fortschritt verteuere die Cyberabwehr, warnt Satya Nadella. Er will daher eine Abwehr-KI zum Preis der reinen Rechenleistung. (Security, Microsoft)</description>
-      <pubDate>Mon, 21 Dec 2026 12:10:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
