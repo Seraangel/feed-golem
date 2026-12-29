@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 08:36:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:41:05 GMT</lastBuildDate>
+    <item>
+      <title>PSWLoader: Mod macht natives Windows 11 auf der Playstation 5 möglich</title>
+      <link>https://www.golem.de/news/pswloader-mod-macht-natives-windows-11-auf-der-playstation-5-moeglich-2612-216789.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/pswloader-mod-macht-natives-windows-11-auf-der-playstation-5-moeglich-2612-216789.html</guid>
+      <description>Die Playstation 5 Pro ist in Windows-Benchmarks 40 Prozent schneller als die Standard-Playstation. Beide funktionieren als Mittelklasse-PCs. (Playstation 5, DirectX)</description>
+      <pubDate>Tue, 29 Dec 2026 08:40:11 GMT</pubDate>
+    </item>
     <item>
       <title>Apple: Update-Schleife bei Airpods Pro 3 füllt iPhone-Speicher</title>
       <link>https://www.golem.de/news/apple-update-schleife-bei-airpods-pro-3-fuellt-iphone-speicher-2612-216788.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-fritz-smart-control-440-dect-taster-jetzt-im-angebot-fuer-54-euro-bei-amazon-2612-216596.html</guid>
       <description>Der Fritz!Smart Control 440 steuert Heizkörperregler, Steckdosen und Lampen per Knopfdruck, misst das Raumklima und ist im Preisreduziert. (Technik/Hardware, Smart Home)</description>
       <pubDate>Mon, 21 Dec 2026 09:51:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Exportkontrollen: US-Handelsminister will geschmuggelte KI-Chips abschalten lassen</title>
-      <link>https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html</guid>
-      <description>Howard Lutnick will erreichen, dass exportbeschränkte Chips einen Kill-Switch erhalten. Gelangen sie nach China, sollen sie deaktiviert werden. (Nvidia, Grafikkarten)</description>
-      <pubDate>Mon, 21 Dec 2026 09:49:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
