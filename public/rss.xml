@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 09:11:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:31:05 GMT</lastBuildDate>
+    <item>
+      <title>Digitale Forensik: Analoge Lügen, digital entlarvt</title>
+      <link>https://www.golem.de/news/digitale-forensik-analoge-luegen-digital-entlarvt-2612-216761.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/digitale-forensik-analoge-luegen-digital-entlarvt-2612-216761.html</guid>
+      <description>Zwei Morde, eine vorgetäuschte Entführung: Wie Smartwatch, Smartphone und Computer zur Aufklärung beitrugen. Von Elke Wittich (True Crime, Smartphone)</description>
+      <pubDate>Tue, 29 Dec 2026 09:30:21 GMT</pubDate>
+    </item>
     <item>
       <title>Giftnotruf: KI schiebt heikle Fragen ans Telefon ab</title>
       <link>https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/enerxcube-fsp-bringt-atx-netzteile-mit-integrierter-usv-2612-216598.html</guid>
       <description>Anstatt eine extra USV neben den PC zu stellen, baut FSP diese bei einer neuen Serie von Netzteilen einfach mit ein. (Netzteil, Computer)</description>
       <pubDate>Mon, 21 Dec 2026 10:26:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Spieleverfilmungen: Fallout-Macher nehmen sich Warcraft vor</title>
-      <link>https://www.golem.de/news/spieleverfilmungen-fallout-macher-nehmen-sich-warcraft-vor-2612-216597.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/spieleverfilmungen-fallout-macher-nehmen-sich-warcraft-vor-2612-216597.html</guid>
-      <description>250 Millionen Spieler hat Warcraft bislang erreicht, nun arbeiten die Macher der Fallout-Serie an einer Adaption. Auch für Halo gibt es Pläne. (Warcraft, Microsoft)</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
