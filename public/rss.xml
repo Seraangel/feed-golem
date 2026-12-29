@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 08:51:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:11:05 GMT</lastBuildDate>
+    <item>
+      <title>Giftnotruf: KI schiebt heikle Fragen ans Telefon ab</title>
+      <link>https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html</guid>
+      <description>Rund 32.450 Anrufe zählt das Giftinformationszentrum in Erfurt. Mehr Personal gibt es für den Ansturm aber bisher nicht. (Chatbots, Google)</description>
+      <pubDate>Tue, 29 Dec 2026 09:10:02 GMT</pubDate>
+    </item>
     <item>
       <title>Datenübertragung: Hohle Glasfaser schickt 77,6 TBit/s über 249 Kilometer</title>
       <link>https://www.golem.de/news/datenuebertragung-hohle-glasfaser-schickt-77-6-tbit-s-ueber-249-kilometer-2612-216790.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spieleverfilmungen-fallout-macher-nehmen-sich-warcraft-vor-2612-216597.html</guid>
       <description>250 Millionen Spieler hat Warcraft bislang erreicht, nun arbeiten die Macher der Fallout-Serie an einer Adaption. Auch für Halo gibt es Pläne. (Warcraft, Microsoft)</description>
       <pubDate>Mon, 21 Dec 2026 10:11:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rechenzentrum für Anthropic: Teile des Stahlgerüsts an Nscale-Rechenzentrum eingestürzt</title>
-      <link>https://www.golem.de/news/rechenzentrum-fuer-anthropic-teile-des-stahlgeruests-an-nscale-rechenzentrum-eingestuerzt-2612-216595.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/rechenzentrum-fuer-anthropic-teile-des-stahlgeruests-an-nscale-rechenzentrum-eingestuerzt-2612-216595.html</guid>
-      <description>Der Vorfall ereignete sich wenige Tage vor dem Baustopp des Rechenzentrums, der zunächst mit Finanzierungsproblemen begründet wurde. (Rechenzentrum, KI)</description>
-      <pubDate>Mon, 21 Dec 2026 09:59:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
