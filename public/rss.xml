@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 09:31:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:46:11 GMT</lastBuildDate>
+    <item>
+      <title>PC-Gaming: Modder bringt Steam-Spiele auf die Nintendo Switch 2</title>
+      <link>https://www.golem.de/news/pc-gaming-modder-bringt-steam-spiele-auf-die-nintendo-switch-2-2612-216792.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/pc-gaming-modder-bringt-steam-spiele-auf-die-nintendo-switch-2-2612-216792.html</guid>
+      <description>Allerdings laufen die Windows-Titel von Steam nur mit deutlichen Einschränkungen bei Leistung und Kompatibilität auf der Switch 2. (Nintendo Switch 2, Wine)</description>
+      <pubDate>Tue, 29 Dec 2026 09:43:04 GMT</pubDate>
+    </item>
     <item>
       <title>Digitale Forensik: Analoge Lügen, digital entlarvt</title>
       <link>https://www.golem.de/news/digitale-forensik-analoge-luegen-digital-entlarvt-2612-216761.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/industriesteuerungen-python-malware-manipuliert-hunderte-industriesteuerungen-2612-216600.html</guid>
       <description>Angreifer haben Hunderte Industriesteuerungen manipuliert, auch bei US-Wasserversorgern. Dafür reichten zwei Python-Skripte. (Malware, Virus)</description>
       <pubDate>Mon, 21 Dec 2026 10:37:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Enerxcube: FSP bringt ATX-Netzteile mit integrierter USV</title>
-      <link>https://www.golem.de/news/enerxcube-fsp-bringt-atx-netzteile-mit-integrierter-usv-2612-216598.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/enerxcube-fsp-bringt-atx-netzteile-mit-integrierter-usv-2612-216598.html</guid>
-      <description>Anstatt eine extra USV neben den PC zu stellen, baut FSP diese bei einer neuen Serie von Netzteilen einfach mit ein. (Netzteil, Computer)</description>
-      <pubDate>Mon, 21 Dec 2026 10:26:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
