@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 11:26:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:46:05 GMT</lastBuildDate>
+    <item>
+      <title>Aktion: Congstar erhöht beim Prepaid-Jahrespaket das Datenvolumen</title>
+      <link>https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html</guid>
+      <description>Die Telekom-Tochter startet zum Jahresende mit einer Aktion. Das Jahrespaket bietet 365 statt 240 GByte bei gleicher Grundgebühr. (Congstar, Telekom)</description>
+      <pubDate>Tue, 29 Dec 2026 11:41:03 GMT</pubDate>
+    </item>
     <item>
       <title>Kompromittierte Anmeldedaten: Citrix meldet Cyberangriff auf Citrix Endpoint Management</title>
       <link>https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html</guid>
       <description>Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. (Jolla, Linux)</description>
       <pubDate>Mon, 21 Dec 2026 11:54:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher</title>
-      <link>https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html</guid>
-      <description>In Deutschland laufen rund drei Millionen Batteriespeicher. Der Zubau verdoppelte sich gegenüber dem Vorjahr, vor allem Großbatterien boomen. (Energiewende, Studien)</description>
-      <pubDate>Mon, 21 Dec 2026 11:39:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
