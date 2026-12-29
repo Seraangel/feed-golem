@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 12:31:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:06:07 GMT</lastBuildDate>
+    <item>
+      <title>Systeme abgeschaltet: Cybersicherheitsvorfall bei Wissenschaftsverlag Springer Nature</title>
+      <link>https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html</guid>
+      <description>Auch die Website des Wissenschaftsmagazins Nature ist betroffen. Die Untersuchung des Vorfalls läuft noch. (Wissenschaft, Cyberwar)</description>
+      <pubDate>Tue, 29 Dec 2026 13:05:03 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Softwareentwicklung: Diese neuen Pflichtskills müssen Devs haben, wenn KI den Code schreibt</title>
       <link>https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/agentische-app-builder-wenn-die-fachabteilung-ihre-software-selbst-entwickelt-2612-216577.html</guid>
       <description>Mit Replit können Fachabteilungen eigene Apps entwickeln. Unser Test zeigt, wann es weiterhin die IT braucht. Ein Praxistest von Fabian Deitelhoff (KI, API)</description>
       <pubDate>Mon, 21 Dec 2026 12:30:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kundendaten abgeflossen: Ikea warnt vor Datenpanne bei Dienstleister</title>
-      <link>https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html</guid>
-      <description>Ein Angreifer ist bei dem Dienstleister Yotpo an Daten der Ikea-Kundschaft gelangt. Auch der Refurbished-Händler Asgoodasnew ist betroffen. (Datenleck, Cyberwar)</description>
-      <pubDate>Mon, 21 Dec 2026 12:24:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
