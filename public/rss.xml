@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 11:06:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:26:07 GMT</lastBuildDate>
+    <item>
+      <title>Kompromittierte Anmeldedaten: Citrix meldet Cyberangriff auf Citrix Endpoint Management</title>
+      <link>https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html</guid>
+      <description>Den unbekannten Angreifern fallen Anmeldedaten und Zertifikate, auch von Citrix-Kunden, in die Hände. Einfallstor ist eine bekannte Sicherheitslücke. (Security, Server)</description>
+      <pubDate>Tue, 29 Dec 2026 11:18:02 GMT</pubDate>
+    </item>
     <item>
       <title>VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers</title>
       <link>https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html</guid>
       <description>In Deutschland laufen rund drei Millionen Batteriespeicher. Der Zubau verdoppelte sich gegenüber dem Vorjahr, vor allem Großbatterien boomen. (Energiewende, Studien)</description>
       <pubDate>Mon, 21 Dec 2026 11:39:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>BKA greift durch: Minderjähriger baut mit KI Darknet-Marktplatz für Drogenhandel</title>
-      <link>https://www.golem.de/news/bka-greift-durch-minderjaehriger-baut-mit-ki-darknet-marktplatz-fuer-drogenhandel-2612-216601.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/bka-greift-durch-minderjaehriger-baut-mit-ki-darknet-marktplatz-fuer-drogenhandel-2612-216601.html</guid>
-      <description>Der Prime Market genannte Marktplatz hatte zuletzt 11.000 Kundenkonten. Doch im September ist der Betreiber mit den eingezahlten Kryptowerten abgetaucht. (Darknet, Server)</description>
-      <pubDate>Mon, 21 Dec 2026 11:27:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
