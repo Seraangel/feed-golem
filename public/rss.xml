@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 14:36:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:51:12 GMT</lastBuildDate>
+    <item>
+      <title>Bitcoin: China erwägt Verbot für Herstellung von Krypto-Mining-Hardware</title>
+      <link>https://www.golem.de/news/bitcoin-china-erwaegt-verbot-fuer-herstellung-von-krypto-mining-hardware-2612-216816.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bitcoin-china-erwaegt-verbot-fuer-herstellung-von-krypto-mining-hardware-2612-216816.html</guid>
+      <description>Laut einem Gesetzesentwurf könnten Herstellung, Verkauf und Lagerung von Bitcoin-Mining-Geräten in China verboten werden. (Kryptomining, Politik)</description>
+      <pubDate>Tue, 29 Dec 2026 14:47:08 GMT</pubDate>
+    </item>
     <item>
       <title>Saint-Jérôme: KI-Ampeln verursachen Stauchaos in kanadischer Kleinstadt</title>
       <link>https://www.golem.de/news/saint-jerome-ki-ampeln-verursachen-stauchaos-in-kanadischer-kleinstadt-2612-216817.html</link>
@@ -23,7 +30,7 @@
       <title>Android Head Units: Geheimcodes für vollen Zugriff auf das Autonavi</title>
       <link>https://www.golem.de/news/android-head-units-geheimcodes-fuer-vollen-zugriff-auf-das-autonavi-2612-216814.html</link>
       <guid isPermaLink="true">https://www.golem.de/news/android-head-units-geheimcodes-fuer-vollen-zugriff-auf-das-autonavi-2612-216814.html</guid>
-      <description>Ältere Autos lassen sich mit Android-Geräten für Infotainment nachrüsten. Mit einigen Tricks geben sie zusätzliche Funktionen frei und gefakte Hardware-Angaben. Ein Bericht von Friedhelm Greis (Android, Malware)</description>
+      <description>Ältere Autos lassen sich mit Android-Geräten für Infotainment nachrüsten. Mit einigen Tricks geben sie zusätzliche Funktionen und gefakte Hardware-Angaben frei. Ein Bericht von Friedhelm Greis (Android, Malware)</description>
       <pubDate>Tue, 29 Dec 2026 14:13:06 GMT</pubDate>
     </item>
     <item>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/keine-interessanten-perspektiven-interviews-mit-technik-ceos-sind-nutzlos-2612-216622.html</guid>
       <description>Ein Youtuber kritisiert ausweichende Antworten von Technik-CEOs und bezeichnet Tim Cook als Endgegner darin, Fragen nicht zu beantworten. (Youtube, Interview)</description>
       <pubDate>Mon, 21 Dec 2026 15:09:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Valve: Steam funktioniert jetzt auch ohne Internet besser</title>
-      <link>https://www.golem.de/news/valve-steam-funktioniert-jetzt-auch-ohne-internet-besser-2612-216619.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/valve-steam-funktioniert-jetzt-auch-ohne-internet-besser-2612-216619.html</guid>
-      <description>Valve verbessert den Offlinemodus von Steam massiv. Vor allem Besitzer eines Steam Deck profitieren von den Neuerungen des Clients. (Steam, Valve)</description>
-      <pubDate>Mon, 21 Dec 2026 14:02:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
