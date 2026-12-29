@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 17:26:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:46:08 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Ein lokales KI-Labor für IT und Cybersecurity einrichten</title>
+      <link>https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html</guid>
+      <description>Ein lokales KI-Labor braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Tue, 29 Dec 2026 17:45:04 GMT</pubDate>
+    </item>
     <item>
       <title>Akkuprobleme: Wie Tesla seine Autobatterien überwacht</title>
       <link>https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/wirtschaft-was-passiert-mit-dem-ki-boom-wenn-coreweave-zusammenbricht-2612-216627.html</guid>
       <description>Die New York Times hat mit zahlreichen Branchenkennern gesprochen und zeigt, auf welch riskanter Finanzierung Coreweaves rasanter Aufstieg beruht. Von Rob Copeland (Silicon Valley, Steam)</description>
       <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Spiele auf Discs: Playstation löscht romantisierendes Weihnachtsposting nach Shitstorm</title>
-      <link>https://www.golem.de/news/spiele-auf-discs-playstation-loescht-romantisierendes-weihnachtsposting-nach-shitstorm-2612-216626.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/spiele-auf-discs-playstation-loescht-romantisierendes-weihnachtsposting-nach-shitstorm-2612-216626.html</guid>
-      <description>Sony will ab 2028 keine neuen Playstation-Spiele auf Discs veröffentlichen - erinnert in einem Weihnachtsposting aber an alte Zeiten. (Playstation, Sony)</description>
-      <pubDate>Mon, 21 Dec 2026 15:53:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
