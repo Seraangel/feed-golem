@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 11:46:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:06:04 GMT</lastBuildDate>
+    <item>
+      <title>Datensicherheit: Wie der Bund aus normalen iPhones sichere Diensthandys macht</title>
+      <link>https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html</guid>
+      <description>Bis zu 300.000 Apple-Geräte für Verschlusssachen sieht ein Rahmenvertrag des Bundes vor. Die Sicherheitsprofile sind öffentlich. (40C3, Smartphone)</description>
+      <pubDate>Tue, 29 Dec 2026 12:02:06 GMT</pubDate>
+    </item>
     <item>
       <title>Aktion: Congstar erhöht beim Prepaid-Jahrespaket das Datenvolumen</title>
       <link>https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html</guid>
       <description>Jeder KI-Fortschritt verteuere die Cyberabwehr, warnt Satya Nadella. Er will daher eine Abwehr-KI zum Preis der reinen Rechenleistung. (Security, Microsoft)</description>
       <pubDate>Mon, 21 Dec 2026 12:10:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jolla Smartpad: Linux-Tablet mit On-Board-KI und E-Ink-Zusatzdisplay</title>
-      <link>https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html</guid>
-      <description>Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. (Jolla, Linux)</description>
-      <pubDate>Mon, 21 Dec 2026 11:54:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
