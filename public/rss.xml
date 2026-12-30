@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 14:05:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:20:46 GMT</lastBuildDate>
+    <item>
+      <title>EU Kids Act: Kampagne gegen "digitalen Hausarrest" gestartet</title>
+      <link>https://www.golem.de/news/eu-kids-act-kampagne-gegen-digitalen-hausarrest-gestartet-2612-216841.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/eu-kids-act-kampagne-gegen-digitalen-hausarrest-gestartet-2612-216841.html</guid>
+      <description>Ein Bündnis von Digital- und Jugendorganisationen warnt vor Alterskontrollen durch den Kids Act. Besser sei eine Regulierung der großen IT-Konzerne. (Jugendschutz, Datenschutz)</description>
+      <pubDate>Wed, 30 Dec 2026 14:15:03 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Ankers beliebtes 70-Watt-Ladegerät mit Klappstecker bei Amazon reduziert</title>
       <link>https://www.golem.de/news/anzeige-ankers-beliebtes-70-watt-ladegeraet-mit-klappstecker-bei-amazon-reduziert-2612-216837.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/indiegames-auch-im-schatten-von-gta-6-entstehen-millionenhits-2612-216037.html</guid>
       <description>Während GTA 6 die Schlagzeilen beherrscht, feiern kleine Entwickler große Erfolge. Sechs Indiegames, die sich zu entdecken lohnen. Von Rainer Sigl (Indiegames, Steam)</description>
       <pubDate>Tue, 22 Dec 2026 11:00:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI Unternehmensplanung: SAP will in Milliardenübernahme Pigment kaufen</title>
-      <link>https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html</guid>
-      <description>Mit der Übernahme von Pigment holt sich SAP eine KI-native Plattform ins Haus, die per Agenten und MCP-Server besser Daten außerhalb der SAP-Welt zusammenführt. (SAP, KI)</description>
-      <pubDate>Tue, 22 Dec 2026 10:47:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
