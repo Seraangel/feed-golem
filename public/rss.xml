@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 10:30:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:45:41 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI: Wie eigenständig habe KI-Agenten ihre Hochzeit wirklich geplant?</title>
+      <link>https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html</guid>
+      <description>OpenAI hat einen Bericht zu seinen KI-Agenten mit Hochzeitsplänen veröffentlicht. Ein Journalist sieht Menschen als Treiber der Fehlfunktionen. (OpenAI, KI)</description>
+      <pubDate>Wed, 30 Dec 2026 10:41:02 GMT</pubDate>
+    </item>
     <item>
       <title>Rockstar Games: GTA 6 soll sich bereits über 65 Millionen Mal verkauft haben</title>
       <link>https://www.golem.de/news/rockstar-games-gta-6-soll-sich-bereits-ueber-65-millionen-mal-verkauft-haben-2612-216829.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html</guid>
       <description>Ein neues Gesetzespaket soll China in der KI-Entwicklung beschränken. China und die EU kündigen Widerstand gegen die Auflagen an. (KI, Nvidia)</description>
       <pubDate>Tue, 22 Dec 2026 08:40:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Limitierungen für Entwickler: Anthropic zieht die Leiter hinter sich hoch</title>
-      <link>https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html</guid>
-      <description>Anthropic erlaubt in Zukunft keine Forschung zu bestimmten LLM-Themen mehr. Das kann am Ende zu einem Angriff auf die Freiheit werden. Ein IMHO von Tim Elsner (Souveränität, Urheberrecht)</description>
-      <pubDate>Tue, 22 Dec 2026 08:30:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
