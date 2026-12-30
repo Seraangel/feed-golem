@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 09:30:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:35:51 GMT</lastBuildDate>
+    <item>
+      <title>Film-KI-Engineer Matthias Weiner: "Nichts ist schlimmer, als gar nicht erst anzufangen"</title>
+      <link>https://www.golem.de/news/film-ki-engineer-matthias-weiner-nichts-ist-schlimmer-als-gar-nicht-erst-anzufangen-2612-216800.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/film-ki-engineer-matthias-weiner-nichts-ist-schlimmer-als-gar-nicht-erst-anzufangen-2612-216800.html</guid>
+      <description>Die Filmbranche hat den KI-Schock früher erlebt als viele andere Branchen. Was können Unternehmen daraus lernen? (Chefs von Devs, KI)</description>
+      <pubDate>Wed, 30 Dec 2026 09:30:01 GMT</pubDate>
+    </item>
     <item>
       <title>Dateiversionverlauf: In Windows integriertes Backup ist seit Monaten kaputt</title>
       <link>https://www.golem.de/news/dateiversionverlauf-in-windows-integriertes-backup-ist-seit-monaten-kaputt-2612-216826.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-der-e-rechnung-effizienz-gewinnen-2612-216616.html</guid>
       <description>E-Rechnung? Klingt erst einmal nach Pflicht und kompliziert. Tatsächlich punktet sie mit Effizienz, wenn man etwa mit DATEV Unternehmen online E-Rechnungen verarbeitet und in die eigenen Prozesse integriert. Ihre Steuerkanzlei unterstützt Sie dabei. (Datev, Software)</description>
       <pubDate>Tue, 22 Dec 2026 08:00:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Apple warnt: Aktiv ausgenutzte iOS-Lücke gefährdet iPhones</title>
-      <link>https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html</guid>
-      <description>Eine gefährliche Sicherheitslücke in iOS wird bereits aktiv ausgenutzt. Apple verteilt schützende Updates, aber nicht nur für das iPhone. (Sicherheitslücke, Apple)</description>
-      <pubDate>Tue, 22 Dec 2026 07:37:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
