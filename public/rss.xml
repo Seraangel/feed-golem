@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 17:05:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:15:44 GMT</lastBuildDate>
+    <item>
+      <title>Keine EU-Genehmigung: PV-Branche befürchtet Fehlstart ins Solarjahr 2027</title>
+      <link>https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html</guid>
+      <description>Die Koalition hat lange um die Reform des EEG gerungen. Nun gibt es noch keine EU-Genehmigung für die neuen Förderregeln für Solarstrom. (Solarenergie, Politik)</description>
+      <pubDate>Wed, 30 Dec 2026 17:14:09 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Private Finanzplanung: Fünf Wege zu einem besseren Umgang mit Geld</title>
       <link>https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-4k-monitor-von-lg-mit-27-zoll-und-usb-hub-guenstig-wie-nie-bei-amazon-2612-216657.html</guid>
       <description>Der LG 27UP85ZK-W ist der ideale Monitor für das Homeoffice. Kurz vor Weihnachten verkauft Amazon ihn zum neuen Tiefstpreis. (TV &amp; Monitore, Display)</description>
       <pubDate>Tue, 22 Dec 2026 12:45:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Open Source im Mobilfunk: Das eigene 5G-Netz auf einem Linux-Rechner</title>
-      <link>https://www.golem.de/news/open-source-im-mobilfunk-das-eigene-5g-netz-auf-einem-linux-rechner-2612-216605.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/open-source-im-mobilfunk-das-eigene-5g-netz-auf-einem-linux-rechner-2612-216605.html</guid>
-      <description>Ocudu und GNU Radio arbeiten enger zusammen. Wie weit kommt man beim Mobilfunk heute mit Open Source? Ein Ratgebertext von Antonino Zambito (Mobilfunk, Linux)</description>
-      <pubDate>Tue, 22 Dec 2026 12:30:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
