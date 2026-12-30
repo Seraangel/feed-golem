@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 07:45:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:55:44 GMT</lastBuildDate>
+    <item>
+      <title>Gemini-Code gestohlen: Google lässt nach Hack die wichtigste Frage offen</title>
+      <link>https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html</guid>
+      <description>Unbekannte haben Code zweier KI-Modelle kopiert. Ob sie auch die besonders wertvollen Modellgewichte haben, sagt Google aber nicht. (Gemini, Google)</description>
+      <pubDate>Wed, 30 Dec 2026 07:53:03 GMT</pubDate>
+    </item>
     <item>
       <title>Streamingabo: HBO Max wird teurer - aber nicht für alle gleichzeitig</title>
       <link>https://www.golem.de/news/streamingabo-hbo-max-wird-teurer-aber-nicht-fuer-alle-gleichzeitig-2612-216821.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html</guid>
       <description>OpenAI öffnet Voyager zunächst nur für Partner. GPT-Ada verspricht viel, doch unabhängige Belege für den Nutzen fehlen noch. (OpenAI, KI)</description>
       <pubDate>Tue, 22 Dec 2026 06:15:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: KI-Governance im Unternehmen aufbauen und Risiken bewerten</title>
-      <link>https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-und-risiken-bewerten-2612-216424.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-und-risiken-bewerten-2612-216424.html</guid>
-      <description>KI-Governance schafft klare Zuständigkeiten für den Einsatz künstlicher Intelligenz. Ein Workshop zeigt, wie Unternehmen Risiken bewerten und Freigabeprozesse gestalten. (Golem Karrierewelt, KI)</description>
-      <pubDate>Tue, 22 Dec 2026 06:15:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
