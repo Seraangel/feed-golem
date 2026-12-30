@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 13:25:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:45 GMT</lastBuildDate>
+    <item>
+      <title>SMR: Kleine Kernreaktoren werden immer größer</title>
+      <link>https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html</guid>
+      <description>Die führenden Startups für Mini-Atomkraftwerke planen immer größer. Einige haben die angestrebte Leistung um das 50-fache erhöht. (Atomkraft, Wirtschaft)</description>
+      <pubDate>Wed, 30 Dec 2026 13:46:11 GMT</pubDate>
+    </item>
     <item>
       <title>Bundesanwaltschaft: Brandanschlag auf deutschen Drohnenzulieferer geplant</title>
       <link>https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html</guid>
       <description>Mit nur einem NUL-Byte lässt sich die Zwei-Faktor-Authentifizierung von Nextcloud Server aushebeln. Instanzen sollten dringend abgesichert werden. (Sicherheitslücke, Server)</description>
       <pubDate>Tue, 22 Dec 2026 10:35:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPS-Spoofing: Ukraine lässt russische Drohnen glauben, sie seien in Peru</title>
-      <link>https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html</guid>
-      <description>Das Störsystem Lima soll Tausende Drohnen abgelenkt haben. Unabhängig belegt ist das nicht, in Kyjiw spinnen aber die Navis. (Drohne, GPS)</description>
-      <pubDate>Tue, 22 Dec 2026 10:12:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
