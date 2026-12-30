@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 14:40:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:05:47 GMT</lastBuildDate>
+    <item>
+      <title>Lunarlink: SpaceX plant 605 Satelliten für den Mond</title>
+      <link>https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html</guid>
+      <description>SpaceX will ein großes Satelliten-Kommunikationsnetz für den Mond und den Raum zwischen Erde und Mond aufbauen. Ein Antrag zeigt die Pläne. (SpaceX, FCC)</description>
+      <pubDate>Wed, 30 Dec 2026 15:01:04 GMT</pubDate>
+    </item>
     <item>
       <title>Hacker: Wie Katzenbilder beim Schutz der Privatsphäre helfen</title>
       <link>https://www.golem.de/news/hacker-wie-katzenbilder-beim-schutz-der-privatsphaere-helfen-2612-216843.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html</guid>
       <description>Die Lage um KI-gestützte Cyberangriffe könnte sich über die Feiertage weiter verschärfen. Die Versicherung Signal Iduna schaltet vorsorglich ab. (Cybercrime, KI)</description>
       <pubDate>Tue, 22 Dec 2026 11:43:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>LPDIMM: Longsys kündigt LPDDR auf steckbarem Modul an</title>
-      <link>https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html</guid>
-      <description>LPDDR5 ist sparsamer und schneller als DDR5-RAM, wird aber bislang meist verlötet. LPDIMM soll eine kostengünstige Alternative zu LPCAMM werden. (RAM, Notebook)</description>
-      <pubDate>Tue, 22 Dec 2026 11:31:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
