@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 12:35:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:25:46 GMT</lastBuildDate>
+    <item>
+      <title>Bundesanwaltschaft: Brandanschlag auf deutschen Drohnenzulieferer geplant</title>
+      <link>https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html</guid>
+      <description>Die Bundesanwaltschaft ermittelt wegen mutmaßlicher Sabotagepläne auf einen deutschen Drohnen-Hersteller. (Militär, Politik)</description>
+      <pubDate>Wed, 30 Dec 2026 13:21:10 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Security: Die Gitlab-Lücke ist geschlossen, das Risiko bleibt</title>
       <link>https://www.golem.de/news/security-die-gitlab-luecke-ist-geschlossen-das-risiko-bleibt-2612-216807.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html</guid>
       <description>Das Störsystem Lima soll Tausende Drohnen abgelenkt haben. Unabhängig belegt ist das nicht, in Kyjiw spinnen aber die Navis. (Drohne, GPS)</description>
       <pubDate>Tue, 22 Dec 2026 10:12:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support</title>
-      <link>https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html</guid>
-      <description>Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. (Linux, Apple)</description>
-      <pubDate>Tue, 22 Dec 2026 09:56:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
