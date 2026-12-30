@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 21:21:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:20:44 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Wiederkehrende Büroaufgaben mit Claude automatisieren</title>
+      <link>https://www.golem.de/news/anzeige-wiederkehrende-bueroaufgaben-mit-claude-automatisieren-2612-216805.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-wiederkehrende-bueroaufgaben-mit-claude-automatisieren-2612-216805.html</guid>
+      <description>KI-Agenten brauchen klare Arbeitsanweisungen und Prüfschritte. Ein Online-Workshop zeigt anhand von zwei Beispielen, wie Claude wiederkehrende Büroaufgaben übernimmt. (Golem Karrierewelt, Programmiersprachen)</description>
+      <pubDate>Wed, 30 Dec 2026 06:15:07 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Ein lokales KI-Labor für IT und Cybersecurity einrichten</title>
       <link>https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-it-notfaelle-planen-und-den-geschaeftsbetrieb-aufrechterhalten-2612-216422.html</guid>
       <description>Eine wirksame IT-Notfallplanung erfordert klare Prioritäten und erprobte Abläufe. Ein dreitägiger Workshop vermittelt den Aufbau eines Business Continuity Managements. (Golem Karrierewelt, Sicherheitslücke)</description>
       <pubDate>Mon, 21 Dec 2026 17:45:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>(g+) Wirtschaft: Was passiert mit dem KI-Boom, wenn Coreweave zusammenbricht?</title>
-      <link>https://www.golem.de/news/wirtschaft-was-passiert-mit-dem-ki-boom-wenn-coreweave-zusammenbricht-2612-216627.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/wirtschaft-was-passiert-mit-dem-ki-boom-wenn-coreweave-zusammenbricht-2612-216627.html</guid>
-      <description>Die New York Times hat mit zahlreichen Branchenkennern gesprochen und zeigt, auf welch riskanter Finanzierung Coreweaves rasanter Aufstieg beruht. Von Rob Copeland (Silicon Valley, Steam)</description>
-      <pubDate>Mon, 21 Dec 2026 17:00:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
