@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 12:20:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:35:41 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Security: Die Gitlab-Lücke ist geschlossen, das Risiko bleibt</title>
+      <link>https://www.golem.de/news/security-die-gitlab-luecke-ist-geschlossen-das-risiko-bleibt-2612-216807.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/security-die-gitlab-luecke-ist-geschlossen-das-risiko-bleibt-2612-216807.html</guid>
+      <description>Eine Gitlab-Lücke hat Serverdateien ohne Anmeldung preisgegeben. Ausgerechnet für den Datenbankschlüssel bietet Gitlab noch keinen regulären Austausch. Was betroffene Admins tun können. Ein Ratgebertext von Steffen Zahn (Gitlab, Sicherheitslücke)</description>
+      <pubDate>Wed, 30 Dec 2026 12:30:09 GMT</pubDate>
+    </item>
     <item>
       <title>Sift und Glistening Summit: Weitere Malware in Claude Desktop entdeckt</title>
       <link>https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html</guid>
       <description>Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. (Linux, Apple)</description>
       <pubDate>Tue, 22 Dec 2026 09:56:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Technische Probleme: Kühlkreislauf auf der ISS ausgefallen</title>
-      <link>https://www.golem.de/news/technische-probleme-kuehlkreislauf-auf-der-iss-ausgefallen-2612-216643.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/technische-probleme-kuehlkreislauf-auf-der-iss-ausgefallen-2612-216643.html</guid>
-      <description>Seit Montag ist eines der Kühlsysteme der Internationalen Raumstation nicht mehr in Betrieb. Für die Besatzung soll keine Gefahr bestehen. (ISS, Nasa)</description>
-      <pubDate>Tue, 22 Dec 2026 09:41:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
