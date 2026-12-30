@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 13:50:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:05:40 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Ankers beliebtes 70-Watt-Ladegerät mit Klappstecker bei Amazon reduziert</title>
+      <link>https://www.golem.de/news/anzeige-ankers-beliebtes-70-watt-ladegeraet-mit-klappstecker-bei-amazon-reduziert-2612-216837.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-ankers-beliebtes-70-watt-ladegeraet-mit-klappstecker-bei-amazon-reduziert-2612-216837.html</guid>
+      <description>Das beliebte Klappstecker-Ladegerät von Anker lädt drei Geräte und ist ein idealer Reisebegleiter. Amazon hat den Preis dafür reduziert. (Anker, Amazon)</description>
+      <pubDate>Wed, 30 Dec 2026 14:02:09 GMT</pubDate>
+    </item>
     <item>
       <title>SMR: Kleine Kernreaktoren werden immer größer</title>
       <link>https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html</guid>
       <description>Mit der Übernahme von Pigment holt sich SAP eine KI-native Plattform ins Haus, die per Agenten und MCP-Server besser Daten außerhalb der SAP-Welt zusammenführt. (SAP, KI)</description>
       <pubDate>Tue, 22 Dec 2026 10:47:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Authentifizierung: Lücke in Nextcloud Server erlaubt Umgehung der 2FA</title>
-      <link>https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html</guid>
-      <description>Mit nur einem NUL-Byte lässt sich die Zwei-Faktor-Authentifizierung von Nextcloud Server aushebeln. Instanzen sollten dringend abgesichert werden. (Sicherheitslücke, Server)</description>
-      <pubDate>Tue, 22 Dec 2026 10:35:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
