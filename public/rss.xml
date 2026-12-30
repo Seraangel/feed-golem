@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:10:42 GMT</lastBuildDate>
+    <item>
+      <title>Google Gemini: Google-App enthält Hinweise auf Offline-Chats mit Gemma 4</title>
+      <link>https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html</guid>
+      <description>Bald lässt sich Gemini womöglich offline verwenden. Ein Wechsel von online zu offline und zurück mitten im Chat ist vorgesehen. (Gemini, Google)</description>
+      <pubDate>Wed, 30 Dec 2026 09:09:08 GMT</pubDate>
+    </item>
     <item>
       <title>Truth Social: 100.000 Dollar für Trumps Posts wohl verfassungswidrig</title>
       <link>https://www.golem.de/news/truth-social-100-000-dollar-fuer-trumps-posts-wohl-verfassungswidrig-2612-216823.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/interne-schaetzungen-anthropic-rechnet-bis-sommer-mit-selbstverbessernder-ki-2612-216634.html</guid>
       <description>KI könnte sich laut einem Bericht ab Sommer 2027 ohne Menschen verbessern. Der Anthropic-Chef will das Tempo daher begrenzen. (Anthropic, KI)</description>
       <pubDate>Tue, 22 Dec 2026 07:33:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Meta: KI-Agenten machen jetzt untereinander Termine aus</title>
-      <link>https://www.golem.de/news/meta-ki-agenten-machen-jetzt-untereinander-termine-aus-2612-216632.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/meta-ki-agenten-machen-jetzt-untereinander-termine-aus-2612-216632.html</guid>
-      <description>Metas KI-Agent Muse stimmt sich mit den Agenten von Bekannten ab. Was er dabei verraten darf, lässt sich je nach Kontakt festlegen. (Meta, KI)</description>
-      <pubDate>Tue, 22 Dec 2026 07:20:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
