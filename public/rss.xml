@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 07:55:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:05:44 GMT</lastBuildDate>
+    <item>
+      <title>Produkte, Projekte, Unternehmen: Was 2026 eingestellt und geschlossen wurde</title>
+      <link>https://www.golem.de/news/produkte-projekte-unternehmen-was-2026-eingestellt-und-geschlossen-wurde-2612-216819.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/produkte-projekte-unternehmen-was-2026-eingestellt-und-geschlossen-wurde-2612-216819.html</guid>
+      <description>In 2026 haben wir ein Nvidia ohne Jensen Huang gesehen und ein Apple ohne Tim Cook. Und dann hat Tesla auch noch diverse Autos eingestellt. Von Oliver Nickel (Unternehmen, Apple)</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:11 GMT</pubDate>
+    </item>
     <item>
       <title>Gemini-Code gestohlen: Google lässt nach Hack die wichtigste Frage offen</title>
       <link>https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anthropic-claude-opus-5-6-und-sonnet-5-6-sollen-besser-programmieren-2612-216629.html</guid>
       <description>Anthropic hat zwei neue KI-Modelle vorgestellt. Opus 5.6 und Sonnet 5.6 sollen vor allem bei Code, Appdesign und 3D-Objekten punkten. (Claude, KI)</description>
       <pubDate>Tue, 22 Dec 2026 06:30:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>GPT-Ada: OpenAI gibt Super-KI nur für Partner frei</title>
-      <link>https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html</guid>
-      <description>OpenAI öffnet Voyager zunächst nur für Partner. GPT-Ada verspricht viel, doch unabhängige Belege für den Nutzen fehlen noch. (OpenAI, KI)</description>
-      <pubDate>Tue, 22 Dec 2026 06:15:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
