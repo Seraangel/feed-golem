@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 15:05:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:30:44 GMT</lastBuildDate>
+    <item>
+      <title>Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt</title>
+      <link>https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html</guid>
+      <description>Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. (40C3, CCC)</description>
+      <pubDate>Wed, 30 Dec 2026 15:23:06 GMT</pubDate>
+    </item>
     <item>
       <title>Lunarlink: SpaceX plant 605 Satelliten für den Mond</title>
       <link>https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-matter-steckdosen-mit-strommessung-4-stk-nur-rund-8-euro-pro-stueck-bei-amazon-2612-216654.html</guid>
       <description>Die Antela-Steckdosen messen den Stromverbrauch, laufen dank Matter mit Alexa, Google und Homekit und sind im Viererpack reduziert. (Smart Home, Technik/Hardware)</description>
       <pubDate>Tue, 22 Dec 2026 11:48:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Zum Jahreswechsel: Signal Iduna nimmt aus Sorge vor KI-Angriffen Systeme offline</title>
-      <link>https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html</guid>
-      <description>Die Lage um KI-gestützte Cyberangriffe könnte sich über die Feiertage weiter verschärfen. Die Versicherung Signal Iduna schaltet vorsorglich ab. (Cybercrime, KI)</description>
-      <pubDate>Tue, 22 Dec 2026 11:43:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
