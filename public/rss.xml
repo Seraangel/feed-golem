@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 17:50:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:20:44 GMT</lastBuildDate>
+    <item>
+      <title>Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern</title>
+      <link>https://www.golem.de/news/anzeige-microsoft-365-nach-dem-zero-trust-prinzip-absichern-2612-216808.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anzeige-microsoft-365-nach-dem-zero-trust-prinzip-absichern-2612-216808.html</guid>
+      <description>Zero Trust in Microsoft 365 verbindet Zugriffskontrollen mit dem Schutz sensibler Daten. Ein Online-Workshop zeigt, wie sich diese Maßnahmen umsetzen lassen. (Golem Karrierewelt, Server-Applikationen)</description>
+      <pubDate>Thu, 31 Dec 2026 06:15:09 GMT</pubDate>
+    </item>
     <item>
       <title>Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren</title>
       <link>https://www.golem.de/news/anzeige-sicherheitsbefunde-mit-ki-auswerten-und-dokumentieren-2612-216806.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/sternenexplosion-nova-in-der-milchstrasse-nach-9-jahren-erneut-beobachtet-2612-216648.html</guid>
       <description>Zum wiederholten Male ist ein Stern eruptiert. Anders als bei einer Supernova wird der Stern dabei nicht zerstört. (Astronomie, Kernfusion)</description>
       <pubDate>Tue, 22 Dec 2026 13:07:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Debatte: Sollten Sicherheitsupdates für alle zur Pflicht werden?</title>
-      <link>https://www.golem.de/news/debatte-sollten-sicherheitsupdates-fuer-alle-zur-pflicht-werden-2612-216655.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/debatte-sollten-sicherheitsupdates-fuer-alle-zur-pflicht-werden-2612-216655.html</guid>
-      <description>Veraltete Software kann nicht nur die eigenen Geräte gefährden. Trotzdem gibt es für Privatpersonen aktuell keine Pflicht, Sicherheitsupdates zu installieren. Ist es Zeit, das zu ändern? Eine Analyse von Michael Linden (Updates &amp; Patches, Verbraucherschutz)</description>
-      <pubDate>Tue, 22 Dec 2026 12:50:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
