@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 09:55:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:10:39 GMT</lastBuildDate>
+    <item>
+      <title>SpaceX: Grok soll heimlich mit Claude trainiert worden sein</title>
+      <link>https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html</guid>
+      <description>SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. (Anthropic, KI)</description>
+      <pubDate>Thu, 31 Dec 2026 10:09:10 GMT</pubDate>
+    </item>
     <item>
       <title>BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall</title>
       <link>https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/playstation-sony-will-die-controller-latenz-mit-ki-austricksen-2612-216663.html</guid>
       <description>Noch bevor eine Taste vollständig gedrückt ist, soll ein Controller von Sony den entsprechenden Befehl auslösen. (Playstation, Sony)</description>
       <pubDate>Tue, 22 Dec 2026 14:29:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Nothing Ear (3a) für unter 80 Euro bei Amazon</title>
-      <link>https://www.golem.de/news/anzeige-nothing-ear-3a-fuer-unter-80-euro-bei-amazon-2612-216664.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-nothing-ear-3a-fuer-unter-80-euro-bei-amazon-2612-216664.html</guid>
-      <description>Amazon verkauft die Nothing Ear (3a) in zwei Farben für jeweils 20 Euro unter der unverbindlichen Preisempfehlung. (Kopfhörer, Amazon)</description>
-      <pubDate>Tue, 22 Dec 2026 14:25:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
