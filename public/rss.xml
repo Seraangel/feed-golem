@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 12:35:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:35:35 GMT</lastBuildDate>
+    <item>
+      <title>Gesundheitswesen: Gematik wurde gehackt - Entwarnung für Patienten</title>
+      <link>https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html</guid>
+      <description>Bei einem Cyberangriff auf die Gematik sind nach Angaben der Gesellschaft Kontaktdaten abgezogen worden. Die Telematikinfrastruktur ist nicht betroffen. (Gematik, Gesundheitskarte)</description>
+      <pubDate>Thu, 31 Dec 2026 13:33:11 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck</title>
       <link>https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html</guid>
       <description>Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. (Tesla, Elektroauto)</description>
       <pubDate>Tue, 22 Dec 2026 16:15:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Nurflügler im Selbstbau: 290 Gramm leichter Langstreckenflieger fliegt 20 km weit</title>
-      <link>https://www.golem.de/news/nurfluegler-im-selbstbau-290-gramm-leichter-langstreckenflieger-fliegt-20-km-weit-2612-216671.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/nurfluegler-im-selbstbau-290-gramm-leichter-langstreckenflieger-fliegt-20-km-weit-2612-216671.html</guid>
-      <description>Mit Schaumstoff und leichter Elektronik hat ein Youtuber einen sehr leichten Nurflügler gebaut - der autonom ziemlich weit kommt. (DIY - Do it yourself, Drohne)</description>
-      <pubDate>Tue, 22 Dec 2026 16:06:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
