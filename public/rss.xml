@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 11:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:50:55 GMT</lastBuildDate>
+    <item>
+      <title>57 Sekunden: KI hat 15 Jahre alten Weltrekord in Super Mario Bros. geknackt</title>
+      <link>https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html</guid>
+      <description>Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. (Claude, KI)</description>
+      <pubDate>Thu, 31 Dec 2026 11:47:08 GMT</pubDate>
+    </item>
     <item>
       <title>Künstliche Intelligenz: Für Metas KI-Chef sind Menschen "behindert" und "dumm"</title>
       <link>https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/us-gesetz-asml-will-trotz-match-act-mehr-duv-belichter-bauen-2612-216669.html</guid>
       <description>Die Verabschiedung des Match Acts stößt in Europa und Japan auf Kritik. ASML bleibt trotz möglicher Auswirkungen auf das China-Geschäft optimistisch. (Halbleiterfertigung, Politik)</description>
       <pubDate>Tue, 22 Dec 2026 15:30:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Aus Abfall: Wasserstoff aus Biomüll als Energiequelle</title>
-      <link>https://www.golem.de/news/aus-abfall-wasserstoff-aus-biomuell-als-energiequelle-2612-216666.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/aus-abfall-wasserstoff-aus-biomuell-als-energiequelle-2612-216666.html</guid>
-      <description>Bis zu 20 Prozent des deutschen Energiebedarfs könnten aus einer wenig beachteten Quelle gewonnen werden. Das System dazu wird gerade entwickelt. (Wasserstoff, Energiewende)</description>
-      <pubDate>Tue, 22 Dec 2026 15:07:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
