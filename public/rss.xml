@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 12:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:40:16 GMT</lastBuildDate>
+    <item>
+      <title>Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden</title>
+      <link>https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html</guid>
+      <description>Bei Störungen prasseln oft zahlreiche Ansagen auf Bahnreisende ein. Bahn-Chefin Palla will das mit individuellen Informationen per KI ändern. (Deutsche Bahn, KI)</description>
+      <pubDate>Fri, 01 Jan 2027 12:37:04 GMT</pubDate>
+    </item>
     <item>
       <title>Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen</title>
       <link>https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html</guid>
       <description>Banken werden häufiger Ziel von Cyberangriffen. EZB-Aufseherin Anneli Tuominen empfiehlt deshalb, genug Bargeld vorrätig zu haben. (Onlinebanking, Finanzsoftware)</description>
       <pubDate>Tue, 22 Dec 2026 18:03:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: NIS 2 in bestehende Sicherheitskonzepte integrieren</title>
-      <link>https://www.golem.de/news/anzeige-nis-2-in-bestehende-sicherheitskonzepte-integrieren-2612-216425.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-nis-2-in-bestehende-sicherheitskonzepte-integrieren-2612-216425.html</guid>
-      <description>Die Umsetzung von NIS 2 erfordert einen Abgleich mit bestehenden Sicherheitskonzepten. Ein Workshop zeigt, wie Unternehmen ihr Risikomanagement entsprechend anpassen. (Golem Karrierewelt, Unternehmenssoftware)</description>
-      <pubDate>Tue, 22 Dec 2026 17:45:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
