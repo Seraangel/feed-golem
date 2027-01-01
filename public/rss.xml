@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 10:55:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:25:16 GMT</lastBuildDate>
+    <item>
+      <title>NSA: US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen</title>
+      <link>https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html</guid>
+      <description>Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. (NSA, Datenschutz)</description>
+      <pubDate>Fri, 01 Jan 2027 11:23:02 GMT</pubDate>
+    </item>
     <item>
       <title>Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte</title>
       <link>https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/5g-ausbau-telekom-modernisiert-in-2027-offenbar-tausende-standorte-mit-huawei-2612-216678.html</guid>
       <description>Milliardeninvestition trotz drohendem Bann: Im Großprojekt Nemo rüstet die Telekom 2027 Tausende Mobilfunkstandorte auf, überwiegend mit Technik von Huawei. (Telekom, Huawei)</description>
       <pubDate>Tue, 22 Dec 2026 17:41:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Autonomes Fahren: Level-4-Fahren von Audi und Cariad soll getestet werden</title>
-      <link>https://www.golem.de/news/autonomes-fahren-level-4-fahren-von-audi-und-cariad-soll-getestet-werden-2612-216675.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/autonomes-fahren-level-4-fahren-von-audi-und-cariad-soll-getestet-werden-2612-216675.html</guid>
-      <description>Audi und Cariad wollen Level-4-Fahren auf Autobahnen testen. Damit müssten Autofahrer nicht mehr durchgehend aufpassen. (Cariad, Auto)</description>
-      <pubDate>Tue, 22 Dec 2026 17:20:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
