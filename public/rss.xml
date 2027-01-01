@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 09:05:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:55:32 GMT</lastBuildDate>
+    <item>
+      <title>Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte</title>
+      <link>https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html</guid>
+      <description>Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren großen Rätseln der Wissenschaft. (OpenAI, KI)</description>
+      <pubDate>Fri, 01 Jan 2027 10:50:02 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) Docker Compose Maker: Mit wenigen Klicks zum eigenen Docker-Stack</title>
       <link>https://www.golem.de/news/docker-compose-maker-mit-wenigen-klicks-zum-eigenen-docker-stack-2701-216850.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/autonomes-fahren-level-4-fahren-von-audi-und-cariad-soll-getestet-werden-2612-216675.html</guid>
       <description>Audi und Cariad wollen Level-4-Fahren auf Autobahnen testen. Damit müssten Autofahrer nicht mehr durchgehend aufpassen. (Cariad, Auto)</description>
       <pubDate>Tue, 22 Dec 2026 17:20:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt</title>
-      <link>https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html</guid>
-      <description>Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit übermäßigem Datenschutz erschweren. (Bundesbeauftragter für Datenschutz und I, Soziales Netz)</description>
-      <pubDate>Tue, 22 Dec 2026 16:56:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
