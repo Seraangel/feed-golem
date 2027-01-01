@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 06:35:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:05:18 GMT</lastBuildDate>
+    <item>
+      <title>(g+) Docker Compose Maker: Mit wenigen Klicks zum eigenen Docker-Stack</title>
+      <link>https://www.golem.de/news/docker-compose-maker-mit-wenigen-klicks-zum-eigenen-docker-stack-2701-216850.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/docker-compose-maker-mit-wenigen-klicks-zum-eigenen-docker-stack-2701-216850.html</guid>
+      <description>Unser Autor setzt einen Familienserver mit fünf Diensten auf und zeigt, welche Einstellungen noch von Hand nötig sind. Eine Anleitung von Ferdinand Thommes (Docker, Linux)</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:01 GMT</pubDate>
+    </item>
     <item>
       <title>The Audacity bei MagentaTV: Große Egos im Silicon Valley - was gibt's sonst Neues?</title>
       <link>https://www.golem.de/news/the-audacity-bei-magentatv-grosse-egos-im-silicon-valley-was-gibt-s-sonst-neues-2701-216579.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html</guid>
       <description>Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit übermäßigem Datenschutz erschweren. (Bundesbeauftragter für Datenschutz und I, Soziales Netz)</description>
       <pubDate>Tue, 22 Dec 2026 16:56:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vorhersageplattformen: USA beschließt Gesetz gegen Wetten auf Kriege und Todesfälle</title>
-      <link>https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html</guid>
-      <description>Die internationale Plattform von Polymarket ist nicht in den USA registriert und deshalb nicht von dem Gesetz betroffen. (Onlinehandel, Politik)</description>
-      <pubDate>Tue, 22 Dec 2026 16:37:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
