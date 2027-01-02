@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 12:55:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:25:17 GMT</lastBuildDate>
+    <item>
+      <title>Optimus Gen 3: Fake-Verdacht gegen Fussball spielende Tesla-Roboter</title>
+      <link>https://www.golem.de/news/optimus-gen-3-fake-verdacht-gegen-fussball-spielende-tesla-roboter-2701-216873.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/optimus-gen-3-fake-verdacht-gegen-fussball-spielende-tesla-roboter-2701-216873.html</guid>
+      <description>Tesla zeigt Optimus Gen 3 beim Fußball und verspricht volle Autonomie. Im Netz halten viele die Bewegungen für zu menschlich. (Tesla Optimus, Roboter)</description>
+      <pubDate>Sat, 02 Jan 2027 13:24:04 GMT</pubDate>
+    </item>
     <item>
       <title>Sicherheitsbeschränkungen für KI-Modelle: Google begrenzt Kryptoanalyse mit Gemini</title>
       <link>https://www.golem.de/news/sicherheitsbeschraenkungen-fuer-ki-modelle-google-begrenzt-kryptoanalyse-mit-gemini-2701-216872.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html</guid>
       <description>Auch Kontroll-KIs geben teils bewusst falsche Antworten: Eine Prüfung hat ergeben, dass Anthropic seine Agenten nicht vollständig kontrollieren kann. (Anthropic, KI)</description>
       <pubDate>Wed, 23 Dec 2026 08:32:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>HP Z8 Fury G6i im Test: Die Workstation, die wir einem Mercedes vorziehen würden</title>
-      <link>https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html</guid>
-      <description>HPs neue High-End-Workstation kombiniert einen leistungsfähigen Xeon 600 mit Blackwell-GPUs. Dank durchdachtem Design bleibt sie angenehm ruhig. Ein Test von Johannes Hiltscher (Test, Prozessor)</description>
-      <pubDate>Wed, 23 Dec 2026 08:30:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
