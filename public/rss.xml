@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 14:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:35:15 GMT</lastBuildDate>
+    <item>
+      <title>Mesa 1: Metall-3D-Drucker druckt Kupfer und Stahl ohne Laser</title>
+      <link>https://www.golem.de/news/mesa-1-metall-3d-drucker-druckt-kupfer-und-stahl-ohne-laser-2701-216864.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/mesa-1-metall-3d-drucker-druckt-kupfer-und-stahl-ohne-laser-2701-216864.html</guid>
+      <description>Der Mesa 1 druckt Metall ohne Laser, sondern erzeugt auch noch die Einmal-Gußform selbst. (3D-Drucker, Kickstarter)</description>
+      <pubDate>Sat, 02 Jan 2027 14:31:05 GMT</pubDate>
+    </item>
     <item>
       <title>CCC warnt: Digitale Brieftasche d-you ist da</title>
       <link>https://www.golem.de/news/ccc-warnt-digitale-brieftasche-d-you-ist-da-2701-216874.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/sentinel-the-elder-scrolls-6-erscheint-wohl-fruehestens-2029-2612-216686.html</guid>
       <description>Obwohl ein Fan The Elder Scrolls 6 bereits anspielen durfte, dürfte das Rollenspiel von Bethesda frühestens 2029 erscheinen. (The Elder Scrolls, Rollenspiel)</description>
       <pubDate>Wed, 23 Dec 2026 09:47:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Skimmer eingeschleust: Datenklau über offiziellen Digicert-Shop</title>
-      <link>https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html</guid>
-      <description>Cyberkriminelle greifen über zahlreiche Onlineshops heimlich Bezahlkartendaten ab. Auch den Shop von Digicert hat es wohl kürzlich erwischt. (Cybercrime, Onlineshop)</description>
-      <pubDate>Wed, 23 Dec 2026 09:30:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
