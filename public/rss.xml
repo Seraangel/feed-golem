@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 09:05:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:20:15 GMT</lastBuildDate>
+    <item>
+      <title>Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten</title>
+      <link>https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html</guid>
+      <description>Google meldet einen schweren Cyberangriff, bei dem Code aus zwei Gemini-Modellen kopiert wurde. Nun ermittelt das FBI. (Gemini, Google)</description>
+      <pubDate>Sat, 02 Jan 2027 09:16:08 GMT</pubDate>
+    </item>
     <item>
       <title>(g+) DIY-Projekt mit dem ESP32: Eine Messstation für Luftqualität, Licht und Lärm selbst bauen</title>
       <link>https://www.golem.de/news/diy-projekt-mit-dem-esp32-eine-messstation-fuer-luftqualitaet-licht-und-laerm-selbst-bauen-2701-216844.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html</guid>
       <description>Die deutsche digitale Brieftasche soll am 2. Januar starten. Das Bundesamt für Sicherheit in der Informationstechnik sieht aber noch Optimierungsbedarf. (Datenschutz, Politik)</description>
       <pubDate>Tue, 22 Dec 2026 19:04:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>SpaceX: Starship Booster landet nur dank reduzierter Nutzlast</title>
-      <link>https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html</guid>
-      <description>Das Starship bleibt noch weiter hinter den Leistungsangaben zurück. Seine Zukunft sieht schlechter aus, als es den Anschein macht. Eine Analyse von Frank Wunderlich-Pfeiffer (Starship, Rechenzentrum)</description>
-      <pubDate>Tue, 22 Dec 2026 18:43:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
