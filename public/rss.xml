@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 11:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:30:17 GMT</lastBuildDate>
+    <item>
+      <title>Game Jam: Asmongold lobt 100.000 US-Dollar für bessere Spiele als Concord aus</title>
+      <link>https://www.golem.de/news/game-jam-asmongold-lobt-100-000-us-dollar-fuer-bessere-spiele-als-concord-aus-2701-216870.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/game-jam-asmongold-lobt-100-000-us-dollar-fuer-bessere-spiele-als-concord-aus-2701-216870.html</guid>
+      <description>In nur 28 Tagen sollen mit KI konkurrenzfähige Spiele entstehen. Auch der frühere Chef von Sony Online Entertainment macht mit. (Spiele-Entwicklung, Sony)</description>
+      <pubDate>Sat, 02 Jan 2027 11:25:01 GMT</pubDate>
+    </item>
     <item>
       <title>Anthropic: Claude gibt Infos jahrelang an Sift weiter</title>
       <link>https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-w3c-ueber-oeffentlichen-html-validator-gehackt-2612-216681.html</guid>
       <description>Durch eine Lücke im HTML-Validator ist ein Angreifer in die IT des W3C eingedrungen. Er hatte unter anderem Zugriff auf Passwort-Hashes. (Cybercrime, Server)</description>
       <pubDate>Wed, 23 Dec 2026 07:48:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Autonomes Fahren: Hamburg erlaubt 100 Robotaxis</title>
-      <link>https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html</guid>
-      <description>Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. (Elektroauto, Tesla)</description>
-      <pubDate>Wed, 23 Dec 2026 07:39:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
