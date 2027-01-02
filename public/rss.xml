@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 06:35:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:05:35 GMT</lastBuildDate>
+    <item>
+      <title>(g+) DIY-Projekt mit dem ESP32: Eine Messstation für Luftqualität, Licht und Lärm selbst bauen</title>
+      <link>https://www.golem.de/news/diy-projekt-mit-dem-esp32-eine-messstation-fuer-luftqualitaet-licht-und-laerm-selbst-bauen-2701-216844.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/diy-projekt-mit-dem-esp32-eine-messstation-fuer-luftqualitaet-licht-und-laerm-selbst-bauen-2701-216844.html</guid>
+      <description>Fünf Sensoren für fünf bis 15 Euro und ein ESP32: Damit messen wir sieben Umweltgrößen und zeigen, worauf es bei der Erfassung der Daten ankommt. Eine Anleitung von Michael Bröde (DIY - Do it yourself, Server)</description>
+      <pubDate>Sat, 02 Jan 2027 09:00:05 GMT</pubDate>
+    </item>
     <item>
       <title>Vorschau Spielejahr: Mit GTA 6 geht es 2027 so richtig los</title>
       <link>https://www.golem.de/news/vorschau-spielejahr-mit-gta-6-geht-es-2027-so-richtig-los-2701-216774.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html</guid>
       <description>Das Starship bleibt noch weiter hinter den Leistungsangaben zurück. Seine Zukunft sieht schlechter aus, als es den Anschein macht. Eine Analyse von Frank Wunderlich-Pfeiffer (Starship, Rechenzentrum)</description>
       <pubDate>Tue, 22 Dec 2026 18:43:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>KI-Chips: Intel sichert sich Milliarden-Zusagen für Crescent Island in China</title>
-      <link>https://www.golem.de/news/ki-chips-intel-sichert-sich-milliarden-zusagen-fuer-crescent-island-in-china-2612-216679.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/ki-chips-intel-sichert-sich-milliarden-zusagen-fuer-crescent-island-in-china-2612-216679.html</guid>
-      <description>Große Cloudanbieter in China sollen den Kauf von über 2 Millionen Crescent-Island-Chips von Intel zugesagt haben. Doch der US-Kongress könnte das Geschäft noch verhindern. (Intel, Cuda)</description>
-      <pubDate>Tue, 22 Dec 2026 18:04:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
