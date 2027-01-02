@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 10:30:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:00:17 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic: Claude gibt Infos jahrelang an Sift weiter</title>
+      <link>https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html</guid>
+      <description>2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. (Anthropic, KI)</description>
+      <pubDate>Sat, 02 Jan 2027 10:59:06 GMT</pubDate>
+    </item>
     <item>
       <title>Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel</title>
       <link>https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html</guid>
       <description>Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. (Elektroauto, Tesla)</description>
       <pubDate>Wed, 23 Dec 2026 07:39:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten</title>
-      <link>https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html</guid>
-      <description>Der Elastic Stack verbindet die Erfassung, Verarbeitung und Visualisierung von Daten. Ein dreitägiger Workshop vermittelt die Einrichtung und den Betrieb der Komponenten. (Golem Karrierewelt, Server-Applikationen)</description>
-      <pubDate>Wed, 23 Dec 2026 06:15:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
