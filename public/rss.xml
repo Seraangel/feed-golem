@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 09:20:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:45:16 GMT</lastBuildDate>
+    <item>
+      <title>Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs</title>
+      <link>https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html</guid>
+      <description>Nur 67 gelöschte Codezeilen bringen in einem Einzeltest bis zu acht Prozent mehr Leistung, doch nicht alle Ryzen-Nutzer profitieren. (Linux, Prozessor)</description>
+      <pubDate>Sat, 02 Jan 2027 09:44:09 GMT</pubDate>
+    </item>
     <item>
       <title>Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten</title>
       <link>https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/stellenabbau-bei-bmw-wie-man-ein-abfindungsprogramm-vergeigt-2612-216668.html</guid>
       <description>Nicht nur VW, auch BMW hat ein China-Problem und kämpft um die Profitabilität. Doch beim geplanten Stellenabbau lief einiges schief. Ein Bericht von Friedhelm Greis (BMW, Elektroauto)</description>
       <pubDate>Wed, 23 Dec 2026 05:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>D-you: BSI sorgt sich um Sicherheit der digitalen Brieftasche</title>
-      <link>https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html</guid>
-      <description>Die deutsche digitale Brieftasche soll am 2. Januar starten. Das Bundesamt für Sicherheit in der Informationstechnik sieht aber noch Optimierungsbedarf. (Datenschutz, Politik)</description>
-      <pubDate>Tue, 22 Dec 2026 19:04:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
