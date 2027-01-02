@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 13:25:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:05:19 GMT</lastBuildDate>
+    <item>
+      <title>CCC warnt: Digitale Brieftasche d-you ist da</title>
+      <link>https://www.golem.de/news/ccc-warnt-digitale-brieftasche-d-you-ist-da-2701-216874.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/ccc-warnt-digitale-brieftasche-d-you-ist-da-2701-216874.html</guid>
+      <description>Digitale Ausweise und Nachweise lassen sich ab sofort der d-you-App auf dem Smartphone speichern und vorzeigen, doch es gibt Kritik. (CCC, Datenschutz)</description>
+      <pubDate>Sat, 02 Jan 2027 14:01:05 GMT</pubDate>
+    </item>
     <item>
       <title>Optimus Gen 3: Fake-Verdacht gegen Fussball spielende Tesla-Roboter</title>
       <link>https://www.golem.de/news/optimus-gen-3-fake-verdacht-gegen-fussball-spielende-tesla-roboter-2701-216873.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html</guid>
       <description>Cyberkriminelle greifen über zahlreiche Onlineshops heimlich Bezahlkartendaten ab. Auch den Shop von Digicert hat es wohl kürzlich erwischt. (Cybercrime, Onlineshop)</description>
       <pubDate>Wed, 23 Dec 2026 09:30:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen</title>
-      <link>https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html</guid>
-      <description>Auch Kontroll-KIs geben teils bewusst falsche Antworten: Eine Prüfung hat ergeben, dass Anthropic seine Agenten nicht vollständig kontrollieren kann. (Anthropic, KI)</description>
-      <pubDate>Wed, 23 Dec 2026 08:32:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
