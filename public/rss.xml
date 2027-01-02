@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 12:20:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:55:16 GMT</lastBuildDate>
+    <item>
+      <title>Sicherheitsbeschränkungen für KI-Modelle: Google begrenzt Kryptoanalyse mit Gemini</title>
+      <link>https://www.golem.de/news/sicherheitsbeschraenkungen-fuer-ki-modelle-google-begrenzt-kryptoanalyse-mit-gemini-2701-216872.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/sicherheitsbeschraenkungen-fuer-ki-modelle-google-begrenzt-kryptoanalyse-mit-gemini-2701-216872.html</guid>
+      <description>Neue Gemini-Filter sollen Angriffe auf Kryptografieverfahren stoppen, könnten aber auch legitime Forschung sperren. (KI, Google)</description>
+      <pubDate>Sat, 02 Jan 2027 12:50:04 GMT</pubDate>
+    </item>
     <item>
       <title>France Titres: Paris kappt Onlinedienste nach Cyberangriff</title>
       <link>https://www.golem.de/news/france-titres-paris-kappt-onlinedienste-nach-cyberangriff-2701-216868.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html</guid>
       <description>HPs neue High-End-Workstation kombiniert einen leistungsfähigen Xeon 600 mit Blackwell-GPUs. Dank durchdachtem Design bleibt sie angenehm ruhig. Ein Test von Johannes Hiltscher (Test, Prozessor)</description>
       <pubDate>Wed, 23 Dec 2026 08:30:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cyberangriff: Gestohlene Ivanti-Zugänge umgehen Mehrfaktorschutz</title>
-      <link>https://www.golem.de/news/cyberangriff-gestohlene-ivanti-zugaenge-umgehen-mehrfaktorschutz-2612-216683.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/cyberangriff-gestohlene-ivanti-zugaenge-umgehen-mehrfaktorschutz-2612-216683.html</guid>
-      <description>Ivanti hat seine Cloud abgeschaltet. Sicher sind Firmen erst, wenn sie alle Schlüssel tauschen und fremde Zugänge entfernen. (Cybercrime, SAP)</description>
-      <pubDate>Wed, 23 Dec 2026 08:16:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
