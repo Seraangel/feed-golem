@@ -11,7 +11,14 @@
       <title>Golem.de</title>
       <link>https://www.golem.de/</link>
     </image>
-    <lastBuildDate>Sat, 02 Jan 2027 09:45:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:30:17 GMT</lastBuildDate>
+    <item>
+      <title>Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel</title>
+      <link>https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html</link>
+      <guid isPermaLink="true">https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html</guid>
+      <description>Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. (Mainboard, Prozessor)</description>
+      <pubDate>Sat, 02 Jan 2027 10:25:11 GMT</pubDate>
+    </item>
     <item>
       <title>Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs</title>
       <link>https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html</link>
@@ -1404,13 +1411,6 @@
       <guid isPermaLink="true">https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html</guid>
       <description>Der Elastic Stack verbindet die Erfassung, Verarbeitung und Visualisierung von Daten. Ein dreitägiger Workshop vermittelt die Einrichtung und den Betrieb der Komponenten. (Golem Karrierewelt, Server-Applikationen)</description>
       <pubDate>Wed, 23 Dec 2026 06:15:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stellenabbau bei BMW: Wie man ein Abfindungsprogramm vergeigt</title>
-      <link>https://www.golem.de/news/stellenabbau-bei-bmw-wie-man-ein-abfindungsprogramm-vergeigt-2612-216668.html</link>
-      <guid isPermaLink="true">https://www.golem.de/news/stellenabbau-bei-bmw-wie-man-ein-abfindungsprogramm-vergeigt-2612-216668.html</guid>
-      <description>Nicht nur VW, auch BMW hat ein China-Problem und kämpft um die Profitabilität. Doch beim geplanten Stellenabbau lief einiges schief. Ein Bericht von Friedhelm Greis (BMW, Elektroauto)</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
